@@ -1,0 +1,10 @@
+Execucao: 2026-12-08T13:51:33Z  runner IP: 172.214.155.179
+planalto_clt | 200 3531637 https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm | HTML document, ISO-8859 text, with very long lines (502), wi | achou: Art. 477
+planalto_cf | 200 1891186 https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm | HTML document, ISO-8859 text, with CRLF line terminators | achou: nada
+tst_sumulas | 202 0 https://www.tst.jus.br/sumulas | empty | achou: nada
+tst_ojs | 202 0 https://www.tst.jus.br/ojs | empty | achou: nada
+tst_precedentes | 202 0 https://www.tst.jus.br/precedentes-normativos | empty | achou: nada
+juslaboris | 200 26138 https://juslaboris.tst.jus.br/ | HTML document, Unicode text, UTF-8 text, with very long line | achou: nada
+tst_livro_precedentes | 202 0 https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025 | empty | achou: nada
+trt12 | 403 919 https://portal.trt12.jus.br/ | HTML document, ASCII text | achou: nada
+camara_clt | 200 207580 https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-5452-1-maio-1943-415500-norma-pe.html | HTML document, Unicode text, UTF-8 text, with very long line | achou: Art. 477
