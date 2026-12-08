@@ -684,8 +684,10 @@ def publicar(mudancas: dict) -> None:
         log("Git: nenhum verbete mudou; sem commit.")
         git("reset", "-q")
         return
-    msg = (f"Atualização semanal {HOJE}: {len(mudancas['novos'])} novos, "
-           f"{len(mudancas['alterados'])} alterados, {len(mudancas['removidos'])} removidos")
+    st = [l.split("\t")[0][0] for l in
+          git("diff", "--cached", "--name-status", "--", "verbetes").splitlines() if l]
+    msg = (f"Atualização semanal {HOJE}: {st.count('A')} novos, "
+           f"{st.count('M')} alterados, {st.count('D')} removidos")
     git("commit", "-q", "-m", msg)
     ramo = git("rev-parse", "--abbrev-ref", "HEAD")
     git("pull", "--rebase", "-q", "origin", ramo)
