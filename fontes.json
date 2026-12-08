@@ -1,0 +1,122 @@
+[
+ {
+  "fonte": "CLT (Decreto-Lei 5.452/1943)",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm",
+  "coletado_em": "2026-12-08",
+  "sha256": "437ecdfbde4ccbe99dd52ab2770354c3ee95eac2487a450b6e22032f0a006f47",
+  "bytes": 3530078,
+  "status": "ok",
+  "verbetes": 837,
+  "ultimo_sucesso": "2026-12-08"
+ },
+ {
+  "fonte": "Constituição Federal de 1988",
+  "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+  "coletado_em": "2026-12-08",
+  "sha256": "0f5e37d98ff4bd42a765332c9df6a21c06b44331d86991193a29deff7bbf0b5e",
+  "bytes": 1891186,
+  "status": "ok",
+  "verbetes": 415,
+  "ultimo_sucesso": "2026-12-08"
+ },
+ {
+  "fonte": "Código de Processo Civil (Lei 13.105/2015)",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
+  "coletado_em": "2026-12-08",
+  "sha256": "7bcc192f92362e5d183ff53d4aa82cdeeee91b9455cf552689ed5b39c26a47fc",
+  "bytes": 1691185,
+  "status": "ok",
+  "verbetes": 1073,
+  "ultimo_sucesso": "2026-12-08"
+ },
+ {
+  "fonte": "Lei 8.213/1991 (Benefícios da Previdência)",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+  "coletado_em": "2026-12-08",
+  "sha256": "5e2c3590a46edd4f7a358d3dc9e7d0eddbf849c09998cead9e0bd31c55722824",
+  "bytes": 755476,
+  "status": "ok",
+  "verbetes": 156,
+  "ultimo_sucesso": "2026-12-08"
+ },
+ {
+  "fonte": "Lei 8.036/1990 (FGTS)",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm",
+  "coletado_em": "2026-12-08",
+  "sha256": "702223032038012b6216c641e021dfa8f6a2962a7e8a821d25430d7517d7803c",
+  "bytes": 424914,
+  "status": "ok",
+  "verbetes": 48,
+  "ultimo_sucesso": "2026-12-08"
+ },
+ {
+  "fonte": "Lei 5.584/1970 (Processo do Trabalho)",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l5584.htm",
+  "coletado_em": "2026-12-08",
+  "sha256": "1de202a8a330a5166700f0b408556eaa7eaa06ef4ece8d3b7b56391c16a1403f",
+  "bytes": 17019,
+  "status": "ok",
+  "verbetes": 19,
+  "ultimo_sucesso": "2026-12-08"
+ },
+ {
+  "fonte": "Lei 12.506/2011 (Aviso prévio proporcional)",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12506.htm",
+  "coletado_em": "2026-12-08",
+  "sha256": "411c92fe9acb4cf0eda0b9073921596697296fafb166b9c35f1456725b8a3663",
+  "bytes": 5569,
+  "status": "ok",
+  "verbetes": 2,
+  "ultimo_sucesso": "2026-12-08"
+ },
+ {
+  "fonte": "Lei 605/1949 (Repouso semanal remunerado)",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l0605.htm",
+  "coletado_em": "2026-12-08",
+  "sha256": "c29904b92a4c393ce0dcc955d1e90422dc295943c3a8818017c4a7a38dc45f99",
+  "bytes": 34750,
+  "status": "ok",
+  "verbetes": 15,
+  "ultimo_sucesso": "2026-12-08"
+ },
+ {
+  "fonte": "TST — Livro de Súmulas, OJs e PNs",
+  "url": "https://www.tst.jus.br/documents/d/guest/livrointernet-12-pdf",
+  "coletado_em": "2026-12-08",
+  "sha256": "83f5b05c9482024e946ed832a1c7941317ede8c4f49870668624c52e465ce92f",
+  "bytes": 3248661,
+  "status": "ok",
+  "verbetes": 1292,
+  "ultimo_sucesso": "2026-12-08"
+ },
+ {
+  "fonte": "TST — Precedentes Trabalhistas (STF/TST)",
+  "url": "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025",
+  "coletado_em": "2026-12-08",
+  "sha256": "3839c08bb350b420a84c1f7f4a8267e2c70638ef66552945458d9fa6189856a7",
+  "bytes": 41438888,
+  "status": "ok",
+  "verbetes": 720,
+  "ultimo_sucesso": "2026-12-08"
+ },
+ {
+  "fonte": "TRT-12 — Súmulas",
+  "url": "https://portal.trt12.jus.br/uniformiza%C3%A7%C3%A3odejurisprud%C3%AAncias%C3%BAmulastrtsc",
+  "coletado_em": "2026-12-08",
+  "sha256": "fe5bee5fe7be92a22e339d64afefead6a270441f0924a0613660634d4344f7b4",
+  "bytes": 287115,
+  "status": "ok",
+  "verbetes": 136,
+  "ultimo_sucesso": "2026-12-08"
+ },
+ {
+  "fonte": "TRT-12 — Teses Jurídicas",
+  "url": "https://portal.trt12.jus.br/teses-juridicas",
+  "coletado_em": "2026-12-08",
+  "sha256": "60854014994bb4725c20797ad3f58987b4d55803a36ce20d0949ebbf49d869cc",
+  "bytes": 152750,
+  "status": "ok",
+  "verbetes": 30,
+  "ultimo_sucesso": "2026-12-08"
+ }
+]
