@@ -2,121 +2,139 @@
  {
   "fonte": "CLT (Decreto-Lei 5.452/1943)",
   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm",
-  "coletado_em": "2026-12-08",
-  "sha256": "437ecdfbde4ccbe99dd52ab2770354c3ee95eac2487a450b6e22032f0a006f47",
-  "bytes": 3530078,
+  "coletado_em": "2026-12-09",
+  "sha256": "836db703c7897c0d320892c6a624b097c2b57525d30679fd21ab670e7abfef2e",
+  "bytes": 3531637,
   "status": "ok",
   "verbetes": 837,
-  "ultimo_sucesso": "2026-12-08"
+  "ultimo_sucesso": "2026-12-09"
  },
  {
   "fonte": "Constituição Federal de 1988",
   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
-  "coletado_em": "2026-12-08",
-  "sha256": "0f5e37d98ff4bd42a765332c9df6a21c06b44331d86991193a29deff7bbf0b5e",
+  "coletado_em": "2026-12-09",
+  "sha256": "578ab66dd298156e25b925b753ff20f4b2f149c09e0d0b7379d3ddf3a399dcf5",
   "bytes": 1891186,
   "status": "ok",
   "verbetes": 415,
-  "ultimo_sucesso": "2026-12-08"
+  "ultimo_sucesso": "2026-12-09"
  },
  {
   "fonte": "Código de Processo Civil (Lei 13.105/2015)",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
-  "coletado_em": "2026-12-08",
-  "sha256": "7bcc192f92362e5d183ff53d4aa82cdeeee91b9455cf552689ed5b39c26a47fc",
+  "coletado_em": "2026-12-09",
+  "sha256": "1393e710bdfecd76eee9f3589cadc679b4bc7d6988ee8cd95773ddce9b1c3af1",
   "bytes": 1691185,
   "status": "ok",
   "verbetes": 1073,
-  "ultimo_sucesso": "2026-12-08"
+  "ultimo_sucesso": "2026-12-09"
  },
  {
   "fonte": "Lei 8.213/1991 (Benefícios da Previdência)",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
-  "coletado_em": "2026-12-08",
-  "sha256": "5e2c3590a46edd4f7a358d3dc9e7d0eddbf849c09998cead9e0bd31c55722824",
+  "coletado_em": "2026-12-09",
+  "sha256": "9e0bd042fc9bcf29ef43530321a28ce12bdc4841df335f03e58be0e34107223b",
   "bytes": 755476,
   "status": "ok",
   "verbetes": 156,
-  "ultimo_sucesso": "2026-12-08"
+  "ultimo_sucesso": "2026-12-09"
  },
  {
   "fonte": "Lei 8.036/1990 (FGTS)",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm",
-  "coletado_em": "2026-12-08",
-  "sha256": "702223032038012b6216c641e021dfa8f6a2962a7e8a821d25430d7517d7803c",
+  "coletado_em": "2026-12-09",
+  "sha256": "13eb871899d3e306f3c6167d89dda43d411aab188a72a592c4b07e344e51edcf",
   "bytes": 424914,
   "status": "ok",
   "verbetes": 48,
-  "ultimo_sucesso": "2026-12-08"
+  "ultimo_sucesso": "2026-12-09"
  },
  {
   "fonte": "Lei 5.584/1970 (Processo do Trabalho)",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l5584.htm",
-  "coletado_em": "2026-12-08",
-  "sha256": "1de202a8a330a5166700f0b408556eaa7eaa06ef4ece8d3b7b56391c16a1403f",
-  "bytes": 17019,
+  "coletado_em": "2026-12-09",
+  "sha256": "0699e6e74a5490ddfd25a3b4d82f83569f6889ae37c0765c554f74f3859d4ef3",
+  "bytes": 18578,
   "status": "ok",
   "verbetes": 19,
-  "ultimo_sucesso": "2026-12-08"
+  "ultimo_sucesso": "2026-12-09"
  },
  {
   "fonte": "Lei 12.506/2011 (Aviso prévio proporcional)",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12506.htm",
-  "coletado_em": "2026-12-08",
-  "sha256": "411c92fe9acb4cf0eda0b9073921596697296fafb166b9c35f1456725b8a3663",
+  "coletado_em": "2026-12-09",
+  "sha256": "acf57043b3eec75a710f936c9be889efbcd4d698aeceb63d8b61d3257900b962",
   "bytes": 5569,
   "status": "ok",
   "verbetes": 2,
-  "ultimo_sucesso": "2026-12-08"
+  "ultimo_sucesso": "2026-12-09"
  },
  {
   "fonte": "Lei 605/1949 (Repouso semanal remunerado)",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l0605.htm",
-  "coletado_em": "2026-12-08",
-  "sha256": "c29904b92a4c393ce0dcc955d1e90422dc295943c3a8818017c4a7a38dc45f99",
+  "coletado_em": "2026-12-09",
+  "sha256": "8d5505e6189fbf04526cbfcc07c7d21d8c2a339c3398f231e449a7ff698dd29e",
   "bytes": 34750,
   "status": "ok",
   "verbetes": 15,
-  "ultimo_sucesso": "2026-12-08"
+  "ultimo_sucesso": "2026-12-09"
+ },
+ {
+  "fonte": "Código Civil (Lei 10.406/2002)",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+  "coletado_em": "2026-12-09",
+  "sha256": "fcad0b837015a174c94609c0771e8826e35874245a87ad3a39938c14a9347649",
+  "bytes": 923805,
+  "status": "ok",
+  "verbetes": 2083,
+  "ultimo_sucesso": "2026-12-09"
+ },
+ {
+  "fonte": "Normas Regulamentadoras (MTE)",
+  "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/ctpp-nrs/normas-regulamentadoras-nrs",
+  "coletado_em": "2026-12-09",
+  "status": "ok",
+  "verbetes": 56,
+  "ultimo_sucesso": "2026-12-09"
  },
  {
   "fonte": "TST — Livro de Súmulas, OJs e PNs",
   "url": "https://www.tst.jus.br/documents/d/guest/livrointernet-12-pdf",
-  "coletado_em": "2026-12-08",
+  "coletado_em": "2026-12-09",
   "sha256": "83f5b05c9482024e946ed832a1c7941317ede8c4f49870668624c52e465ce92f",
   "bytes": 3248661,
   "status": "ok",
   "verbetes": 1292,
-  "ultimo_sucesso": "2026-12-08"
+  "ultimo_sucesso": "2026-12-09"
  },
  {
   "fonte": "TST — Precedentes Trabalhistas (STF/TST)",
   "url": "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025",
-  "coletado_em": "2026-12-08",
+  "coletado_em": "2026-12-09",
   "sha256": "3839c08bb350b420a84c1f7f4a8267e2c70638ef66552945458d9fa6189856a7",
   "bytes": 41438888,
   "status": "ok",
   "verbetes": 720,
-  "ultimo_sucesso": "2026-12-08"
+  "ultimo_sucesso": "2026-12-09"
  },
  {
   "fonte": "TRT-12 — Súmulas",
   "url": "https://portal.trt12.jus.br/uniformiza%C3%A7%C3%A3odejurisprud%C3%AAncias%C3%BAmulastrtsc",
-  "coletado_em": "2026-12-08",
-  "sha256": "fe5bee5fe7be92a22e339d64afefead6a270441f0924a0613660634d4344f7b4",
-  "bytes": 287115,
+  "coletado_em": "2026-12-09",
+  "sha256": "6a23893374697902a80d18ea72b48546830cb4b56e4999342166ac37ab021d41",
+  "bytes": 287113,
   "status": "ok",
   "verbetes": 136,
-  "ultimo_sucesso": "2026-12-08"
+  "ultimo_sucesso": "2026-12-09"
  },
  {
   "fonte": "TRT-12 — Teses Jurídicas",
   "url": "https://portal.trt12.jus.br/teses-juridicas",
-  "coletado_em": "2026-12-08",
-  "sha256": "60854014994bb4725c20797ad3f58987b4d55803a36ce20d0949ebbf49d869cc",
-  "bytes": 152750,
+  "coletado_em": "2026-12-09",
+  "sha256": "0ec6557a7a11fff596adf8652242b58e343057e30799e58d40b9c822423f6d5e",
+  "bytes": 152763,
   "status": "ok",
   "verbetes": 30,
-  "ultimo_sucesso": "2026-12-08"
+  "ultimo_sucesso": "2026-12-09"
  }
 ]

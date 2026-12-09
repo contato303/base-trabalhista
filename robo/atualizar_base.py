@@ -1,6 +1,6 @@
 """Robo semanal da Base Trabalhista.
 
-Baixa as fontes oficiais (Planalto, TST, TRT-12), gera um arquivo .md por
+Baixa as fontes oficiais (Planalto, MTE/NRs, TST, TRT-12), gera um arquivo .md por
 verbete em verbetes/, monta INDICE.md / indice.json / ULTIMA_ATUALIZACAO.md
 e, se houver mudanca, faz commit e push no GitHub (historico).
 
@@ -56,8 +56,8 @@ def log(msg: str) -> None:
 
 def baixar(url: str, nome: str, offline: bool = False) -> bytes:
     """Baixa url (3 tentativas) e guarda copia em brutas/nome."""
-    BRUTAS.mkdir(exist_ok=True)
     destino = BRUTAS / nome
+    destino.parent.mkdir(parents=True, exist_ok=True)
     if offline:
         return destino.read_bytes()
     ultimo = None
@@ -147,6 +147,16 @@ class Gerador:
             "arquivo": caminho.relative_to(BASE).as_posix(),
             "fonte": meta.get("url", ""),
         })
+
+    def manter(self, nome: str) -> bool:
+        """Repete o verbete já gravado (quando o download dele falhou nesta rodada)."""
+        caminho = self.pasta / nome
+        if not caminho.exists():
+            return False
+        self.arquivos[caminho] = caminho.read_text(encoding="utf-8")
+        self.indice.extend(i for i in indice_existente(self.pasta)
+                           if i["arquivo"] == caminho.relative_to(BASE).as_posix())
+        return True
 
     def gravar(self, mudancas: dict) -> int:
         antigos = set(self.pasta.rglob("*.md")) if self.pasta.exists() else set()
@@ -503,8 +513,174 @@ def extrair_trt12_teses(dados: bytes, fonte: dict, ger: Gerador) -> None:
         ger.add(f"tese-{tipo.lower()}-{num:03d}.md", meta, rotulo, paras or [txt])
 
 
+# ------------------------------------------- NRs (Ministério do Trabalho)
+RE_A_HREF = re.compile(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', re.S)
+RE_ANEXO_TXT = re.compile(r"ANEXO\s+(?:N[.º°o]*\s*)?(\d+\s*-?\s*[A-Z]?|[IVX]+-?[A-Z]?)\b", re.I)
+RE_ANEXO_ARQ = re.compile(r"anexo[-_ ]?0*(\d+[a-z]?|[ivx]+)\b")
+NR_EXCLUIR = re.compile(r"manual|cartilha|avaliacao|perguntas|nota|guia|faq", re.I)
+# início de parágrafo numa NR: item 15.1.2, alínea a), inciso I -, ANEXO, QUADRO...
+RE_QUEBRA_NR = re.compile(
+    r"^(\d{1,2}(?:\.\d+)+\.?\s|\d{1,2}\.\s|[a-z]\)\s|[IVX]{1,5}\s*[-–.)]\s|ANEXO\b|QUADRO\b|"
+    r"Quadro\b|TABELA\b|Tabela\b|SUMÁRIO|GLOSSÁRIO|Glossário|\(Redação|\(Inserid|\(Alterad|"
+    r"\(Revogad|Publicação|Alterações|Portaria\b)")
+RE_LIXO_NR = re.compile(r"^(Este texto não substitui o publicado no D\.?O\.?U\.?|\d{1,3}|"
+                        r"Página \d+ de \d+)$", re.I)
+
+
+def _txt(x: str) -> str:
+    return limpa(re.sub(r"<[^>]+>", " ", html.unescape(x)))
+
+
+def tabela_md(tab) -> str:
+    """Tabela do PDF em markdown; desfaz a célula com várias linhas empilhadas
+    (ex.: tabela de ruído da NR-15, em que cada coluna vem numa célula só)."""
+    linhas = []
+    for row in tab.extract():
+        cels = [(c or "").strip() for c in row]
+        partes = [c.split("\n") for c in cels]
+        tam = {len(p) for p, c in zip(partes, cels) if c}
+        if len(tam) == 1 and tam.pop() > 1 and sum(1 for c in cels if c) > 1:
+            k = max(len(p) for p in partes)
+            for i in range(k):
+                linhas.append([limpa(p[i]) if i < len(p) else "" for p in partes])
+        else:
+            linhas.append([limpa(c) for c in cels])
+    linhas = [l for l in linhas if any(l)]
+    if not linhas:
+        return ""
+    n = max(len(l) for l in linhas)
+    fmt = lambda l: "| " + " | ".join(c.replace("|", "/") for c in l + [""] * (n - len(l))) + " |"
+    return "\n".join([fmt(linhas[0]), "|" + "---|" * n] + [fmt(l) for l in linhas[1:]])
+
+
+def pdf_nr_paragrafos(dados: bytes) -> list[str]:
+    """Texto do PDF de uma NR em parágrafos (um por item/alínea), com as tabelas
+    convertidas em markdown no lugar em que aparecem."""
+    pdf = pymupdf.open(stream=dados, filetype="pdf")
+    fluxo: list[str] = []   # linhas de texto; tabelas entram como "\x00<md>"
+    for pag in pdf:
+        try:
+            tabs = [t for t in pag.find_tables().tables if t.row_count >= 2]
+        except Exception:  # noqa: BLE001
+            tabs = []
+        caixas = [pymupdf.Rect(t.bbox) for t in tabs]
+        itens = []
+        for b in pag.get_text("dict")["blocks"]:
+            if b.get("type") != 0:
+                continue
+            for ln in b["lines"]:   # linha a linha: um bloco pode atravessar a tabela
+                r = pymupdf.Rect(ln["bbox"])
+                centro = pymupdf.Point((r.x0 + r.x1) / 2, (r.y0 + r.y1) / 2)
+                if any(centro in c for c in caixas):
+                    continue
+                texto = "".join(s["text"] for s in ln["spans"])
+                if texto.strip():
+                    itens.append((r.y0, r.x0, [texto]))
+        for t, c in zip(tabs, caixas):
+            md = tabela_md(t)
+            if md:
+                itens.append((c.y0, c.x0, ["\x00" + md]))
+        for _y, _x, linhas in sorted(itens, key=lambda i: (round(i[0]), i[1])):
+            fluxo += [l for l in linhas if not RE_LIXO_NR.match(limpa(l))]
+    paragrafos: list[str] = []
+    bloco: list[str] = []
+    for l in fluxo + ["\x00"]:
+        if l.startswith("\x00"):
+            paragrafos += reflow(bloco, RE_QUEBRA_NR)
+            bloco = []
+            if len(l) > 1:
+                paragrafos.append(l[1:])
+        else:
+            bloco.append(l)
+    return paragrafos
+
+
+def descobrir_nrs(offline: bool) -> list[dict]:
+    """Lista as NRs e, para cada uma, o PDF vigente do texto e de cada anexo."""
+    cache = BRUTAS / "nrs.json"
+    if offline:
+        return json.loads(cache.read_text(encoding="utf-8"))
+    pag = decodificar(baixar(NRS_LISTA, "nrs_lista.html"))
+    nrs: list[dict] = []
+    for u, x in RE_A_HREF.findall(pag):
+        m = re.match(r"NR-(\d+)\s*-\s*(.*)", _txt(x))
+        if m and int(m.group(1)) not in [n["nr"] for n in nrs]:
+            nrs.append({"nr": int(m.group(1)), "titulo": m.group(2).strip(),
+                        "pagina": html.unescape(u), "pdfs": []})
+    for n in nrs:
+        try:
+            p = decodificar(baixar(n["pagina"], f"nr/nr-{n['nr']:02d}.html"))
+        except Exception as e:  # noqa: BLE001
+            n["erro"] = str(e)[:200]
+            continue
+        vistos: dict[str, dict] = {}
+        # a página às vezes lista mais de uma versão do mesmo PDF (ex.: NR-1 "atualizada-2024"
+        # e "atualizada-2025"): fica a de ano mais recente; empate -> pasta "vigentes",
+        # depois a que aparece por último.
+        def chave(h: str, ordem: int) -> tuple:
+            anos = [int(a) for a in re.findall(r"(?<!\d)(20\d\d)(?!\d)", h.rsplit("/", 1)[-1])]
+            return (max(anos, default=0), "vigentes" in h, ordem)
+        for ordem, (h, x) in enumerate(RE_A_HREF.findall(p)):
+            h, t = html.unescape(h), _txt(x)
+            arq = h.rsplit("/", 1)[-1].lower()
+            if not (t and arq.endswith(".pdf")) or NR_EXCLUIR.search(arq + " " + t):
+                continue
+            if not re.match(rf"nr[-_ ]?0*{n['nr']}(?!\d)", arq):
+                continue
+            m = RE_ANEXO_TXT.search(t) or RE_ANEXO_ARQ.search(arq)
+            aid = re.sub(r"[\s-]", "", m.group(1)).upper() if m else ""
+            url = h if h.startswith("http") else "https://www.gov.br" + h
+            novo = {"anexo": aid, "rotulo": t, "url": url, "_k": chave(url, ordem)}
+            if aid not in vistos or novo["_k"] > vistos[aid]["_k"]:
+                vistos[aid] = novo
+        for v in vistos.values():
+            v.pop("_k")
+        n["pdfs"] = list(vistos.values())
+        time.sleep(0.3)
+    cache.write_text(json.dumps(nrs, ensure_ascii=False, indent=1), encoding="utf-8")
+    return nrs
+
+
+def coletar_nrs(nrs: list[dict], ger: Gerador, offline: bool) -> list[str]:
+    """Gera um verbete por NR (texto principal) e por anexo publicado à parte.
+    Devolve a lista de falhas parciais (PDF que não baixou: mantém a versão anterior)."""
+    falhas = []
+    for n in nrs:
+        for p in n["pdfs"]:
+            aid = p["anexo"]
+            suf = ""
+            if aid:
+                num = re.match(r"(\d+)([A-Z]?)$", aid)
+                suf = f"-anexo-{int(num.group(1)):02d}{num.group(2).lower()}" if num \
+                    else f"-anexo-{aid.lower()}"
+            nome = f"nr-{n['nr']:02d}{suf}.md"
+            revog = re.search(r"REVOGAD", (n["titulo"] if not aid else p["rotulo"]), re.I)
+            try:
+                dados = baixar(p["url"], f"nr/{nome[:-3]}.pdf", offline)
+                pars = pdf_nr_paragrafos(dados)
+                if sum(len(x) for x in pars) < 200 and not revog:
+                    raise RuntimeError("texto curto demais (PDF escaneado?)")
+            except Exception as e:  # noqa: BLE001
+                falhas.append(f"{nome}: {e}")
+                ger.manter(nome)
+                continue
+            rotulo = f"NR-{n['nr']}" + (f", Anexo {aid}" if aid else "")
+            meta = {
+                "id": rotulo,
+                "fonte": "Normas Regulamentadoras (Ministério do Trabalho e Emprego)",
+                "tipo": "norma regulamentadora",
+                "titulo": (n["titulo"] if not aid else re.sub(
+                    r"^NR-?\s*\d+\s*-\s*(ANEXO\s+\S+\s*-\s*)?", "", p["rotulo"], flags=re.I)).strip(),
+                "situacao": "revogada" if revog else "vigente",
+                "url": p["url"],
+                "pagina": n["pagina"],
+            }
+            ger.add(nome, meta, f"{rotulo} — {meta['titulo']}", pars)
+    return falhas
+
+
 # ---------------------------------------------------------- fontes
-PLANALTO = "https://www.planalto.gov.br/ccivil_03/"
+PLANALTO ="https://www.planalto.gov.br/ccivil_03/"
 LEIS = [
     ("CLT", "CLT (Decreto-Lei 5.452/1943)", "clt", PLANALTO + "decreto-lei/del5452.htm"),
     ("CF", "Constituição Federal de 1988", "cf", PLANALTO + "constituicao/constituicao.htm"),
@@ -519,7 +695,10 @@ LEIS = [
      PLANALTO + "_ato2011-2014/2011/lei/l12506.htm"),
     ("Lei 605/49", "Lei 605/1949 (Repouso semanal remunerado)", "lei-605",
      PLANALTO + "leis/l0605.htm"),
+    ("CC", "Código Civil (Lei 10.406/2002)", "cc", PLANALTO + "leis/2002/l10406compilada.htm"),
 ]
+NRS_LISTA = ("https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/"
+             "seguranca-e-saude-no-trabalho/ctpp-nrs/normas-regulamentadoras-nrs")
 TST_PAG_LIVRO = "https://www.tst.jus.br/livro-de-sumulas-ojs-e-pns"
 TST_LIVRO_PADRAO = "https://www.tst.jus.br/documents/d/guest/livrointernet-12-pdf"
 TST_PAG_JURIS = "https://www.tst.jus.br/jurisprudencia"
@@ -577,6 +756,33 @@ def executar(offline: bool) -> tuple[dict, list[dict], list[dict]]:
         fonte = {"sigla": sigla, "nome": nome, "url": url}
         g = Gerador(f"legislacao/{pasta}")
         rodar(nome, url, f"{pasta}.html", lambda d, f=fonte, g=g: extrair_lei(d, f, g), [g])
+
+    t0 = time.time()
+    reg = {"fonte": "Normas Regulamentadoras (MTE)", "url": NRS_LISTA, "coletado_em": HOJE}
+    gnr = Gerador("nrs")
+    try:
+        nrs = descobrir_nrs(offline)
+        falhas = coletar_nrs(nrs, gnr, offline)
+        falhas += [f"NR-{n['nr']}: página não abriu ({n['erro']})" for n in nrs if n.get("erro")]
+        falhas += [f"NR-{n['nr']}: nenhum PDF achado na página" for n in nrs
+                   if not n["pdfs"] and not n.get("erro")]
+        total = gnr.gravar(mudancas)
+        indice.extend(gnr.indice)
+        if total == 0:
+            raise RuntimeError("nenhum verbete extraido")
+        reg.update(status="ok", verbetes=total)
+        if falhas:
+            reg["avisos"] = falhas[:30]
+            for f in falhas:
+                log(f"  aviso NR: {f}")
+        log(f"OK   Normas Regulamentadoras: {total} verbetes, {len(falhas)} avisos "
+            f"({time.time() - t0:.0f}s)")
+    except Exception as e:  # noqa: BLE001
+        reg.update(status="FALHA", erro=str(e)[:300])
+        log(f"FALHA Normas Regulamentadoras: {e}")
+        log(traceback.format_exc())
+        indice.extend(indice_existente(gnr.pasta))
+    status.append(reg)
 
     url = descobrir_link(TST_PAG_LIVRO, r"livrointernet-[^\"]*-pdf", TST_LIVRO_PADRAO, offline)
     gs = {v[0]: Gerador(f"tst/{v[0]}") for v in TIPOS_TST.values()}
@@ -679,8 +885,8 @@ def git(*args: str) -> str:
 
 def publicar(mudancas: dict) -> None:
     git("add", "-A", "verbetes", "INDICE.md", "indice.json", "fontes.json",
-        "ULTIMA_ATUALIZACAO.md")
-    if not git("status", "--porcelain", "--", "verbetes", "indice.json"):
+        "ULTIMA_ATUALIZACAO.md", "guias")
+    if not git("status", "--porcelain", "--", "verbetes", "indice.json", "guias"):
         log("Git: nenhum verbete mudou; sem commit.")
         git("reset", "-q")
         return

@@ -1,21 +1,23 @@
 # Índice da Base Trabalhista
 
-Gerado em 2026-12-08. Um arquivo por verbete em `verbetes/`. Busca rápida: `indice.json` (campos id, titulo, situacao, arquivo).
+Gerado em 2026-12-09. Um arquivo por verbete em `verbetes/`. Busca rápida: `indice.json` (campos id, titulo, situacao, arquivo).
 
 | Fonte | Situação da última coleta | Último sucesso | Verbetes |
 |---|---|---|---|
-| [CLT (Decreto-Lei 5.452/1943)](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm) | ok | 2026-12-08 | 837 |
-| [Constituição Federal de 1988](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm) | ok | 2026-12-08 | 415 |
-| [Código de Processo Civil (Lei 13.105/2015)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm) | ok | 2026-12-08 | 1073 |
-| [Lei 8.213/1991 (Benefícios da Previdência)](https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm) | ok | 2026-12-08 | 156 |
-| [Lei 8.036/1990 (FGTS)](https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm) | ok | 2026-12-08 | 48 |
-| [Lei 5.584/1970 (Processo do Trabalho)](https://www.planalto.gov.br/ccivil_03/leis/l5584.htm) | ok | 2026-12-08 | 19 |
-| [Lei 12.506/2011 (Aviso prévio proporcional)](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12506.htm) | ok | 2026-12-08 | 2 |
-| [Lei 605/1949 (Repouso semanal remunerado)](https://www.planalto.gov.br/ccivil_03/leis/l0605.htm) | ok | 2026-12-08 | 15 |
-| [TST — Livro de Súmulas, OJs e PNs](https://www.tst.jus.br/documents/d/guest/livrointernet-12-pdf) | ok | 2026-12-08 | 1292 |
-| [TST — Precedentes Trabalhistas (STF/TST)](https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025) | ok | 2026-12-08 | 720 |
-| [TRT-12 — Súmulas](https://portal.trt12.jus.br/uniformiza%C3%A7%C3%A3odejurisprud%C3%AAncias%C3%BAmulastrtsc) | ok | 2026-12-08 | 136 |
-| [TRT-12 — Teses Jurídicas](https://portal.trt12.jus.br/teses-juridicas) | ok | 2026-12-08 | 30 |
+| [CLT (Decreto-Lei 5.452/1943)](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm) | ok | 2026-12-09 | 837 |
+| [Constituição Federal de 1988](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm) | ok | 2026-12-09 | 415 |
+| [Código de Processo Civil (Lei 13.105/2015)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm) | ok | 2026-12-09 | 1073 |
+| [Lei 8.213/1991 (Benefícios da Previdência)](https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm) | ok | 2026-12-09 | 156 |
+| [Lei 8.036/1990 (FGTS)](https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm) | ok | 2026-12-09 | 48 |
+| [Lei 5.584/1970 (Processo do Trabalho)](https://www.planalto.gov.br/ccivil_03/leis/l5584.htm) | ok | 2026-12-09 | 19 |
+| [Lei 12.506/2011 (Aviso prévio proporcional)](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12506.htm) | ok | 2026-12-09 | 2 |
+| [Lei 605/1949 (Repouso semanal remunerado)](https://www.planalto.gov.br/ccivil_03/leis/l0605.htm) | ok | 2026-12-09 | 15 |
+| [Código Civil (Lei 10.406/2002)](https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm) | ok | 2026-12-09 | 2083 |
+| [Normas Regulamentadoras (MTE)](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/ctpp-nrs/normas-regulamentadoras-nrs) | ok | 2026-12-09 | 56 |
+| [TST — Livro de Súmulas, OJs e PNs](https://www.tst.jus.br/documents/d/guest/livrointernet-12-pdf) | ok | 2026-12-09 | 1292 |
+| [TST — Precedentes Trabalhistas (STF/TST)](https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025) | ok | 2026-12-09 | 720 |
+| [TRT-12 — Súmulas](https://portal.trt12.jus.br/uniformiza%C3%A7%C3%A3odejurisprud%C3%AAncias%C3%BAmulastrtsc) | ok | 2026-12-09 | 136 |
+| [TRT-12 — Teses Jurídicas](https://portal.trt12.jus.br/teses-juridicas) | ok | 2026-12-09 | 30 |
 
 ## legislacao/clt
 
@@ -2605,6 +2607,2151 @@ Gerado em 2026-12-08. Um arquivo por verbete em `verbetes/`. Busca rápida: `ind
 - [Lei 605/49 — Art. 14](verbetes/legislacao/lei-605/art-0014.md)
 - [Lei 605/49 — Art. 15](verbetes/legislacao/lei-605/art-0015.md)
 - [Lei 605/49 — Art. 16](verbetes/legislacao/lei-605/art-0016.md)
+
+## legislacao/cc
+
+- [CC — Art. 1](verbetes/legislacao/cc/art-0001.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO I Da Personalidade e da Capacidade
+- [CC — Art. 2](verbetes/legislacao/cc/art-0002.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO I Da Personalidade e da Capacidade
+- [CC — Art. 3](verbetes/legislacao/cc/art-0003.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO I Da Personalidade e da Capacidade
+- [CC — Art. 4](verbetes/legislacao/cc/art-0004.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO I Da Personalidade e da Capacidade
+- [CC — Art. 5](verbetes/legislacao/cc/art-0005.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO I Da Personalidade e da Capacidade
+- [CC — Art. 6](verbetes/legislacao/cc/art-0006.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO I Da Personalidade e da Capacidade
+- [CC — Art. 7](verbetes/legislacao/cc/art-0007.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO I Da Personalidade e da Capacidade
+- [CC — Art. 8](verbetes/legislacao/cc/art-0008.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO I Da Personalidade e da Capacidade
+- [CC — Art. 9](verbetes/legislacao/cc/art-0009.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO I Da Personalidade e da Capacidade
+- [CC — Art. 10](verbetes/legislacao/cc/art-0010.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO I Da Personalidade e da Capacidade
+- [CC — Art. 11](verbetes/legislacao/cc/art-0011.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO II Dos Direitos da Personalidade
+- [CC — Art. 12](verbetes/legislacao/cc/art-0012.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO II Dos Direitos da Personalidade
+- [CC — Art. 13](verbetes/legislacao/cc/art-0013.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO II Dos Direitos da Personalidade
+- [CC — Art. 14](verbetes/legislacao/cc/art-0014.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO II Dos Direitos da Personalidade
+- [CC — Art. 15](verbetes/legislacao/cc/art-0015.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO II Dos Direitos da Personalidade
+- [CC — Art. 16](verbetes/legislacao/cc/art-0016.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO II Dos Direitos da Personalidade
+- [CC — Art. 17](verbetes/legislacao/cc/art-0017.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO II Dos Direitos da Personalidade
+- [CC — Art. 18](verbetes/legislacao/cc/art-0018.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO II Dos Direitos da Personalidade
+- [CC — Art. 19](verbetes/legislacao/cc/art-0019.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO II Dos Direitos da Personalidade
+- [CC — Art. 20](verbetes/legislacao/cc/art-0020.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO II Dos Direitos da Personalidade
+- [CC — Art. 21](verbetes/legislacao/cc/art-0021.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO II Dos Direitos da Personalidade
+- [CC — Art. 22](verbetes/legislacao/cc/art-0022.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO III Da Ausência > Seção I Da Curadoria dos Bens do Ausente
+- [CC — Art. 23](verbetes/legislacao/cc/art-0023.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO III Da Ausência > Seção I Da Curadoria dos Bens do Ausente
+- [CC — Art. 24](verbetes/legislacao/cc/art-0024.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO III Da Ausência > Seção I Da Curadoria dos Bens do Ausente
+- [CC — Art. 25](verbetes/legislacao/cc/art-0025.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO III Da Ausência > Seção I Da Curadoria dos Bens do Ausente
+- [CC — Art. 26](verbetes/legislacao/cc/art-0026.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO III Da Ausência > Seção II Da Sucessão Provisória
+- [CC — Art. 27](verbetes/legislacao/cc/art-0027.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO III Da Ausência > Seção II Da Sucessão Provisória
+- [CC — Art. 28](verbetes/legislacao/cc/art-0028.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO III Da Ausência > Seção II Da Sucessão Provisória
+- [CC — Art. 29](verbetes/legislacao/cc/art-0029.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO III Da Ausência > Seção II Da Sucessão Provisória
+- [CC — Art. 30](verbetes/legislacao/cc/art-0030.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO III Da Ausência > Seção II Da Sucessão Provisória
+- [CC — Art. 31](verbetes/legislacao/cc/art-0031.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO III Da Ausência > Seção II Da Sucessão Provisória
+- [CC — Art. 32](verbetes/legislacao/cc/art-0032.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO III Da Ausência > Seção II Da Sucessão Provisória
+- [CC — Art. 33](verbetes/legislacao/cc/art-0033.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO III Da Ausência > Seção II Da Sucessão Provisória
+- [CC — Art. 34](verbetes/legislacao/cc/art-0034.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO III Da Ausência > Seção II Da Sucessão Provisória
+- [CC — Art. 35](verbetes/legislacao/cc/art-0035.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO III Da Ausência > Seção II Da Sucessão Provisória
+- [CC — Art. 36](verbetes/legislacao/cc/art-0036.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO III Da Ausência > Seção II Da Sucessão Provisória
+- [CC — Art. 37](verbetes/legislacao/cc/art-0037.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO III Da Ausência > Seção III Da Sucessão Definitiva
+- [CC — Art. 38](verbetes/legislacao/cc/art-0038.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO III Da Ausência > Seção III Da Sucessão Definitiva
+- [CC — Art. 39](verbetes/legislacao/cc/art-0039.md) — LIVRO I DAS PESSOAS > TÍTULO I DAS PESSOAS NATURAIS > CAPÍTULO III Da Ausência > Seção III Da Sucessão Definitiva
+- [CC — Art. 40](verbetes/legislacao/cc/art-0040.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO I Disposições Gerais
+- [CC — Art. 41](verbetes/legislacao/cc/art-0041.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO I Disposições Gerais
+- [CC — Art. 42](verbetes/legislacao/cc/art-0042.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO I Disposições Gerais
+- [CC — Art. 43](verbetes/legislacao/cc/art-0043.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO I Disposições Gerais
+- [CC — Art. 44](verbetes/legislacao/cc/art-0044.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO I Disposições Gerais
+- [CC — Art. 45](verbetes/legislacao/cc/art-0045.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO I Disposições Gerais
+- [CC — Art. 46](verbetes/legislacao/cc/art-0046.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO I Disposições Gerais
+- [CC — Art. 47](verbetes/legislacao/cc/art-0047.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO I Disposições Gerais
+- [CC — Art. 48](verbetes/legislacao/cc/art-0048.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO I Disposições Gerais
+- [CC — Art. 48-A](verbetes/legislacao/cc/art-0048-A.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO I Disposições Gerais
+- [CC — Art. 49](verbetes/legislacao/cc/art-0049.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO I Disposições Gerais
+- [CC — Art. 49-A](verbetes/legislacao/cc/art-0049-A.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO I Disposições Gerais
+- [CC — Art. 50](verbetes/legislacao/cc/art-0050.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO I Disposições Gerais
+- [CC — Art. 51](verbetes/legislacao/cc/art-0051.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO I Disposições Gerais
+- [CC — Art. 52](verbetes/legislacao/cc/art-0052.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO I Disposições Gerais
+- [CC — Art. 53](verbetes/legislacao/cc/art-0053.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO II DAS ASSOCIAÇÕES
+- [CC — Art. 54](verbetes/legislacao/cc/art-0054.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO II DAS ASSOCIAÇÕES
+- [CC — Art. 55](verbetes/legislacao/cc/art-0055.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO II DAS ASSOCIAÇÕES
+- [CC — Art. 56](verbetes/legislacao/cc/art-0056.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO II DAS ASSOCIAÇÕES
+- [CC — Art. 57](verbetes/legislacao/cc/art-0057.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO II DAS ASSOCIAÇÕES
+- [CC — Art. 58](verbetes/legislacao/cc/art-0058.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO II DAS ASSOCIAÇÕES
+- [CC — Art. 59](verbetes/legislacao/cc/art-0059.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO II DAS ASSOCIAÇÕES
+- [CC — Art. 60](verbetes/legislacao/cc/art-0060.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO II DAS ASSOCIAÇÕES
+- [CC — Art. 61](verbetes/legislacao/cc/art-0061.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO II DAS ASSOCIAÇÕES
+- [CC — Art. 62](verbetes/legislacao/cc/art-0062.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO III DAS FUNDAÇÕES
+- [CC — Art. 63](verbetes/legislacao/cc/art-0063.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO III DAS FUNDAÇÕES
+- [CC — Art. 64](verbetes/legislacao/cc/art-0064.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO III DAS FUNDAÇÕES
+- [CC — Art. 65](verbetes/legislacao/cc/art-0065.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO III DAS FUNDAÇÕES
+- [CC — Art. 66](verbetes/legislacao/cc/art-0066.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO III DAS FUNDAÇÕES
+- [CC — Art. 67](verbetes/legislacao/cc/art-0067.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO III DAS FUNDAÇÕES
+- [CC — Art. 68](verbetes/legislacao/cc/art-0068.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO III DAS FUNDAÇÕES
+- [CC — Art. 69](verbetes/legislacao/cc/art-0069.md) — LIVRO I DAS PESSOAS > TÍTULO II DAS PESSOAS JURÍDICAS > CAPÍTULO III DAS FUNDAÇÕES
+- [CC — Art. 70](verbetes/legislacao/cc/art-0070.md) — LIVRO I DAS PESSOAS > TÍTULO III Do Domicílio
+- [CC — Art. 71](verbetes/legislacao/cc/art-0071.md) — LIVRO I DAS PESSOAS > TÍTULO III Do Domicílio
+- [CC — Art. 72](verbetes/legislacao/cc/art-0072.md) — LIVRO I DAS PESSOAS > TÍTULO III Do Domicílio
+- [CC — Art. 73](verbetes/legislacao/cc/art-0073.md) — LIVRO I DAS PESSOAS > TÍTULO III Do Domicílio
+- [CC — Art. 74](verbetes/legislacao/cc/art-0074.md) — LIVRO I DAS PESSOAS > TÍTULO III Do Domicílio
+- [CC — Art. 75](verbetes/legislacao/cc/art-0075.md) — LIVRO I DAS PESSOAS > TÍTULO III Do Domicílio
+- [CC — Art. 76](verbetes/legislacao/cc/art-0076.md) — LIVRO I DAS PESSOAS > TÍTULO III Do Domicílio
+- [CC — Art. 77](verbetes/legislacao/cc/art-0077.md) — LIVRO I DAS PESSOAS > TÍTULO III Do Domicílio
+- [CC — Art. 78](verbetes/legislacao/cc/art-0078.md) — LIVRO I DAS PESSOAS > TÍTULO III Do Domicílio
+- [CC — Art. 79](verbetes/legislacao/cc/art-0079.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO I Dos Bens Considerados em Si Mesmos > Seção I Dos Bens Imóveis
+- [CC — Art. 80](verbetes/legislacao/cc/art-0080.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO I Dos Bens Considerados em Si Mesmos > Seção I Dos Bens Imóveis
+- [CC — Art. 81](verbetes/legislacao/cc/art-0081.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO I Dos Bens Considerados em Si Mesmos > Seção I Dos Bens Imóveis
+- [CC — Art. 82](verbetes/legislacao/cc/art-0082.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO I Dos Bens Considerados em Si Mesmos > Seção II Dos Bens Móveis
+- [CC — Art. 83](verbetes/legislacao/cc/art-0083.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO I Dos Bens Considerados em Si Mesmos > Seção II Dos Bens Móveis
+- [CC — Art. 84](verbetes/legislacao/cc/art-0084.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO I Dos Bens Considerados em Si Mesmos > Seção II Dos Bens Móveis
+- [CC — Art. 85](verbetes/legislacao/cc/art-0085.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO I Dos Bens Considerados em Si Mesmos > Seção III Dos Bens Fungíve
+- [CC — Art. 86](verbetes/legislacao/cc/art-0086.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO I Dos Bens Considerados em Si Mesmos > Seção III Dos Bens Fungíve
+- [CC — Art. 87](verbetes/legislacao/cc/art-0087.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO I Dos Bens Considerados em Si Mesmos > Seção IV Dos Bens Divisíve
+- [CC — Art. 88](verbetes/legislacao/cc/art-0088.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO I Dos Bens Considerados em Si Mesmos > Seção IV Dos Bens Divisíve
+- [CC — Art. 89](verbetes/legislacao/cc/art-0089.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO I Dos Bens Considerados em Si Mesmos > Seção V Dos Bens Singulare
+- [CC — Art. 90](verbetes/legislacao/cc/art-0090.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO I Dos Bens Considerados em Si Mesmos > Seção V Dos Bens Singulare
+- [CC — Art. 91](verbetes/legislacao/cc/art-0091.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO I Dos Bens Considerados em Si Mesmos > Seção V Dos Bens Singulare
+- [CC — Art. 92](verbetes/legislacao/cc/art-0092.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO II Dos Bens Reciprocamente Considerados
+- [CC — Art. 93](verbetes/legislacao/cc/art-0093.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO II Dos Bens Reciprocamente Considerados
+- [CC — Art. 94](verbetes/legislacao/cc/art-0094.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO II Dos Bens Reciprocamente Considerados
+- [CC — Art. 95](verbetes/legislacao/cc/art-0095.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO II Dos Bens Reciprocamente Considerados
+- [CC — Art. 96](verbetes/legislacao/cc/art-0096.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO II Dos Bens Reciprocamente Considerados
+- [CC — Art. 97](verbetes/legislacao/cc/art-0097.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO II Dos Bens Reciprocamente Considerados
+- [CC — Art. 98](verbetes/legislacao/cc/art-0098.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO III Dos Bens Públicos
+- [CC — Art. 99](verbetes/legislacao/cc/art-0099.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO III Dos Bens Públicos
+- [CC — Art. 100](verbetes/legislacao/cc/art-0100.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO III Dos Bens Públicos
+- [CC — Art. 101](verbetes/legislacao/cc/art-0101.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO III Dos Bens Públicos
+- [CC — Art. 102](verbetes/legislacao/cc/art-0102.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO III Dos Bens Públicos
+- [CC — Art. 103](verbetes/legislacao/cc/art-0103.md) — LIVRO II DOS BENS > TÍTULO ÚNICO Das Diferentes Classes de Bens > CAPÍTULO III Dos Bens Públicos
+- [CC — Art. 104](verbetes/legislacao/cc/art-0104.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO I Disposições Gerais
+- [CC — Art. 105](verbetes/legislacao/cc/art-0105.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO I Disposições Gerais
+- [CC — Art. 106](verbetes/legislacao/cc/art-0106.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO I Disposições Gerais
+- [CC — Art. 107](verbetes/legislacao/cc/art-0107.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO I Disposições Gerais
+- [CC — Art. 108](verbetes/legislacao/cc/art-0108.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO I Disposições Gerais
+- [CC — Art. 109](verbetes/legislacao/cc/art-0109.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO I Disposições Gerais
+- [CC — Art. 110](verbetes/legislacao/cc/art-0110.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO I Disposições Gerais
+- [CC — Art. 111](verbetes/legislacao/cc/art-0111.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO I Disposições Gerais
+- [CC — Art. 112](verbetes/legislacao/cc/art-0112.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO I Disposições Gerais
+- [CC — Art. 113](verbetes/legislacao/cc/art-0113.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO I Disposições Gerais
+- [CC — Art. 114](verbetes/legislacao/cc/art-0114.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO I Disposições Gerais
+- [CC — Art. 115](verbetes/legislacao/cc/art-0115.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO II Da Representação
+- [CC — Art. 116](verbetes/legislacao/cc/art-0116.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO II Da Representação
+- [CC — Art. 117](verbetes/legislacao/cc/art-0117.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO II Da Representação
+- [CC — Art. 118](verbetes/legislacao/cc/art-0118.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO II Da Representação
+- [CC — Art. 119](verbetes/legislacao/cc/art-0119.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO II Da Representação
+- [CC — Art. 120](verbetes/legislacao/cc/art-0120.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO II Da Representação
+- [CC — Art. 121](verbetes/legislacao/cc/art-0121.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO III Da Condição, do Termo e do Encargo
+- [CC — Art. 122](verbetes/legislacao/cc/art-0122.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO III Da Condição, do Termo e do Encargo
+- [CC — Art. 123](verbetes/legislacao/cc/art-0123.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO III Da Condição, do Termo e do Encargo
+- [CC — Art. 124](verbetes/legislacao/cc/art-0124.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO III Da Condição, do Termo e do Encargo
+- [CC — Art. 125](verbetes/legislacao/cc/art-0125.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO III Da Condição, do Termo e do Encargo
+- [CC — Art. 126](verbetes/legislacao/cc/art-0126.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO III Da Condição, do Termo e do Encargo
+- [CC — Art. 127](verbetes/legislacao/cc/art-0127.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO III Da Condição, do Termo e do Encargo
+- [CC — Art. 128](verbetes/legislacao/cc/art-0128.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO III Da Condição, do Termo e do Encargo
+- [CC — Art. 129](verbetes/legislacao/cc/art-0129.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO III Da Condição, do Termo e do Encargo
+- [CC — Art. 130](verbetes/legislacao/cc/art-0130.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO III Da Condição, do Termo e do Encargo
+- [CC — Art. 131](verbetes/legislacao/cc/art-0131.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO III Da Condição, do Termo e do Encargo
+- [CC — Art. 132](verbetes/legislacao/cc/art-0132.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO III Da Condição, do Termo e do Encargo
+- [CC — Art. 133](verbetes/legislacao/cc/art-0133.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO III Da Condição, do Termo e do Encargo
+- [CC — Art. 134](verbetes/legislacao/cc/art-0134.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO III Da Condição, do Termo e do Encargo
+- [CC — Art. 135](verbetes/legislacao/cc/art-0135.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO III Da Condição, do Termo e do Encargo
+- [CC — Art. 136](verbetes/legislacao/cc/art-0136.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO III Da Condição, do Termo e do Encargo
+- [CC — Art. 137](verbetes/legislacao/cc/art-0137.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO III Da Condição, do Termo e do Encargo
+- [CC — Art. 138](verbetes/legislacao/cc/art-0138.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção I Do Erro ou Ignorância
+- [CC — Art. 139](verbetes/legislacao/cc/art-0139.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção I Do Erro ou Ignorância
+- [CC — Art. 140](verbetes/legislacao/cc/art-0140.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção I Do Erro ou Ignorância
+- [CC — Art. 141](verbetes/legislacao/cc/art-0141.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção I Do Erro ou Ignorância
+- [CC — Art. 142](verbetes/legislacao/cc/art-0142.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção I Do Erro ou Ignorância
+- [CC — Art. 143](verbetes/legislacao/cc/art-0143.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção I Do Erro ou Ignorância
+- [CC — Art. 144](verbetes/legislacao/cc/art-0144.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção I Do Erro ou Ignorância
+- [CC — Art. 145](verbetes/legislacao/cc/art-0145.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção II Do Dolo
+- [CC — Art. 146](verbetes/legislacao/cc/art-0146.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção II Do Dolo
+- [CC — Art. 147](verbetes/legislacao/cc/art-0147.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção II Do Dolo
+- [CC — Art. 148](verbetes/legislacao/cc/art-0148.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção II Do Dolo
+- [CC — Art. 149](verbetes/legislacao/cc/art-0149.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção II Do Dolo
+- [CC — Art. 150](verbetes/legislacao/cc/art-0150.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção II Do Dolo
+- [CC — Art. 151](verbetes/legislacao/cc/art-0151.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção III Da Coação
+- [CC — Art. 152](verbetes/legislacao/cc/art-0152.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção III Da Coação
+- [CC — Art. 153](verbetes/legislacao/cc/art-0153.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção III Da Coação
+- [CC — Art. 154](verbetes/legislacao/cc/art-0154.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção III Da Coação
+- [CC — Art. 155](verbetes/legislacao/cc/art-0155.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção III Da Coação
+- [CC — Art. 156](verbetes/legislacao/cc/art-0156.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção IV Do Estado de Perigo
+- [CC — Art. 157](verbetes/legislacao/cc/art-0157.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção V Da Lesão
+- [CC — Art. 158](verbetes/legislacao/cc/art-0158.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção VI Da Fraude Contra Cred
+- [CC — Art. 159](verbetes/legislacao/cc/art-0159.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção VI Da Fraude Contra Cred
+- [CC — Art. 160](verbetes/legislacao/cc/art-0160.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção VI Da Fraude Contra Cred
+- [CC — Art. 161](verbetes/legislacao/cc/art-0161.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção VI Da Fraude Contra Cred
+- [CC — Art. 162](verbetes/legislacao/cc/art-0162.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção VI Da Fraude Contra Cred
+- [CC — Art. 163](verbetes/legislacao/cc/art-0163.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção VI Da Fraude Contra Cred
+- [CC — Art. 164](verbetes/legislacao/cc/art-0164.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção VI Da Fraude Contra Cred
+- [CC — Art. 165](verbetes/legislacao/cc/art-0165.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO IV Dos Defeitos do Negócio Jurídico > Seção VI Da Fraude Contra Cred
+- [CC — Art. 166](verbetes/legislacao/cc/art-0166.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO V Da Invalidade do Negócio Jurídico
+- [CC — Art. 167](verbetes/legislacao/cc/art-0167.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO V Da Invalidade do Negócio Jurídico
+- [CC — Art. 168](verbetes/legislacao/cc/art-0168.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO V Da Invalidade do Negócio Jurídico
+- [CC — Art. 169](verbetes/legislacao/cc/art-0169.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO V Da Invalidade do Negócio Jurídico
+- [CC — Art. 170](verbetes/legislacao/cc/art-0170.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO V Da Invalidade do Negócio Jurídico
+- [CC — Art. 171](verbetes/legislacao/cc/art-0171.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO V Da Invalidade do Negócio Jurídico
+- [CC — Art. 172](verbetes/legislacao/cc/art-0172.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO V Da Invalidade do Negócio Jurídico
+- [CC — Art. 173](verbetes/legislacao/cc/art-0173.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO V Da Invalidade do Negócio Jurídico
+- [CC — Art. 174](verbetes/legislacao/cc/art-0174.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO V Da Invalidade do Negócio Jurídico
+- [CC — Art. 175](verbetes/legislacao/cc/art-0175.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO V Da Invalidade do Negócio Jurídico
+- [CC — Art. 176](verbetes/legislacao/cc/art-0176.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO V Da Invalidade do Negócio Jurídico
+- [CC — Art. 177](verbetes/legislacao/cc/art-0177.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO V Da Invalidade do Negócio Jurídico
+- [CC — Art. 178](verbetes/legislacao/cc/art-0178.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO V Da Invalidade do Negócio Jurídico
+- [CC — Art. 179](verbetes/legislacao/cc/art-0179.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO V Da Invalidade do Negócio Jurídico
+- [CC — Art. 180](verbetes/legislacao/cc/art-0180.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO V Da Invalidade do Negócio Jurídico
+- [CC — Art. 181](verbetes/legislacao/cc/art-0181.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO V Da Invalidade do Negócio Jurídico
+- [CC — Art. 182](verbetes/legislacao/cc/art-0182.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO V Da Invalidade do Negócio Jurídico
+- [CC — Art. 183](verbetes/legislacao/cc/art-0183.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO V Da Invalidade do Negócio Jurídico
+- [CC — Art. 184](verbetes/legislacao/cc/art-0184.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO I Do Negócio Jurídico > CAPÍTULO V Da Invalidade do Negócio Jurídico
+- [CC — Art. 185](verbetes/legislacao/cc/art-0185.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO II Dos Atos Jurídicos Lícitos
+- [CC — Art. 186](verbetes/legislacao/cc/art-0186.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO III Dos Atos Ilícitos
+- [CC — Art. 187](verbetes/legislacao/cc/art-0187.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO III Dos Atos Ilícitos
+- [CC — Art. 188](verbetes/legislacao/cc/art-0188.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO III Dos Atos Ilícitos
+- [CC — Art. 189](verbetes/legislacao/cc/art-0189.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO I Da Prescrição > Seção I Disposições Gerais
+- [CC — Art. 190](verbetes/legislacao/cc/art-0190.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO I Da Prescrição > Seção I Disposições Gerais
+- [CC — Art. 191](verbetes/legislacao/cc/art-0191.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO I Da Prescrição > Seção I Disposições Gerais
+- [CC — Art. 192](verbetes/legislacao/cc/art-0192.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO I Da Prescrição > Seção I Disposições Gerais
+- [CC — Art. 193](verbetes/legislacao/cc/art-0193.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO I Da Prescrição > Seção I Disposições Gerais
+- [CC — Art. 194](verbetes/legislacao/cc/art-0194.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO I Da Prescrição > Seção I Disposições Gerais — *revogado/vetado*
+- [CC — Art. 195](verbetes/legislacao/cc/art-0195.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO I Da Prescrição > Seção I Disposições Gerais
+- [CC — Art. 196](verbetes/legislacao/cc/art-0196.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO I Da Prescrição > Seção I Disposições Gerais
+- [CC — Art. 197](verbetes/legislacao/cc/art-0197.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO I Da Prescrição > Seção II Das Causas que Impedem ou Susp
+- [CC — Art. 198](verbetes/legislacao/cc/art-0198.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO I Da Prescrição > Seção II Das Causas que Impedem ou Susp
+- [CC — Art. 199](verbetes/legislacao/cc/art-0199.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO I Da Prescrição > Seção II Das Causas que Impedem ou Susp
+- [CC — Art. 200](verbetes/legislacao/cc/art-0200.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO I Da Prescrição > Seção II Das Causas que Impedem ou Susp
+- [CC — Art. 201](verbetes/legislacao/cc/art-0201.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO I Da Prescrição > Seção II Das Causas que Impedem ou Susp
+- [CC — Art. 202](verbetes/legislacao/cc/art-0202.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO I Da Prescrição > Seção III Das Causas que Interrompem a 
+- [CC — Art. 203](verbetes/legislacao/cc/art-0203.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO I Da Prescrição > Seção III Das Causas que Interrompem a 
+- [CC — Art. 204](verbetes/legislacao/cc/art-0204.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO I Da Prescrição > Seção III Das Causas que Interrompem a 
+- [CC — Art. 205](verbetes/legislacao/cc/art-0205.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO I Da Prescrição > Seção IV Dos Prazos da Prescrição
+- [CC — Art. 206](verbetes/legislacao/cc/art-0206.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO I Da Prescrição > Seção IV Dos Prazos da Prescrição
+- [CC — Art. 206-A](verbetes/legislacao/cc/art-0206-A.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO I Da Prescrição > Seção IV Dos Prazos da Prescrição
+- [CC — Art. 207](verbetes/legislacao/cc/art-0207.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO II Da Decadência
+- [CC — Art. 208](verbetes/legislacao/cc/art-0208.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO II Da Decadência
+- [CC — Art. 209](verbetes/legislacao/cc/art-0209.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO II Da Decadência
+- [CC — Art. 210](verbetes/legislacao/cc/art-0210.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO II Da Decadência
+- [CC — Art. 211](verbetes/legislacao/cc/art-0211.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO IV Da Prescrição e da Decadência > CAPÍTULO II Da Decadência
+- [CC — Art. 212](verbetes/legislacao/cc/art-0212.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova
+- [CC — Art. 213](verbetes/legislacao/cc/art-0213.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova
+- [CC — Art. 214](verbetes/legislacao/cc/art-0214.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova
+- [CC — Art. 215](verbetes/legislacao/cc/art-0215.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova
+- [CC — Art. 216](verbetes/legislacao/cc/art-0216.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova
+- [CC — Art. 217](verbetes/legislacao/cc/art-0217.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova
+- [CC — Art. 218](verbetes/legislacao/cc/art-0218.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova
+- [CC — Art. 219](verbetes/legislacao/cc/art-0219.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova
+- [CC — Art. 220](verbetes/legislacao/cc/art-0220.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova
+- [CC — Art. 221](verbetes/legislacao/cc/art-0221.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova
+- [CC — Art. 222](verbetes/legislacao/cc/art-0222.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova
+- [CC — Art. 223](verbetes/legislacao/cc/art-0223.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova
+- [CC — Art. 224](verbetes/legislacao/cc/art-0224.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova
+- [CC — Art. 225](verbetes/legislacao/cc/art-0225.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova
+- [CC — Art. 226](verbetes/legislacao/cc/art-0226.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova
+- [CC — Art. 227](verbetes/legislacao/cc/art-0227.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova — *revogado/vetado*
+- [CC — Art. 228](verbetes/legislacao/cc/art-0228.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova
+- [CC — Art. 229](verbetes/legislacao/cc/art-0229.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova — *revogado/vetado*
+- [CC — Art. 230](verbetes/legislacao/cc/art-0230.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova — *revogado/vetado*
+- [CC — Art. 231](verbetes/legislacao/cc/art-0231.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova
+- [CC — Art. 232](verbetes/legislacao/cc/art-0232.md) — LIVRO III Dos Fatos Jurídicos > TÍTULO V Da Prova
+- [CC — Art. 233](verbetes/legislacao/cc/art-0233.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO I DAS OBRIGAÇÕES DE DAR > Seção I Da
+- [CC — Art. 234](verbetes/legislacao/cc/art-0234.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO I DAS OBRIGAÇÕES DE DAR > Seção I Da
+- [CC — Art. 235](verbetes/legislacao/cc/art-0235.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO I DAS OBRIGAÇÕES DE DAR > Seção I Da
+- [CC — Art. 236](verbetes/legislacao/cc/art-0236.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO I DAS OBRIGAÇÕES DE DAR > Seção I Da
+- [CC — Art. 237](verbetes/legislacao/cc/art-0237.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO I DAS OBRIGAÇÕES DE DAR > Seção I Da
+- [CC — Art. 238](verbetes/legislacao/cc/art-0238.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO I DAS OBRIGAÇÕES DE DAR > Seção I Da
+- [CC — Art. 239](verbetes/legislacao/cc/art-0239.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO I DAS OBRIGAÇÕES DE DAR > Seção I Da
+- [CC — Art. 240](verbetes/legislacao/cc/art-0240.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO I DAS OBRIGAÇÕES DE DAR > Seção I Da
+- [CC — Art. 241](verbetes/legislacao/cc/art-0241.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO I DAS OBRIGAÇÕES DE DAR > Seção I Da
+- [CC — Art. 242](verbetes/legislacao/cc/art-0242.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO I DAS OBRIGAÇÕES DE DAR > Seção I Da
+- [CC — Art. 243](verbetes/legislacao/cc/art-0243.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO I DAS OBRIGAÇÕES DE DAR > Seção II D
+- [CC — Art. 244](verbetes/legislacao/cc/art-0244.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO I DAS OBRIGAÇÕES DE DAR > Seção II D
+- [CC — Art. 245](verbetes/legislacao/cc/art-0245.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO I DAS OBRIGAÇÕES DE DAR > Seção II D
+- [CC — Art. 246](verbetes/legislacao/cc/art-0246.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO I DAS OBRIGAÇÕES DE DAR > Seção II D
+- [CC — Art. 247](verbetes/legislacao/cc/art-0247.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO II Das Obrigações de Fazer
+- [CC — Art. 248](verbetes/legislacao/cc/art-0248.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO II Das Obrigações de Fazer
+- [CC — Art. 249](verbetes/legislacao/cc/art-0249.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO II Das Obrigações de Fazer
+- [CC — Art. 250](verbetes/legislacao/cc/art-0250.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO III Das Obrigações de Não Fazer
+- [CC — Art. 251](verbetes/legislacao/cc/art-0251.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO III Das Obrigações de Não Fazer
+- [CC — Art. 252](verbetes/legislacao/cc/art-0252.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO IV Das Obrigações Alternativas
+- [CC — Art. 253](verbetes/legislacao/cc/art-0253.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO IV Das Obrigações Alternativas
+- [CC — Art. 254](verbetes/legislacao/cc/art-0254.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO IV Das Obrigações Alternativas
+- [CC — Art. 255](verbetes/legislacao/cc/art-0255.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO IV Das Obrigações Alternativas
+- [CC — Art. 256](verbetes/legislacao/cc/art-0256.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO IV Das Obrigações Alternativas
+- [CC — Art. 257](verbetes/legislacao/cc/art-0257.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO V Das Obrigações Divisíveis e Indivi
+- [CC — Art. 258](verbetes/legislacao/cc/art-0258.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO V Das Obrigações Divisíveis e Indivi
+- [CC — Art. 259](verbetes/legislacao/cc/art-0259.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO V Das Obrigações Divisíveis e Indivi
+- [CC — Art. 260](verbetes/legislacao/cc/art-0260.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO V Das Obrigações Divisíveis e Indivi
+- [CC — Art. 261](verbetes/legislacao/cc/art-0261.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO V Das Obrigações Divisíveis e Indivi
+- [CC — Art. 262](verbetes/legislacao/cc/art-0262.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO V Das Obrigações Divisíveis e Indivi
+- [CC — Art. 263](verbetes/legislacao/cc/art-0263.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO V Das Obrigações Divisíveis e Indivi
+- [CC — Art. 264](verbetes/legislacao/cc/art-0264.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 265](verbetes/legislacao/cc/art-0265.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 266](verbetes/legislacao/cc/art-0266.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 267](verbetes/legislacao/cc/art-0267.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 268](verbetes/legislacao/cc/art-0268.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 269](verbetes/legislacao/cc/art-0269.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 270](verbetes/legislacao/cc/art-0270.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 271](verbetes/legislacao/cc/art-0271.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 272](verbetes/legislacao/cc/art-0272.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 273](verbetes/legislacao/cc/art-0273.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 274](verbetes/legislacao/cc/art-0274.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 275](verbetes/legislacao/cc/art-0275.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 276](verbetes/legislacao/cc/art-0276.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 277](verbetes/legislacao/cc/art-0277.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 278](verbetes/legislacao/cc/art-0278.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 279](verbetes/legislacao/cc/art-0279.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 280](verbetes/legislacao/cc/art-0280.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 281](verbetes/legislacao/cc/art-0281.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 282](verbetes/legislacao/cc/art-0282.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 283](verbetes/legislacao/cc/art-0283.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 284](verbetes/legislacao/cc/art-0284.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 285](verbetes/legislacao/cc/art-0285.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO I DAS MODALIDADES DAS OBRIGAÇÕES > CAPÍTULO VI Das Obrigações Solidárias > Seção
+- [CC — Art. 286](verbetes/legislacao/cc/art-0286.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO II Da Transmissão das Obrigações > CAPÍTULO I Da Cessão de Crédito
+- [CC — Art. 287](verbetes/legislacao/cc/art-0287.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO II Da Transmissão das Obrigações > CAPÍTULO I Da Cessão de Crédito
+- [CC — Art. 288](verbetes/legislacao/cc/art-0288.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO II Da Transmissão das Obrigações > CAPÍTULO I Da Cessão de Crédito
+- [CC — Art. 289](verbetes/legislacao/cc/art-0289.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO II Da Transmissão das Obrigações > CAPÍTULO I Da Cessão de Crédito
+- [CC — Art. 290](verbetes/legislacao/cc/art-0290.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO II Da Transmissão das Obrigações > CAPÍTULO I Da Cessão de Crédito
+- [CC — Art. 291](verbetes/legislacao/cc/art-0291.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO II Da Transmissão das Obrigações > CAPÍTULO I Da Cessão de Crédito
+- [CC — Art. 292](verbetes/legislacao/cc/art-0292.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO II Da Transmissão das Obrigações > CAPÍTULO I Da Cessão de Crédito
+- [CC — Art. 293](verbetes/legislacao/cc/art-0293.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO II Da Transmissão das Obrigações > CAPÍTULO I Da Cessão de Crédito
+- [CC — Art. 294](verbetes/legislacao/cc/art-0294.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO II Da Transmissão das Obrigações > CAPÍTULO I Da Cessão de Crédito
+- [CC — Art. 295](verbetes/legislacao/cc/art-0295.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO II Da Transmissão das Obrigações > CAPÍTULO I Da Cessão de Crédito
+- [CC — Art. 296](verbetes/legislacao/cc/art-0296.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO II Da Transmissão das Obrigações > CAPÍTULO I Da Cessão de Crédito
+- [CC — Art. 297](verbetes/legislacao/cc/art-0297.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO II Da Transmissão das Obrigações > CAPÍTULO I Da Cessão de Crédito
+- [CC — Art. 298](verbetes/legislacao/cc/art-0298.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO II Da Transmissão das Obrigações > CAPÍTULO I Da Cessão de Crédito
+- [CC — Art. 299](verbetes/legislacao/cc/art-0299.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO II Da Transmissão das Obrigações > CAPÍTULO II Da Assunção de Dívida
+- [CC — Art. 300](verbetes/legislacao/cc/art-0300.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO II Da Transmissão das Obrigações > CAPÍTULO II Da Assunção de Dívida
+- [CC — Art. 301](verbetes/legislacao/cc/art-0301.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO II Da Transmissão das Obrigações > CAPÍTULO II Da Assunção de Dívida
+- [CC — Art. 302](verbetes/legislacao/cc/art-0302.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO II Da Transmissão das Obrigações > CAPÍTULO II Da Assunção de Dívida
+- [CC — Art. 303](verbetes/legislacao/cc/art-0303.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO II Da Transmissão das Obrigações > CAPÍTULO II Da Assunção de Dívida
+- [CC — Art. 304](verbetes/legislacao/cc/art-0304.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 305](verbetes/legislacao/cc/art-0305.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 306](verbetes/legislacao/cc/art-0306.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 307](verbetes/legislacao/cc/art-0307.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 308](verbetes/legislacao/cc/art-0308.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 309](verbetes/legislacao/cc/art-0309.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 310](verbetes/legislacao/cc/art-0310.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 311](verbetes/legislacao/cc/art-0311.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 312](verbetes/legislacao/cc/art-0312.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 313](verbetes/legislacao/cc/art-0313.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 314](verbetes/legislacao/cc/art-0314.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 315](verbetes/legislacao/cc/art-0315.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 316](verbetes/legislacao/cc/art-0316.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 317](verbetes/legislacao/cc/art-0317.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 318](verbetes/legislacao/cc/art-0318.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 319](verbetes/legislacao/cc/art-0319.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 320](verbetes/legislacao/cc/art-0320.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 321](verbetes/legislacao/cc/art-0321.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 322](verbetes/legislacao/cc/art-0322.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 323](verbetes/legislacao/cc/art-0323.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 324](verbetes/legislacao/cc/art-0324.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 325](verbetes/legislacao/cc/art-0325.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 326](verbetes/legislacao/cc/art-0326.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 327](verbetes/legislacao/cc/art-0327.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 328](verbetes/legislacao/cc/art-0328.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 329](verbetes/legislacao/cc/art-0329.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 330](verbetes/legislacao/cc/art-0330.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 331](verbetes/legislacao/cc/art-0331.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 332](verbetes/legislacao/cc/art-0332.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 333](verbetes/legislacao/cc/art-0333.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO I Do Pagamento > Seção 
+- [CC — Art. 334](verbetes/legislacao/cc/art-0334.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO II Do Pagamento em Cons
+- [CC — Art. 335](verbetes/legislacao/cc/art-0335.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO II Do Pagamento em Cons
+- [CC — Art. 336](verbetes/legislacao/cc/art-0336.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO II Do Pagamento em Cons
+- [CC — Art. 337](verbetes/legislacao/cc/art-0337.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO II Do Pagamento em Cons
+- [CC — Art. 338](verbetes/legislacao/cc/art-0338.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO II Do Pagamento em Cons
+- [CC — Art. 339](verbetes/legislacao/cc/art-0339.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO II Do Pagamento em Cons
+- [CC — Art. 340](verbetes/legislacao/cc/art-0340.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO II Do Pagamento em Cons
+- [CC — Art. 341](verbetes/legislacao/cc/art-0341.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO II Do Pagamento em Cons
+- [CC — Art. 342](verbetes/legislacao/cc/art-0342.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO II Do Pagamento em Cons
+- [CC — Art. 343](verbetes/legislacao/cc/art-0343.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO II Do Pagamento em Cons
+- [CC — Art. 344](verbetes/legislacao/cc/art-0344.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO II Do Pagamento em Cons
+- [CC — Art. 345](verbetes/legislacao/cc/art-0345.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO II Do Pagamento em Cons
+- [CC — Art. 346](verbetes/legislacao/cc/art-0346.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO III Do Pagamento com Su
+- [CC — Art. 347](verbetes/legislacao/cc/art-0347.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO III Do Pagamento com Su
+- [CC — Art. 348](verbetes/legislacao/cc/art-0348.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO III Do Pagamento com Su
+- [CC — Art. 349](verbetes/legislacao/cc/art-0349.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO III Do Pagamento com Su
+- [CC — Art. 350](verbetes/legislacao/cc/art-0350.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO III Do Pagamento com Su
+- [CC — Art. 351](verbetes/legislacao/cc/art-0351.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO III Do Pagamento com Su
+- [CC — Art. 352](verbetes/legislacao/cc/art-0352.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO IV Da Imputação do Paga
+- [CC — Art. 353](verbetes/legislacao/cc/art-0353.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO IV Da Imputação do Paga
+- [CC — Art. 354](verbetes/legislacao/cc/art-0354.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO IV Da Imputação do Paga
+- [CC — Art. 355](verbetes/legislacao/cc/art-0355.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO IV Da Imputação do Paga
+- [CC — Art. 356](verbetes/legislacao/cc/art-0356.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO V Da Dação em Pagamento
+- [CC — Art. 357](verbetes/legislacao/cc/art-0357.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO V Da Dação em Pagamento
+- [CC — Art. 358](verbetes/legislacao/cc/art-0358.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO V Da Dação em Pagamento
+- [CC — Art. 359](verbetes/legislacao/cc/art-0359.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO V Da Dação em Pagamento
+- [CC — Art. 360](verbetes/legislacao/cc/art-0360.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VI DA NOVAÇÃO
+- [CC — Art. 361](verbetes/legislacao/cc/art-0361.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VI DA NOVAÇÃO
+- [CC — Art. 362](verbetes/legislacao/cc/art-0362.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VI DA NOVAÇÃO
+- [CC — Art. 363](verbetes/legislacao/cc/art-0363.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VI DA NOVAÇÃO
+- [CC — Art. 364](verbetes/legislacao/cc/art-0364.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VI DA NOVAÇÃO
+- [CC — Art. 365](verbetes/legislacao/cc/art-0365.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VI DA NOVAÇÃO
+- [CC — Art. 366](verbetes/legislacao/cc/art-0366.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VI DA NOVAÇÃO
+- [CC — Art. 367](verbetes/legislacao/cc/art-0367.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VI DA NOVAÇÃO
+- [CC — Art. 368](verbetes/legislacao/cc/art-0368.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VII Da Compensação
+- [CC — Art. 369](verbetes/legislacao/cc/art-0369.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VII Da Compensação
+- [CC — Art. 370](verbetes/legislacao/cc/art-0370.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VII Da Compensação
+- [CC — Art. 371](verbetes/legislacao/cc/art-0371.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VII Da Compensação
+- [CC — Art. 372](verbetes/legislacao/cc/art-0372.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VII Da Compensação
+- [CC — Art. 373](verbetes/legislacao/cc/art-0373.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VII Da Compensação
+- [CC — Art. 374](verbetes/legislacao/cc/art-0374.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VII Da Compensação — *revogado/vetado*
+- [CC — Art. 375](verbetes/legislacao/cc/art-0375.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VII Da Compensação
+- [CC — Art. 376](verbetes/legislacao/cc/art-0376.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VII Da Compensação
+- [CC — Art. 377](verbetes/legislacao/cc/art-0377.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VII Da Compensação
+- [CC — Art. 378](verbetes/legislacao/cc/art-0378.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VII Da Compensação
+- [CC — Art. 379](verbetes/legislacao/cc/art-0379.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VII Da Compensação
+- [CC — Art. 380](verbetes/legislacao/cc/art-0380.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VII Da Compensação
+- [CC — Art. 381](verbetes/legislacao/cc/art-0381.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VIII Da Confusão
+- [CC — Art. 382](verbetes/legislacao/cc/art-0382.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VIII Da Confusão
+- [CC — Art. 383](verbetes/legislacao/cc/art-0383.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VIII Da Confusão
+- [CC — Art. 384](verbetes/legislacao/cc/art-0384.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO VIII Da Confusão
+- [CC — Art. 385](verbetes/legislacao/cc/art-0385.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO IX Da Remissão das Dívi
+- [CC — Art. 386](verbetes/legislacao/cc/art-0386.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO IX Da Remissão das Dívi
+- [CC — Art. 387](verbetes/legislacao/cc/art-0387.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO IX Da Remissão das Dívi
+- [CC — Art. 388](verbetes/legislacao/cc/art-0388.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO III Do Adimplemento e Extinção das Obrigações > CAPÍTULO IX Da Remissão das Dívi
+- [CC — Art. 389](verbetes/legislacao/cc/art-0389.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO I Disposições Gerais
+- [CC — Art. 390](verbetes/legislacao/cc/art-0390.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO I Disposições Gerais
+- [CC — Art. 391](verbetes/legislacao/cc/art-0391.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO I Disposições Gerais
+- [CC — Art. 392](verbetes/legislacao/cc/art-0392.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO I Disposições Gerais
+- [CC — Art. 393](verbetes/legislacao/cc/art-0393.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO I Disposições Gerais
+- [CC — Art. 394](verbetes/legislacao/cc/art-0394.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO II Da Mora
+- [CC — Art. 395](verbetes/legislacao/cc/art-0395.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO II Da Mora
+- [CC — Art. 396](verbetes/legislacao/cc/art-0396.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO II Da Mora
+- [CC — Art. 397](verbetes/legislacao/cc/art-0397.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO II Da Mora
+- [CC — Art. 398](verbetes/legislacao/cc/art-0398.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO II Da Mora
+- [CC — Art. 399](verbetes/legislacao/cc/art-0399.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO II Da Mora
+- [CC — Art. 400](verbetes/legislacao/cc/art-0400.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO II Da Mora
+- [CC — Art. 401](verbetes/legislacao/cc/art-0401.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO II Da Mora
+- [CC — Art. 402](verbetes/legislacao/cc/art-0402.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO III Das Perdas e Danos
+- [CC — Art. 403](verbetes/legislacao/cc/art-0403.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO III Das Perdas e Danos
+- [CC — Art. 404](verbetes/legislacao/cc/art-0404.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO III Das Perdas e Danos
+- [CC — Art. 405](verbetes/legislacao/cc/art-0405.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO III Das Perdas e Danos
+- [CC — Art. 406](verbetes/legislacao/cc/art-0406.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO IV Dos Juros Legais
+- [CC — Art. 407](verbetes/legislacao/cc/art-0407.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO IV Dos Juros Legais
+- [CC — Art. 408](verbetes/legislacao/cc/art-0408.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO V Da Cláusula Penal
+- [CC — Art. 409](verbetes/legislacao/cc/art-0409.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO V Da Cláusula Penal
+- [CC — Art. 410](verbetes/legislacao/cc/art-0410.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO V Da Cláusula Penal
+- [CC — Art. 411](verbetes/legislacao/cc/art-0411.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO V Da Cláusula Penal
+- [CC — Art. 412](verbetes/legislacao/cc/art-0412.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO V Da Cláusula Penal
+- [CC — Art. 413](verbetes/legislacao/cc/art-0413.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO V Da Cláusula Penal
+- [CC — Art. 414](verbetes/legislacao/cc/art-0414.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO V Da Cláusula Penal
+- [CC — Art. 415](verbetes/legislacao/cc/art-0415.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO V Da Cláusula Penal
+- [CC — Art. 416](verbetes/legislacao/cc/art-0416.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO V Da Cláusula Penal
+- [CC — Art. 417](verbetes/legislacao/cc/art-0417.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO VI Das Arras ou Sinal
+- [CC — Art. 418](verbetes/legislacao/cc/art-0418.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO VI Das Arras ou Sinal
+- [CC — Art. 419](verbetes/legislacao/cc/art-0419.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO VI Das Arras ou Sinal
+- [CC — Art. 420](verbetes/legislacao/cc/art-0420.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IV Do Inadimplemento das Obrigações > CAPÍTULO VI Das Arras ou Sinal
+- [CC — Art. 421](verbetes/legislacao/cc/art-0421.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção I Preliminares
+- [CC — Art. 421-A](verbetes/legislacao/cc/art-0421-A.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção I Preliminares
+- [CC — Art. 422](verbetes/legislacao/cc/art-0422.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção I Preliminares
+- [CC — Art. 423](verbetes/legislacao/cc/art-0423.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção I Preliminares
+- [CC — Art. 424](verbetes/legislacao/cc/art-0424.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção I Preliminares
+- [CC — Art. 425](verbetes/legislacao/cc/art-0425.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção I Preliminares
+- [CC — Art. 426](verbetes/legislacao/cc/art-0426.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção I Preliminares
+- [CC — Art. 427](verbetes/legislacao/cc/art-0427.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção II Da Formação 
+- [CC — Art. 428](verbetes/legislacao/cc/art-0428.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção II Da Formação 
+- [CC — Art. 429](verbetes/legislacao/cc/art-0429.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção II Da Formação 
+- [CC — Art. 430](verbetes/legislacao/cc/art-0430.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção II Da Formação 
+- [CC — Art. 431](verbetes/legislacao/cc/art-0431.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção II Da Formação 
+- [CC — Art. 432](verbetes/legislacao/cc/art-0432.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção II Da Formação 
+- [CC — Art. 433](verbetes/legislacao/cc/art-0433.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção II Da Formação 
+- [CC — Art. 434](verbetes/legislacao/cc/art-0434.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção II Da Formação 
+- [CC — Art. 435](verbetes/legislacao/cc/art-0435.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção II Da Formação 
+- [CC — Art. 436](verbetes/legislacao/cc/art-0436.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção III Da Estipula
+- [CC — Art. 437](verbetes/legislacao/cc/art-0437.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção III Da Estipula
+- [CC — Art. 438](verbetes/legislacao/cc/art-0438.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção III Da Estipula
+- [CC — Art. 439](verbetes/legislacao/cc/art-0439.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção IV Da Promessa 
+- [CC — Art. 440](verbetes/legislacao/cc/art-0440.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção IV Da Promessa 
+- [CC — Art. 441](verbetes/legislacao/cc/art-0441.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção V Dos Vícios Re
+- [CC — Art. 442](verbetes/legislacao/cc/art-0442.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção V Dos Vícios Re
+- [CC — Art. 443](verbetes/legislacao/cc/art-0443.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção V Dos Vícios Re
+- [CC — Art. 444](verbetes/legislacao/cc/art-0444.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção V Dos Vícios Re
+- [CC — Art. 445](verbetes/legislacao/cc/art-0445.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção V Dos Vícios Re
+- [CC — Art. 446](verbetes/legislacao/cc/art-0446.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção V Dos Vícios Re
+- [CC — Art. 447](verbetes/legislacao/cc/art-0447.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção VI Da Evicção
+- [CC — Art. 448](verbetes/legislacao/cc/art-0448.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção VI Da Evicção
+- [CC — Art. 449](verbetes/legislacao/cc/art-0449.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção VI Da Evicção
+- [CC — Art. 450](verbetes/legislacao/cc/art-0450.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção VI Da Evicção
+- [CC — Art. 451](verbetes/legislacao/cc/art-0451.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção VI Da Evicção
+- [CC — Art. 452](verbetes/legislacao/cc/art-0452.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção VI Da Evicção
+- [CC — Art. 453](verbetes/legislacao/cc/art-0453.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção VI Da Evicção
+- [CC — Art. 454](verbetes/legislacao/cc/art-0454.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção VI Da Evicção
+- [CC — Art. 455](verbetes/legislacao/cc/art-0455.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção VI Da Evicção
+- [CC — Art. 456](verbetes/legislacao/cc/art-0456.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção VI Da Evicção — *revogado/vetado*
+- [CC — Art. 457](verbetes/legislacao/cc/art-0457.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção VI Da Evicção
+- [CC — Art. 458](verbetes/legislacao/cc/art-0458.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção VII Dos Contrat
+- [CC — Art. 459](verbetes/legislacao/cc/art-0459.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção VII Dos Contrat
+- [CC — Art. 460](verbetes/legislacao/cc/art-0460.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção VII Dos Contrat
+- [CC — Art. 461](verbetes/legislacao/cc/art-0461.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção VII Dos Contrat
+- [CC — Art. 462](verbetes/legislacao/cc/art-0462.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção VIII Do Contrat
+- [CC — Art. 463](verbetes/legislacao/cc/art-0463.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção VIII Do Contrat
+- [CC — Art. 464](verbetes/legislacao/cc/art-0464.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção VIII Do Contrat
+- [CC — Art. 465](verbetes/legislacao/cc/art-0465.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção VIII Do Contrat
+- [CC — Art. 466](verbetes/legislacao/cc/art-0466.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção VIII Do Contrat
+- [CC — Art. 467](verbetes/legislacao/cc/art-0467.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção IX Do Contrato 
+- [CC — Art. 468](verbetes/legislacao/cc/art-0468.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção IX Do Contrato 
+- [CC — Art. 469](verbetes/legislacao/cc/art-0469.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção IX Do Contrato 
+- [CC — Art. 470](verbetes/legislacao/cc/art-0470.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção IX Do Contrato 
+- [CC — Art. 471](verbetes/legislacao/cc/art-0471.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO I Disposições Gerais > Seção IX Do Contrato 
+- [CC — Art. 472](verbetes/legislacao/cc/art-0472.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO II Da Extinção do Contrato > Seção I Do Dist
+- [CC — Art. 473](verbetes/legislacao/cc/art-0473.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO II Da Extinção do Contrato > Seção I Do Dist
+- [CC — Art. 474](verbetes/legislacao/cc/art-0474.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO II Da Extinção do Contrato > Seção II Da Clá
+- [CC — Art. 475](verbetes/legislacao/cc/art-0475.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO II Da Extinção do Contrato > Seção II Da Clá
+- [CC — Art. 476](verbetes/legislacao/cc/art-0476.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO II Da Extinção do Contrato > Seção III Da Ex
+- [CC — Art. 477](verbetes/legislacao/cc/art-0477.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO II Da Extinção do Contrato > Seção III Da Ex
+- [CC — Art. 478](verbetes/legislacao/cc/art-0478.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO II Da Extinção do Contrato > Seção IV Da Res
+- [CC — Art. 479](verbetes/legislacao/cc/art-0479.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO II Da Extinção do Contrato > Seção IV Da Res
+- [CC — Art. 480](verbetes/legislacao/cc/art-0480.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO V Dos Contratos em Geral > CAPÍTULO II Da Extinção do Contrato > Seção IV Da Res
+- [CC — Art. 481](verbetes/legislacao/cc/art-0481.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 482](verbetes/legislacao/cc/art-0482.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 483](verbetes/legislacao/cc/art-0483.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 484](verbetes/legislacao/cc/art-0484.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 485](verbetes/legislacao/cc/art-0485.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 486](verbetes/legislacao/cc/art-0486.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 487](verbetes/legislacao/cc/art-0487.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 488](verbetes/legislacao/cc/art-0488.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 489](verbetes/legislacao/cc/art-0489.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 490](verbetes/legislacao/cc/art-0490.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 491](verbetes/legislacao/cc/art-0491.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 492](verbetes/legislacao/cc/art-0492.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 493](verbetes/legislacao/cc/art-0493.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 494](verbetes/legislacao/cc/art-0494.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 495](verbetes/legislacao/cc/art-0495.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 496](verbetes/legislacao/cc/art-0496.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 497](verbetes/legislacao/cc/art-0497.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 498](verbetes/legislacao/cc/art-0498.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 499](verbetes/legislacao/cc/art-0499.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 500](verbetes/legislacao/cc/art-0500.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 501](verbetes/legislacao/cc/art-0501.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 502](verbetes/legislacao/cc/art-0502.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 503](verbetes/legislacao/cc/art-0503.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 504](verbetes/legislacao/cc/art-0504.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção I Disp
+- [CC — Art. 505](verbetes/legislacao/cc/art-0505.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 506](verbetes/legislacao/cc/art-0506.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 507](verbetes/legislacao/cc/art-0507.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 508](verbetes/legislacao/cc/art-0508.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 509](verbetes/legislacao/cc/art-0509.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 510](verbetes/legislacao/cc/art-0510.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 511](verbetes/legislacao/cc/art-0511.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 512](verbetes/legislacao/cc/art-0512.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 513](verbetes/legislacao/cc/art-0513.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 514](verbetes/legislacao/cc/art-0514.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 515](verbetes/legislacao/cc/art-0515.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 516](verbetes/legislacao/cc/art-0516.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 517](verbetes/legislacao/cc/art-0517.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 518](verbetes/legislacao/cc/art-0518.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 519](verbetes/legislacao/cc/art-0519.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 520](verbetes/legislacao/cc/art-0520.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 521](verbetes/legislacao/cc/art-0521.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 522](verbetes/legislacao/cc/art-0522.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 523](verbetes/legislacao/cc/art-0523.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 524](verbetes/legislacao/cc/art-0524.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 525](verbetes/legislacao/cc/art-0525.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 526](verbetes/legislacao/cc/art-0526.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 527](verbetes/legislacao/cc/art-0527.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 528](verbetes/legislacao/cc/art-0528.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 529](verbetes/legislacao/cc/art-0529.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 530](verbetes/legislacao/cc/art-0530.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 531](verbetes/legislacao/cc/art-0531.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 532](verbetes/legislacao/cc/art-0532.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO I Da Compra e Venda > Seção II Das
+- [CC — Art. 533](verbetes/legislacao/cc/art-0533.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO II Da Troca ou Permuta
+- [CC — Art. 534](verbetes/legislacao/cc/art-0534.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO III Do Contrato Estimatório
+- [CC — Art. 535](verbetes/legislacao/cc/art-0535.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO III Do Contrato Estimatório
+- [CC — Art. 536](verbetes/legislacao/cc/art-0536.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO III Do Contrato Estimatório
+- [CC — Art. 537](verbetes/legislacao/cc/art-0537.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO III Do Contrato Estimatório
+- [CC — Art. 538](verbetes/legislacao/cc/art-0538.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção I Disposições
+- [CC — Art. 539](verbetes/legislacao/cc/art-0539.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção I Disposições
+- [CC — Art. 540](verbetes/legislacao/cc/art-0540.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção I Disposições
+- [CC — Art. 541](verbetes/legislacao/cc/art-0541.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção I Disposições
+- [CC — Art. 542](verbetes/legislacao/cc/art-0542.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção I Disposições
+- [CC — Art. 543](verbetes/legislacao/cc/art-0543.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção I Disposições
+- [CC — Art. 544](verbetes/legislacao/cc/art-0544.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção I Disposições
+- [CC — Art. 545](verbetes/legislacao/cc/art-0545.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção I Disposições
+- [CC — Art. 546](verbetes/legislacao/cc/art-0546.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção I Disposições
+- [CC — Art. 547](verbetes/legislacao/cc/art-0547.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção I Disposições
+- [CC — Art. 548](verbetes/legislacao/cc/art-0548.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção I Disposições
+- [CC — Art. 549](verbetes/legislacao/cc/art-0549.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção I Disposições
+- [CC — Art. 550](verbetes/legislacao/cc/art-0550.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção I Disposições
+- [CC — Art. 551](verbetes/legislacao/cc/art-0551.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção I Disposições
+- [CC — Art. 552](verbetes/legislacao/cc/art-0552.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção I Disposições
+- [CC — Art. 553](verbetes/legislacao/cc/art-0553.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção I Disposições
+- [CC — Art. 554](verbetes/legislacao/cc/art-0554.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção I Disposições
+- [CC — Art. 555](verbetes/legislacao/cc/art-0555.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção II Da Revogaç
+- [CC — Art. 556](verbetes/legislacao/cc/art-0556.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção II Da Revogaç
+- [CC — Art. 557](verbetes/legislacao/cc/art-0557.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção II Da Revogaç
+- [CC — Art. 558](verbetes/legislacao/cc/art-0558.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção II Da Revogaç
+- [CC — Art. 559](verbetes/legislacao/cc/art-0559.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção II Da Revogaç
+- [CC — Art. 560](verbetes/legislacao/cc/art-0560.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção II Da Revogaç
+- [CC — Art. 561](verbetes/legislacao/cc/art-0561.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção II Da Revogaç
+- [CC — Art. 562](verbetes/legislacao/cc/art-0562.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção II Da Revogaç
+- [CC — Art. 563](verbetes/legislacao/cc/art-0563.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção II Da Revogaç
+- [CC — Art. 564](verbetes/legislacao/cc/art-0564.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IV Da Doação > Seção II Da Revogaç
+- [CC — Art. 565](verbetes/legislacao/cc/art-0565.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO V Da Locação de Coisas
+- [CC — Art. 566](verbetes/legislacao/cc/art-0566.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO V Da Locação de Coisas
+- [CC — Art. 567](verbetes/legislacao/cc/art-0567.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO V Da Locação de Coisas
+- [CC — Art. 568](verbetes/legislacao/cc/art-0568.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO V Da Locação de Coisas
+- [CC — Art. 569](verbetes/legislacao/cc/art-0569.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO V Da Locação de Coisas
+- [CC — Art. 570](verbetes/legislacao/cc/art-0570.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO V Da Locação de Coisas
+- [CC — Art. 571](verbetes/legislacao/cc/art-0571.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO V Da Locação de Coisas
+- [CC — Art. 572](verbetes/legislacao/cc/art-0572.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO V Da Locação de Coisas
+- [CC — Art. 573](verbetes/legislacao/cc/art-0573.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO V Da Locação de Coisas
+- [CC — Art. 574](verbetes/legislacao/cc/art-0574.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO V Da Locação de Coisas
+- [CC — Art. 575](verbetes/legislacao/cc/art-0575.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO V Da Locação de Coisas
+- [CC — Art. 576](verbetes/legislacao/cc/art-0576.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO V Da Locação de Coisas
+- [CC — Art. 577](verbetes/legislacao/cc/art-0577.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO V Da Locação de Coisas
+- [CC — Art. 578](verbetes/legislacao/cc/art-0578.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO V Da Locação de Coisas
+- [CC — Art. 579](verbetes/legislacao/cc/art-0579.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VI Do Empréstimo > Seção I Do Como
+- [CC — Art. 580](verbetes/legislacao/cc/art-0580.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VI Do Empréstimo > Seção I Do Como
+- [CC — Art. 581](verbetes/legislacao/cc/art-0581.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VI Do Empréstimo > Seção I Do Como
+- [CC — Art. 582](verbetes/legislacao/cc/art-0582.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VI Do Empréstimo > Seção I Do Como
+- [CC — Art. 583](verbetes/legislacao/cc/art-0583.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VI Do Empréstimo > Seção I Do Como
+- [CC — Art. 584](verbetes/legislacao/cc/art-0584.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VI Do Empréstimo > Seção I Do Como
+- [CC — Art. 585](verbetes/legislacao/cc/art-0585.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VI Do Empréstimo > Seção I Do Como
+- [CC — Art. 586](verbetes/legislacao/cc/art-0586.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VI Do Empréstimo > Seção II Do Mút
+- [CC — Art. 587](verbetes/legislacao/cc/art-0587.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VI Do Empréstimo > Seção II Do Mút
+- [CC — Art. 588](verbetes/legislacao/cc/art-0588.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VI Do Empréstimo > Seção II Do Mút
+- [CC — Art. 589](verbetes/legislacao/cc/art-0589.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VI Do Empréstimo > Seção II Do Mút
+- [CC — Art. 590](verbetes/legislacao/cc/art-0590.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VI Do Empréstimo > Seção II Do Mút
+- [CC — Art. 591](verbetes/legislacao/cc/art-0591.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VI Do Empréstimo > Seção II Do Mút
+- [CC — Art. 592](verbetes/legislacao/cc/art-0592.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VI Do Empréstimo > Seção II Do Mút
+- [CC — Art. 593](verbetes/legislacao/cc/art-0593.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VII Da Prestação de Serviço
+- [CC — Art. 594](verbetes/legislacao/cc/art-0594.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VII Da Prestação de Serviço
+- [CC — Art. 595](verbetes/legislacao/cc/art-0595.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VII Da Prestação de Serviço
+- [CC — Art. 596](verbetes/legislacao/cc/art-0596.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VII Da Prestação de Serviço
+- [CC — Art. 597](verbetes/legislacao/cc/art-0597.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VII Da Prestação de Serviço
+- [CC — Art. 598](verbetes/legislacao/cc/art-0598.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VII Da Prestação de Serviço
+- [CC — Art. 599](verbetes/legislacao/cc/art-0599.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VII Da Prestação de Serviço
+- [CC — Art. 600](verbetes/legislacao/cc/art-0600.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VII Da Prestação de Serviço
+- [CC — Art. 601](verbetes/legislacao/cc/art-0601.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VII Da Prestação de Serviço
+- [CC — Art. 602](verbetes/legislacao/cc/art-0602.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VII Da Prestação de Serviço
+- [CC — Art. 603](verbetes/legislacao/cc/art-0603.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VII Da Prestação de Serviço
+- [CC — Art. 604](verbetes/legislacao/cc/art-0604.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VII Da Prestação de Serviço
+- [CC — Art. 605](verbetes/legislacao/cc/art-0605.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VII Da Prestação de Serviço
+- [CC — Art. 606](verbetes/legislacao/cc/art-0606.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VII Da Prestação de Serviço
+- [CC — Art. 607](verbetes/legislacao/cc/art-0607.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VII Da Prestação de Serviço
+- [CC — Art. 608](verbetes/legislacao/cc/art-0608.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VII Da Prestação de Serviço
+- [CC — Art. 609](verbetes/legislacao/cc/art-0609.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VII Da Prestação de Serviço
+- [CC — Art. 610](verbetes/legislacao/cc/art-0610.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VIII Da Empreitada
+- [CC — Art. 611](verbetes/legislacao/cc/art-0611.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VIII Da Empreitada
+- [CC — Art. 612](verbetes/legislacao/cc/art-0612.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VIII Da Empreitada
+- [CC — Art. 613](verbetes/legislacao/cc/art-0613.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VIII Da Empreitada
+- [CC — Art. 614](verbetes/legislacao/cc/art-0614.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VIII Da Empreitada
+- [CC — Art. 615](verbetes/legislacao/cc/art-0615.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VIII Da Empreitada
+- [CC — Art. 616](verbetes/legislacao/cc/art-0616.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VIII Da Empreitada
+- [CC — Art. 617](verbetes/legislacao/cc/art-0617.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VIII Da Empreitada
+- [CC — Art. 618](verbetes/legislacao/cc/art-0618.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VIII Da Empreitada
+- [CC — Art. 619](verbetes/legislacao/cc/art-0619.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VIII Da Empreitada
+- [CC — Art. 620](verbetes/legislacao/cc/art-0620.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VIII Da Empreitada
+- [CC — Art. 621](verbetes/legislacao/cc/art-0621.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VIII Da Empreitada
+- [CC — Art. 622](verbetes/legislacao/cc/art-0622.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VIII Da Empreitada
+- [CC — Art. 623](verbetes/legislacao/cc/art-0623.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VIII Da Empreitada
+- [CC — Art. 624](verbetes/legislacao/cc/art-0624.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VIII Da Empreitada
+- [CC — Art. 625](verbetes/legislacao/cc/art-0625.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VIII Da Empreitada
+- [CC — Art. 626](verbetes/legislacao/cc/art-0626.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO VIII Da Empreitada
+- [CC — Art. 627](verbetes/legislacao/cc/art-0627.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção I Do Depósi
+- [CC — Art. 628](verbetes/legislacao/cc/art-0628.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção I Do Depósi
+- [CC — Art. 629](verbetes/legislacao/cc/art-0629.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção I Do Depósi
+- [CC — Art. 630](verbetes/legislacao/cc/art-0630.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção I Do Depósi
+- [CC — Art. 631](verbetes/legislacao/cc/art-0631.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção I Do Depósi
+- [CC — Art. 632](verbetes/legislacao/cc/art-0632.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção I Do Depósi
+- [CC — Art. 633](verbetes/legislacao/cc/art-0633.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção I Do Depósi
+- [CC — Art. 634](verbetes/legislacao/cc/art-0634.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção I Do Depósi
+- [CC — Art. 635](verbetes/legislacao/cc/art-0635.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção I Do Depósi
+- [CC — Art. 636](verbetes/legislacao/cc/art-0636.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção I Do Depósi
+- [CC — Art. 637](verbetes/legislacao/cc/art-0637.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção I Do Depósi
+- [CC — Art. 638](verbetes/legislacao/cc/art-0638.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção I Do Depósi
+- [CC — Art. 639](verbetes/legislacao/cc/art-0639.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção I Do Depósi
+- [CC — Art. 640](verbetes/legislacao/cc/art-0640.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção I Do Depósi
+- [CC — Art. 641](verbetes/legislacao/cc/art-0641.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção I Do Depósi
+- [CC — Art. 642](verbetes/legislacao/cc/art-0642.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção I Do Depósi
+- [CC — Art. 643](verbetes/legislacao/cc/art-0643.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção I Do Depósi
+- [CC — Art. 644](verbetes/legislacao/cc/art-0644.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção I Do Depósi
+- [CC — Art. 645](verbetes/legislacao/cc/art-0645.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção I Do Depósi
+- [CC — Art. 646](verbetes/legislacao/cc/art-0646.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção I Do Depósi
+- [CC — Art. 647](verbetes/legislacao/cc/art-0647.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção II Do Depós
+- [CC — Art. 648](verbetes/legislacao/cc/art-0648.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção II Do Depós
+- [CC — Art. 649](verbetes/legislacao/cc/art-0649.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção II Do Depós
+- [CC — Art. 650](verbetes/legislacao/cc/art-0650.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção II Do Depós
+- [CC — Art. 651](verbetes/legislacao/cc/art-0651.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção II Do Depós
+- [CC — Art. 652](verbetes/legislacao/cc/art-0652.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO IX Do Depósito > Seção II Do Depós
+- [CC — Art. 653](verbetes/legislacao/cc/art-0653.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção I Disposições
+- [CC — Art. 654](verbetes/legislacao/cc/art-0654.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção I Disposições
+- [CC — Art. 655](verbetes/legislacao/cc/art-0655.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção I Disposições
+- [CC — Art. 656](verbetes/legislacao/cc/art-0656.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção I Disposições
+- [CC — Art. 657](verbetes/legislacao/cc/art-0657.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção I Disposições
+- [CC — Art. 658](verbetes/legislacao/cc/art-0658.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção I Disposições
+- [CC — Art. 659](verbetes/legislacao/cc/art-0659.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção I Disposições
+- [CC — Art. 660](verbetes/legislacao/cc/art-0660.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção I Disposições
+- [CC — Art. 661](verbetes/legislacao/cc/art-0661.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção I Disposições
+- [CC — Art. 662](verbetes/legislacao/cc/art-0662.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção I Disposições
+- [CC — Art. 663](verbetes/legislacao/cc/art-0663.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção I Disposições
+- [CC — Art. 664](verbetes/legislacao/cc/art-0664.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção I Disposições
+- [CC — Art. 665](verbetes/legislacao/cc/art-0665.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção I Disposições
+- [CC — Art. 666](verbetes/legislacao/cc/art-0666.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção I Disposições
+- [CC — Art. 667](verbetes/legislacao/cc/art-0667.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção II Das Obriga
+- [CC — Art. 668](verbetes/legislacao/cc/art-0668.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção II Das Obriga
+- [CC — Art. 669](verbetes/legislacao/cc/art-0669.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção II Das Obriga
+- [CC — Art. 670](verbetes/legislacao/cc/art-0670.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção II Das Obriga
+- [CC — Art. 671](verbetes/legislacao/cc/art-0671.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção II Das Obriga
+- [CC — Art. 672](verbetes/legislacao/cc/art-0672.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção II Das Obriga
+- [CC — Art. 673](verbetes/legislacao/cc/art-0673.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção II Das Obriga
+- [CC — Art. 674](verbetes/legislacao/cc/art-0674.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção II Das Obriga
+- [CC — Art. 675](verbetes/legislacao/cc/art-0675.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção III Das Obrig
+- [CC — Art. 676](verbetes/legislacao/cc/art-0676.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção III Das Obrig
+- [CC — Art. 677](verbetes/legislacao/cc/art-0677.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção III Das Obrig
+- [CC — Art. 678](verbetes/legislacao/cc/art-0678.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção III Das Obrig
+- [CC — Art. 679](verbetes/legislacao/cc/art-0679.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção III Das Obrig
+- [CC — Art. 680](verbetes/legislacao/cc/art-0680.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção III Das Obrig
+- [CC — Art. 681](verbetes/legislacao/cc/art-0681.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção III Das Obrig
+- [CC — Art. 682](verbetes/legislacao/cc/art-0682.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção IV Da Extinçã
+- [CC — Art. 683](verbetes/legislacao/cc/art-0683.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção IV Da Extinçã
+- [CC — Art. 684](verbetes/legislacao/cc/art-0684.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção IV Da Extinçã
+- [CC — Art. 685](verbetes/legislacao/cc/art-0685.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção IV Da Extinçã
+- [CC — Art. 686](verbetes/legislacao/cc/art-0686.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção IV Da Extinçã
+- [CC — Art. 687](verbetes/legislacao/cc/art-0687.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção IV Da Extinçã
+- [CC — Art. 688](verbetes/legislacao/cc/art-0688.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção IV Da Extinçã
+- [CC — Art. 689](verbetes/legislacao/cc/art-0689.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção IV Da Extinçã
+- [CC — Art. 690](verbetes/legislacao/cc/art-0690.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção IV Da Extinçã
+- [CC — Art. 691](verbetes/legislacao/cc/art-0691.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção IV Da Extinçã
+- [CC — Art. 692](verbetes/legislacao/cc/art-0692.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO X Do Mandato > Seção V Do Mandato 
+- [CC — Art. 693](verbetes/legislacao/cc/art-0693.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XI Da Comissão
+- [CC — Art. 694](verbetes/legislacao/cc/art-0694.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XI Da Comissão
+- [CC — Art. 695](verbetes/legislacao/cc/art-0695.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XI Da Comissão
+- [CC — Art. 696](verbetes/legislacao/cc/art-0696.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XI Da Comissão
+- [CC — Art. 697](verbetes/legislacao/cc/art-0697.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XI Da Comissão
+- [CC — Art. 698](verbetes/legislacao/cc/art-0698.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XI Da Comissão
+- [CC — Art. 699](verbetes/legislacao/cc/art-0699.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XI Da Comissão
+- [CC — Art. 700](verbetes/legislacao/cc/art-0700.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XI Da Comissão
+- [CC — Art. 701](verbetes/legislacao/cc/art-0701.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XI Da Comissão
+- [CC — Art. 702](verbetes/legislacao/cc/art-0702.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XI Da Comissão
+- [CC — Art. 703](verbetes/legislacao/cc/art-0703.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XI Da Comissão
+- [CC — Art. 704](verbetes/legislacao/cc/art-0704.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XI Da Comissão
+- [CC — Art. 705](verbetes/legislacao/cc/art-0705.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XI Da Comissão
+- [CC — Art. 706](verbetes/legislacao/cc/art-0706.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XI Da Comissão
+- [CC — Art. 707](verbetes/legislacao/cc/art-0707.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XI Da Comissão
+- [CC — Art. 708](verbetes/legislacao/cc/art-0708.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XI Da Comissão
+- [CC — Art. 709](verbetes/legislacao/cc/art-0709.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XI Da Comissão
+- [CC — Art. 710](verbetes/legislacao/cc/art-0710.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XII Da Agência e Distribuição
+- [CC — Art. 711](verbetes/legislacao/cc/art-0711.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XII Da Agência e Distribuição
+- [CC — Art. 712](verbetes/legislacao/cc/art-0712.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XII Da Agência e Distribuição
+- [CC — Art. 713](verbetes/legislacao/cc/art-0713.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XII Da Agência e Distribuição
+- [CC — Art. 714](verbetes/legislacao/cc/art-0714.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XII Da Agência e Distribuição
+- [CC — Art. 715](verbetes/legislacao/cc/art-0715.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XII Da Agência e Distribuição
+- [CC — Art. 716](verbetes/legislacao/cc/art-0716.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XII Da Agência e Distribuição
+- [CC — Art. 717](verbetes/legislacao/cc/art-0717.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XII Da Agência e Distribuição
+- [CC — Art. 718](verbetes/legislacao/cc/art-0718.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XII Da Agência e Distribuição
+- [CC — Art. 719](verbetes/legislacao/cc/art-0719.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XII Da Agência e Distribuição
+- [CC — Art. 720](verbetes/legislacao/cc/art-0720.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XII Da Agência e Distribuição
+- [CC — Art. 721](verbetes/legislacao/cc/art-0721.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XII Da Agência e Distribuição
+- [CC — Art. 722](verbetes/legislacao/cc/art-0722.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIII Da Corretagem
+- [CC — Art. 723](verbetes/legislacao/cc/art-0723.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIII Da Corretagem
+- [CC — Art. 724](verbetes/legislacao/cc/art-0724.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIII Da Corretagem
+- [CC — Art. 725](verbetes/legislacao/cc/art-0725.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIII Da Corretagem
+- [CC — Art. 726](verbetes/legislacao/cc/art-0726.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIII Da Corretagem
+- [CC — Art. 727](verbetes/legislacao/cc/art-0727.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIII Da Corretagem
+- [CC — Art. 728](verbetes/legislacao/cc/art-0728.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIII Da Corretagem
+- [CC — Art. 729](verbetes/legislacao/cc/art-0729.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIII Da Corretagem
+- [CC — Art. 730](verbetes/legislacao/cc/art-0730.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção I Dispos
+- [CC — Art. 731](verbetes/legislacao/cc/art-0731.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção I Dispos
+- [CC — Art. 732](verbetes/legislacao/cc/art-0732.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção I Dispos
+- [CC — Art. 733](verbetes/legislacao/cc/art-0733.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção I Dispos
+- [CC — Art. 734](verbetes/legislacao/cc/art-0734.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção II Do Tr
+- [CC — Art. 735](verbetes/legislacao/cc/art-0735.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção II Do Tr
+- [CC — Art. 736](verbetes/legislacao/cc/art-0736.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção II Do Tr
+- [CC — Art. 737](verbetes/legislacao/cc/art-0737.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção II Do Tr
+- [CC — Art. 738](verbetes/legislacao/cc/art-0738.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção II Do Tr
+- [CC — Art. 739](verbetes/legislacao/cc/art-0739.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção II Do Tr
+- [CC — Art. 740](verbetes/legislacao/cc/art-0740.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção II Do Tr
+- [CC — Art. 741](verbetes/legislacao/cc/art-0741.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção II Do Tr
+- [CC — Art. 742](verbetes/legislacao/cc/art-0742.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção II Do Tr
+- [CC — Art. 743](verbetes/legislacao/cc/art-0743.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção III Do T
+- [CC — Art. 744](verbetes/legislacao/cc/art-0744.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção III Do T
+- [CC — Art. 745](verbetes/legislacao/cc/art-0745.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção III Do T
+- [CC — Art. 746](verbetes/legislacao/cc/art-0746.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção III Do T
+- [CC — Art. 747](verbetes/legislacao/cc/art-0747.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção III Do T
+- [CC — Art. 748](verbetes/legislacao/cc/art-0748.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção III Do T
+- [CC — Art. 749](verbetes/legislacao/cc/art-0749.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção III Do T
+- [CC — Art. 750](verbetes/legislacao/cc/art-0750.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção III Do T
+- [CC — Art. 751](verbetes/legislacao/cc/art-0751.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção III Do T
+- [CC — Art. 752](verbetes/legislacao/cc/art-0752.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção III Do T
+- [CC — Art. 753](verbetes/legislacao/cc/art-0753.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção III Do T
+- [CC — Art. 754](verbetes/legislacao/cc/art-0754.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção III Do T
+- [CC — Art. 755](verbetes/legislacao/cc/art-0755.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção III Do T
+- [CC — Art. 756](verbetes/legislacao/cc/art-0756.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIV Do Transporte > Seção III Do T
+- [CC — Art. 757](verbetes/legislacao/cc/art-0757.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 758](verbetes/legislacao/cc/art-0758.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 759](verbetes/legislacao/cc/art-0759.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 760](verbetes/legislacao/cc/art-0760.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 761](verbetes/legislacao/cc/art-0761.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 762](verbetes/legislacao/cc/art-0762.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 763](verbetes/legislacao/cc/art-0763.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 764](verbetes/legislacao/cc/art-0764.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 765](verbetes/legislacao/cc/art-0765.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 766](verbetes/legislacao/cc/art-0766.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 767](verbetes/legislacao/cc/art-0767.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 768](verbetes/legislacao/cc/art-0768.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 769](verbetes/legislacao/cc/art-0769.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 770](verbetes/legislacao/cc/art-0770.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 771](verbetes/legislacao/cc/art-0771.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 772](verbetes/legislacao/cc/art-0772.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 773](verbetes/legislacao/cc/art-0773.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 774](verbetes/legislacao/cc/art-0774.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 775](verbetes/legislacao/cc/art-0775.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 776](verbetes/legislacao/cc/art-0776.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 777](verbetes/legislacao/cc/art-0777.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção I Disposições — *revogado/vetado*
+- [CC — Art. 778](verbetes/legislacao/cc/art-0778.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção II Do Seguro  — *revogado/vetado*
+- [CC — Art. 779](verbetes/legislacao/cc/art-0779.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção II Do Seguro  — *revogado/vetado*
+- [CC — Art. 780](verbetes/legislacao/cc/art-0780.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção II Do Seguro  — *revogado/vetado*
+- [CC — Art. 781](verbetes/legislacao/cc/art-0781.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção II Do Seguro  — *revogado/vetado*
+- [CC — Art. 782](verbetes/legislacao/cc/art-0782.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção II Do Seguro  — *revogado/vetado*
+- [CC — Art. 783](verbetes/legislacao/cc/art-0783.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção II Do Seguro  — *revogado/vetado*
+- [CC — Art. 784](verbetes/legislacao/cc/art-0784.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção II Do Seguro  — *revogado/vetado*
+- [CC — Art. 785](verbetes/legislacao/cc/art-0785.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção II Do Seguro  — *revogado/vetado*
+- [CC — Art. 786](verbetes/legislacao/cc/art-0786.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção II Do Seguro  — *revogado/vetado*
+- [CC — Art. 787](verbetes/legislacao/cc/art-0787.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção II Do Seguro  — *revogado/vetado*
+- [CC — Art. 788](verbetes/legislacao/cc/art-0788.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção II Do Seguro  — *revogado/vetado*
+- [CC — Art. 789](verbetes/legislacao/cc/art-0789.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção III Do Seguro — *revogado/vetado*
+- [CC — Art. 790](verbetes/legislacao/cc/art-0790.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção III Do Seguro — *revogado/vetado*
+- [CC — Art. 791](verbetes/legislacao/cc/art-0791.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção III Do Seguro — *revogado/vetado*
+- [CC — Art. 792](verbetes/legislacao/cc/art-0792.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção III Do Seguro — *revogado/vetado*
+- [CC — Art. 793](verbetes/legislacao/cc/art-0793.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção III Do Seguro — *revogado/vetado*
+- [CC — Art. 794](verbetes/legislacao/cc/art-0794.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção III Do Seguro — *revogado/vetado*
+- [CC — Art. 795](verbetes/legislacao/cc/art-0795.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção III Do Seguro — *revogado/vetado*
+- [CC — Art. 796](verbetes/legislacao/cc/art-0796.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção III Do Seguro — *revogado/vetado*
+- [CC — Art. 797](verbetes/legislacao/cc/art-0797.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção III Do Seguro — *revogado/vetado*
+- [CC — Art. 798](verbetes/legislacao/cc/art-0798.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção III Do Seguro — *revogado/vetado*
+- [CC — Art. 799](verbetes/legislacao/cc/art-0799.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção III Do Seguro — *revogado/vetado*
+- [CC — Art. 800](verbetes/legislacao/cc/art-0800.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção III Do Seguro — *revogado/vetado*
+- [CC — Art. 801](verbetes/legislacao/cc/art-0801.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção III Do Seguro — *revogado/vetado*
+- [CC — Art. 802](verbetes/legislacao/cc/art-0802.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XV DO SEGURO > Seção III Do Seguro — *revogado/vetado*
+- [CC — Art. 803](verbetes/legislacao/cc/art-0803.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVI Da Constituição de Renda
+- [CC — Art. 804](verbetes/legislacao/cc/art-0804.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVI Da Constituição de Renda
+- [CC — Art. 805](verbetes/legislacao/cc/art-0805.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVI Da Constituição de Renda
+- [CC — Art. 806](verbetes/legislacao/cc/art-0806.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVI Da Constituição de Renda
+- [CC — Art. 807](verbetes/legislacao/cc/art-0807.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVI Da Constituição de Renda
+- [CC — Art. 808](verbetes/legislacao/cc/art-0808.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVI Da Constituição de Renda
+- [CC — Art. 809](verbetes/legislacao/cc/art-0809.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVI Da Constituição de Renda
+- [CC — Art. 810](verbetes/legislacao/cc/art-0810.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVI Da Constituição de Renda
+- [CC — Art. 811](verbetes/legislacao/cc/art-0811.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVI Da Constituição de Renda
+- [CC — Art. 812](verbetes/legislacao/cc/art-0812.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVI Da Constituição de Renda
+- [CC — Art. 813](verbetes/legislacao/cc/art-0813.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVI Da Constituição de Renda
+- [CC — Art. 814](verbetes/legislacao/cc/art-0814.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVII Do Jogo e da Aposta
+- [CC — Art. 815](verbetes/legislacao/cc/art-0815.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVII Do Jogo e da Aposta
+- [CC — Art. 816](verbetes/legislacao/cc/art-0816.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVII Do Jogo e da Aposta
+- [CC — Art. 817](verbetes/legislacao/cc/art-0817.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVII Do Jogo e da Aposta
+- [CC — Art. 818](verbetes/legislacao/cc/art-0818.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção I Disposiç
+- [CC — Art. 819](verbetes/legislacao/cc/art-0819.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção I Disposiç
+- [CC — Art. 819-A](verbetes/legislacao/cc/art-0819-A.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção I Disposiç
+- [CC — Art. 820](verbetes/legislacao/cc/art-0820.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção I Disposiç
+- [CC — Art. 821](verbetes/legislacao/cc/art-0821.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção I Disposiç
+- [CC — Art. 822](verbetes/legislacao/cc/art-0822.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção I Disposiç
+- [CC — Art. 823](verbetes/legislacao/cc/art-0823.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção I Disposiç
+- [CC — Art. 824](verbetes/legislacao/cc/art-0824.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção I Disposiç
+- [CC — Art. 825](verbetes/legislacao/cc/art-0825.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção I Disposiç
+- [CC — Art. 826](verbetes/legislacao/cc/art-0826.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção I Disposiç
+- [CC — Art. 827](verbetes/legislacao/cc/art-0827.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção II Dos Efe
+- [CC — Art. 828](verbetes/legislacao/cc/art-0828.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção II Dos Efe
+- [CC — Art. 829](verbetes/legislacao/cc/art-0829.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção II Dos Efe
+- [CC — Art. 830](verbetes/legislacao/cc/art-0830.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção II Dos Efe
+- [CC — Art. 831](verbetes/legislacao/cc/art-0831.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção II Dos Efe
+- [CC — Art. 832](verbetes/legislacao/cc/art-0832.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção II Dos Efe
+- [CC — Art. 833](verbetes/legislacao/cc/art-0833.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção II Dos Efe
+- [CC — Art. 834](verbetes/legislacao/cc/art-0834.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção II Dos Efe
+- [CC — Art. 835](verbetes/legislacao/cc/art-0835.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção II Dos Efe
+- [CC — Art. 836](verbetes/legislacao/cc/art-0836.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção II Dos Efe
+- [CC — Art. 837](verbetes/legislacao/cc/art-0837.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção III Da Ext
+- [CC — Art. 838](verbetes/legislacao/cc/art-0838.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção III Da Ext
+- [CC — Art. 839](verbetes/legislacao/cc/art-0839.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XVIII DA FIANÇA > Seção III Da Ext
+- [CC — Art. 840](verbetes/legislacao/cc/art-0840.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIX Da Transação
+- [CC — Art. 841](verbetes/legislacao/cc/art-0841.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIX Da Transação
+- [CC — Art. 842](verbetes/legislacao/cc/art-0842.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIX Da Transação
+- [CC — Art. 843](verbetes/legislacao/cc/art-0843.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIX Da Transação
+- [CC — Art. 844](verbetes/legislacao/cc/art-0844.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIX Da Transação
+- [CC — Art. 845](verbetes/legislacao/cc/art-0845.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIX Da Transação
+- [CC — Art. 846](verbetes/legislacao/cc/art-0846.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIX Da Transação
+- [CC — Art. 847](verbetes/legislacao/cc/art-0847.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIX Da Transação
+- [CC — Art. 848](verbetes/legislacao/cc/art-0848.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIX Da Transação
+- [CC — Art. 849](verbetes/legislacao/cc/art-0849.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIX Da Transação
+- [CC — Art. 850](verbetes/legislacao/cc/art-0850.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XIX Da Transação
+- [CC — Art. 851](verbetes/legislacao/cc/art-0851.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XX Do Compromisso
+- [CC — Art. 852](verbetes/legislacao/cc/art-0852.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XX Do Compromisso
+- [CC — Art. 853](verbetes/legislacao/cc/art-0853.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XX Do Compromisso
+- [CC — Art. 853-A](verbetes/legislacao/cc/art-0853-A.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VI Das Várias Espécies de Contrato > CAPÍTULO XXI
+- [CC — Art. 854](verbetes/legislacao/cc/art-0854.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO I Da Promessa de Recompensa
+- [CC — Art. 855](verbetes/legislacao/cc/art-0855.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO I Da Promessa de Recompensa
+- [CC — Art. 856](verbetes/legislacao/cc/art-0856.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO I Da Promessa de Recompensa
+- [CC — Art. 857](verbetes/legislacao/cc/art-0857.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO I Da Promessa de Recompensa
+- [CC — Art. 858](verbetes/legislacao/cc/art-0858.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO I Da Promessa de Recompensa
+- [CC — Art. 859](verbetes/legislacao/cc/art-0859.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO I Da Promessa de Recompensa
+- [CC — Art. 860](verbetes/legislacao/cc/art-0860.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO I Da Promessa de Recompensa
+- [CC — Art. 861](verbetes/legislacao/cc/art-0861.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO II Da Gestão de Negócios
+- [CC — Art. 862](verbetes/legislacao/cc/art-0862.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO II Da Gestão de Negócios
+- [CC — Art. 863](verbetes/legislacao/cc/art-0863.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO II Da Gestão de Negócios
+- [CC — Art. 864](verbetes/legislacao/cc/art-0864.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO II Da Gestão de Negócios
+- [CC — Art. 865](verbetes/legislacao/cc/art-0865.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO II Da Gestão de Negócios
+- [CC — Art. 866](verbetes/legislacao/cc/art-0866.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO II Da Gestão de Negócios
+- [CC — Art. 867](verbetes/legislacao/cc/art-0867.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO II Da Gestão de Negócios
+- [CC — Art. 868](verbetes/legislacao/cc/art-0868.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO II Da Gestão de Negócios
+- [CC — Art. 869](verbetes/legislacao/cc/art-0869.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO II Da Gestão de Negócios
+- [CC — Art. 870](verbetes/legislacao/cc/art-0870.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO II Da Gestão de Negócios
+- [CC — Art. 871](verbetes/legislacao/cc/art-0871.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO II Da Gestão de Negócios
+- [CC — Art. 872](verbetes/legislacao/cc/art-0872.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO II Da Gestão de Negócios
+- [CC — Art. 873](verbetes/legislacao/cc/art-0873.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO II Da Gestão de Negócios
+- [CC — Art. 874](verbetes/legislacao/cc/art-0874.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO II Da Gestão de Negócios
+- [CC — Art. 875](verbetes/legislacao/cc/art-0875.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO II Da Gestão de Negócios
+- [CC — Art. 876](verbetes/legislacao/cc/art-0876.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO III Do Pagamento Indevido
+- [CC — Art. 877](verbetes/legislacao/cc/art-0877.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO III Do Pagamento Indevido
+- [CC — Art. 878](verbetes/legislacao/cc/art-0878.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO III Do Pagamento Indevido
+- [CC — Art. 879](verbetes/legislacao/cc/art-0879.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO III Do Pagamento Indevido
+- [CC — Art. 880](verbetes/legislacao/cc/art-0880.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO III Do Pagamento Indevido
+- [CC — Art. 881](verbetes/legislacao/cc/art-0881.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO III Do Pagamento Indevido
+- [CC — Art. 882](verbetes/legislacao/cc/art-0882.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO III Do Pagamento Indevido
+- [CC — Art. 883](verbetes/legislacao/cc/art-0883.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO III Do Pagamento Indevido
+- [CC — Art. 884](verbetes/legislacao/cc/art-0884.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO IV Do Enriquecimento Sem Causa
+- [CC — Art. 885](verbetes/legislacao/cc/art-0885.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO IV Do Enriquecimento Sem Causa
+- [CC — Art. 886](verbetes/legislacao/cc/art-0886.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VII Dos Atos Unilaterais > CAPÍTULO IV Do Enriquecimento Sem Causa
+- [CC — Art. 887](verbetes/legislacao/cc/art-0887.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO I Disposições Gerais
+- [CC — Art. 888](verbetes/legislacao/cc/art-0888.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO I Disposições Gerais
+- [CC — Art. 889](verbetes/legislacao/cc/art-0889.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO I Disposições Gerais
+- [CC — Art. 890](verbetes/legislacao/cc/art-0890.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO I Disposições Gerais
+- [CC — Art. 891](verbetes/legislacao/cc/art-0891.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO I Disposições Gerais
+- [CC — Art. 892](verbetes/legislacao/cc/art-0892.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO I Disposições Gerais
+- [CC — Art. 893](verbetes/legislacao/cc/art-0893.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO I Disposições Gerais
+- [CC — Art. 894](verbetes/legislacao/cc/art-0894.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO I Disposições Gerais
+- [CC — Art. 895](verbetes/legislacao/cc/art-0895.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO I Disposições Gerais
+- [CC — Art. 896](verbetes/legislacao/cc/art-0896.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO I Disposições Gerais
+- [CC — Art. 897](verbetes/legislacao/cc/art-0897.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO I Disposições Gerais
+- [CC — Art. 898](verbetes/legislacao/cc/art-0898.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO I Disposições Gerais
+- [CC — Art. 899](verbetes/legislacao/cc/art-0899.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO I Disposições Gerais
+- [CC — Art. 900](verbetes/legislacao/cc/art-0900.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO I Disposições Gerais
+- [CC — Art. 901](verbetes/legislacao/cc/art-0901.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO I Disposições Gerais
+- [CC — Art. 902](verbetes/legislacao/cc/art-0902.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO I Disposições Gerais
+- [CC — Art. 903](verbetes/legislacao/cc/art-0903.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO I Disposições Gerais
+- [CC — Art. 904](verbetes/legislacao/cc/art-0904.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO II Do Título ao Portador
+- [CC — Art. 905](verbetes/legislacao/cc/art-0905.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO II Do Título ao Portador
+- [CC — Art. 906](verbetes/legislacao/cc/art-0906.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO II Do Título ao Portador
+- [CC — Art. 907](verbetes/legislacao/cc/art-0907.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO II Do Título ao Portador
+- [CC — Art. 908](verbetes/legislacao/cc/art-0908.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO II Do Título ao Portador
+- [CC — Art. 909](verbetes/legislacao/cc/art-0909.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO II Do Título ao Portador
+- [CC — Art. 910](verbetes/legislacao/cc/art-0910.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO III Do Título À Ordem
+- [CC — Art. 911](verbetes/legislacao/cc/art-0911.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO III Do Título À Ordem
+- [CC — Art. 912](verbetes/legislacao/cc/art-0912.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO III Do Título À Ordem
+- [CC — Art. 913](verbetes/legislacao/cc/art-0913.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO III Do Título À Ordem
+- [CC — Art. 914](verbetes/legislacao/cc/art-0914.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO III Do Título À Ordem
+- [CC — Art. 915](verbetes/legislacao/cc/art-0915.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO III Do Título À Ordem
+- [CC — Art. 916](verbetes/legislacao/cc/art-0916.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO III Do Título À Ordem
+- [CC — Art. 917](verbetes/legislacao/cc/art-0917.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO III Do Título À Ordem
+- [CC — Art. 918](verbetes/legislacao/cc/art-0918.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO III Do Título À Ordem
+- [CC — Art. 919](verbetes/legislacao/cc/art-0919.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO III Do Título À Ordem
+- [CC — Art. 920](verbetes/legislacao/cc/art-0920.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO III Do Título À Ordem
+- [CC — Art. 921](verbetes/legislacao/cc/art-0921.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO IV Do Título Nominativo
+- [CC — Art. 922](verbetes/legislacao/cc/art-0922.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO IV Do Título Nominativo
+- [CC — Art. 923](verbetes/legislacao/cc/art-0923.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO IV Do Título Nominativo
+- [CC — Art. 924](verbetes/legislacao/cc/art-0924.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO IV Do Título Nominativo
+- [CC — Art. 925](verbetes/legislacao/cc/art-0925.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO IV Do Título Nominativo
+- [CC — Art. 926](verbetes/legislacao/cc/art-0926.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO VIII Dos Títulos de Crédito > CAPÍTULO IV Do Título Nominativo
+- [CC — Art. 927](verbetes/legislacao/cc/art-0927.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO I Da Obrigação de Indenizar
+- [CC — Art. 928](verbetes/legislacao/cc/art-0928.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO I Da Obrigação de Indenizar
+- [CC — Art. 929](verbetes/legislacao/cc/art-0929.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO I Da Obrigação de Indenizar
+- [CC — Art. 930](verbetes/legislacao/cc/art-0930.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO I Da Obrigação de Indenizar
+- [CC — Art. 931](verbetes/legislacao/cc/art-0931.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO I Da Obrigação de Indenizar
+- [CC — Art. 932](verbetes/legislacao/cc/art-0932.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO I Da Obrigação de Indenizar
+- [CC — Art. 933](verbetes/legislacao/cc/art-0933.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO I Da Obrigação de Indenizar
+- [CC — Art. 934](verbetes/legislacao/cc/art-0934.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO I Da Obrigação de Indenizar
+- [CC — Art. 935](verbetes/legislacao/cc/art-0935.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO I Da Obrigação de Indenizar
+- [CC — Art. 936](verbetes/legislacao/cc/art-0936.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO I Da Obrigação de Indenizar
+- [CC — Art. 937](verbetes/legislacao/cc/art-0937.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO I Da Obrigação de Indenizar
+- [CC — Art. 938](verbetes/legislacao/cc/art-0938.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO I Da Obrigação de Indenizar
+- [CC — Art. 939](verbetes/legislacao/cc/art-0939.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO I Da Obrigação de Indenizar
+- [CC — Art. 940](verbetes/legislacao/cc/art-0940.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO I Da Obrigação de Indenizar
+- [CC — Art. 941](verbetes/legislacao/cc/art-0941.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO I Da Obrigação de Indenizar
+- [CC — Art. 942](verbetes/legislacao/cc/art-0942.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO I Da Obrigação de Indenizar
+- [CC — Art. 943](verbetes/legislacao/cc/art-0943.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO I Da Obrigação de Indenizar
+- [CC — Art. 944](verbetes/legislacao/cc/art-0944.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO II Da Indenização
+- [CC — Art. 945](verbetes/legislacao/cc/art-0945.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO II Da Indenização
+- [CC — Art. 946](verbetes/legislacao/cc/art-0946.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO II Da Indenização
+- [CC — Art. 947](verbetes/legislacao/cc/art-0947.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO II Da Indenização
+- [CC — Art. 948](verbetes/legislacao/cc/art-0948.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO II Da Indenização
+- [CC — Art. 949](verbetes/legislacao/cc/art-0949.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO II Da Indenização
+- [CC — Art. 950](verbetes/legislacao/cc/art-0950.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO II Da Indenização
+- [CC — Art. 951](verbetes/legislacao/cc/art-0951.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO II Da Indenização
+- [CC — Art. 952](verbetes/legislacao/cc/art-0952.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO II Da Indenização
+- [CC — Art. 953](verbetes/legislacao/cc/art-0953.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO II Da Indenização
+- [CC — Art. 954](verbetes/legislacao/cc/art-0954.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO IX Da Responsabilidade Civil > CAPÍTULO II Da Indenização
+- [CC — Art. 955](verbetes/legislacao/cc/art-0955.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO X Das Preferências e Privilégios Creditórios
+- [CC — Art. 956](verbetes/legislacao/cc/art-0956.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO X Das Preferências e Privilégios Creditórios
+- [CC — Art. 957](verbetes/legislacao/cc/art-0957.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO X Das Preferências e Privilégios Creditórios
+- [CC — Art. 958](verbetes/legislacao/cc/art-0958.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO X Das Preferências e Privilégios Creditórios
+- [CC — Art. 959](verbetes/legislacao/cc/art-0959.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO X Das Preferências e Privilégios Creditórios
+- [CC — Art. 960](verbetes/legislacao/cc/art-0960.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO X Das Preferências e Privilégios Creditórios
+- [CC — Art. 961](verbetes/legislacao/cc/art-0961.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO X Das Preferências e Privilégios Creditórios
+- [CC — Art. 962](verbetes/legislacao/cc/art-0962.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO X Das Preferências e Privilégios Creditórios
+- [CC — Art. 963](verbetes/legislacao/cc/art-0963.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO X Das Preferências e Privilégios Creditórios
+- [CC — Art. 964](verbetes/legislacao/cc/art-0964.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO X Das Preferências e Privilégios Creditórios
+- [CC — Art. 965](verbetes/legislacao/cc/art-0965.md) — PARTE ESPECIAL > LIVRO I DO DIREITO DAS OBRIGAÇÕES > TÍTULO X Das Preferências e Privilégios Creditórios
+- [CC — Art. 966](verbetes/legislacao/cc/art-0966.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO I Do Empresário > CAPÍTULO I Da Caracterização e da Inscrição
+- [CC — Art. 967](verbetes/legislacao/cc/art-0967.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO I Do Empresário > CAPÍTULO I Da Caracterização e da Inscrição
+- [CC — Art. 968](verbetes/legislacao/cc/art-0968.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO I Do Empresário > CAPÍTULO I Da Caracterização e da Inscrição
+- [CC — Art. 969](verbetes/legislacao/cc/art-0969.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO I Do Empresário > CAPÍTULO I Da Caracterização e da Inscrição
+- [CC — Art. 970](verbetes/legislacao/cc/art-0970.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO I Do Empresário > CAPÍTULO I Da Caracterização e da Inscrição
+- [CC — Art. 971](verbetes/legislacao/cc/art-0971.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO I Do Empresário > CAPÍTULO I Da Caracterização e da Inscrição
+- [CC — Art. 972](verbetes/legislacao/cc/art-0972.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO I Do Empresário > CAPÍTULO II Da Capacidade
+- [CC — Art. 973](verbetes/legislacao/cc/art-0973.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO I Do Empresário > CAPÍTULO II Da Capacidade
+- [CC — Art. 974](verbetes/legislacao/cc/art-0974.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO I Do Empresário > CAPÍTULO II Da Capacidade
+- [CC — Art. 975](verbetes/legislacao/cc/art-0975.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO I Do Empresário > CAPÍTULO II Da Capacidade
+- [CC — Art. 976](verbetes/legislacao/cc/art-0976.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO I Do Empresário > CAPÍTULO II Da Capacidade
+- [CC — Art. 977](verbetes/legislacao/cc/art-0977.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO I Do Empresário > CAPÍTULO II Da Capacidade
+- [CC — Art. 978](verbetes/legislacao/cc/art-0978.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO I Do Empresário > CAPÍTULO II Da Capacidade
+- [CC — Art. 979](verbetes/legislacao/cc/art-0979.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO I Do Empresário > CAPÍTULO II Da Capacidade
+- [CC — Art. 980](verbetes/legislacao/cc/art-0980.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO I Do Empresário > CAPÍTULO II Da Capacidade
+- [CC — Art. 980-A](verbetes/legislacao/cc/art-0980-A.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO I-A (Incluído pela Lei nº 12.441, de 2011) (Vigência) - DA EMPRESA INDIVIDUAL DE RE — *revogado/vetado*
+- [CC — Art. 981](verbetes/legislacao/cc/art-0981.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO ÚNICO Disposições Gerais
+- [CC — Art. 982](verbetes/legislacao/cc/art-0982.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO ÚNICO Disposições Gerais
+- [CC — Art. 983](verbetes/legislacao/cc/art-0983.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO ÚNICO Disposições Gerais
+- [CC — Art. 984](verbetes/legislacao/cc/art-0984.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO ÚNICO Disposições Gerais
+- [CC — Art. 985](verbetes/legislacao/cc/art-0985.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO ÚNICO Disposições Gerais
+- [CC — Art. 986](verbetes/legislacao/cc/art-0986.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade em Comum
+- [CC — Art. 987](verbetes/legislacao/cc/art-0987.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade em Comum
+- [CC — Art. 988](verbetes/legislacao/cc/art-0988.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade em Comum
+- [CC — Art. 989](verbetes/legislacao/cc/art-0989.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade em Comum
+- [CC — Art. 990](verbetes/legislacao/cc/art-0990.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade em Comum
+- [CC — Art. 991](verbetes/legislacao/cc/art-0991.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO II Da Sociedade em Conta de Participação
+- [CC — Art. 992](verbetes/legislacao/cc/art-0992.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO II Da Sociedade em Conta de Participação
+- [CC — Art. 993](verbetes/legislacao/cc/art-0993.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO II Da Sociedade em Conta de Participação
+- [CC — Art. 994](verbetes/legislacao/cc/art-0994.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO II Da Sociedade em Conta de Participação
+- [CC — Art. 995](verbetes/legislacao/cc/art-0995.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO II Da Sociedade em Conta de Participação
+- [CC — Art. 996](verbetes/legislacao/cc/art-0996.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO II Da Sociedade em Conta de Participação
+- [CC — Art. 997](verbetes/legislacao/cc/art-0997.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção I Do Contrato Social
+- [CC — Art. 998](verbetes/legislacao/cc/art-0998.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção I Do Contrato Social
+- [CC — Art. 999](verbetes/legislacao/cc/art-0999.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção I Do Contrato Social
+- [CC — Art. 1000](verbetes/legislacao/cc/art-1000.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção I Do Contrato Social
+- [CC — Art. 1001](verbetes/legislacao/cc/art-1001.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção II Dos Direitos e Obrigaç
+- [CC — Art. 1002](verbetes/legislacao/cc/art-1002.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção II Dos Direitos e Obrigaç
+- [CC — Art. 1003](verbetes/legislacao/cc/art-1003.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção II Dos Direitos e Obrigaç
+- [CC — Art. 1004](verbetes/legislacao/cc/art-1004.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção II Dos Direitos e Obrigaç
+- [CC — Art. 1005](verbetes/legislacao/cc/art-1005.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção II Dos Direitos e Obrigaç
+- [CC — Art. 1006](verbetes/legislacao/cc/art-1006.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção II Dos Direitos e Obrigaç
+- [CC — Art. 1007](verbetes/legislacao/cc/art-1007.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção II Dos Direitos e Obrigaç
+- [CC — Art. 1008](verbetes/legislacao/cc/art-1008.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção II Dos Direitos e Obrigaç
+- [CC — Art. 1009](verbetes/legislacao/cc/art-1009.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção II Dos Direitos e Obrigaç
+- [CC — Art. 1010](verbetes/legislacao/cc/art-1010.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção III Da Administração
+- [CC — Art. 1011](verbetes/legislacao/cc/art-1011.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção III Da Administração
+- [CC — Art. 1012](verbetes/legislacao/cc/art-1012.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção III Da Administração
+- [CC — Art. 1013](verbetes/legislacao/cc/art-1013.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção III Da Administração
+- [CC — Art. 1014](verbetes/legislacao/cc/art-1014.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção III Da Administração
+- [CC — Art. 1015](verbetes/legislacao/cc/art-1015.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção III Da Administração
+- [CC — Art. 1016](verbetes/legislacao/cc/art-1016.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção III Da Administração
+- [CC — Art. 1017](verbetes/legislacao/cc/art-1017.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção III Da Administração
+- [CC — Art. 1018](verbetes/legislacao/cc/art-1018.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção III Da Administração
+- [CC — Art. 1019](verbetes/legislacao/cc/art-1019.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção III Da Administração
+- [CC — Art. 1020](verbetes/legislacao/cc/art-1020.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção III Da Administração
+- [CC — Art. 1021](verbetes/legislacao/cc/art-1021.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção III Da Administração
+- [CC — Art. 1022](verbetes/legislacao/cc/art-1022.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção IV Das Relações com Terce
+- [CC — Art. 1023](verbetes/legislacao/cc/art-1023.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção IV Das Relações com Terce
+- [CC — Art. 1024](verbetes/legislacao/cc/art-1024.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção IV Das Relações com Terce
+- [CC — Art. 1025](verbetes/legislacao/cc/art-1025.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção IV Das Relações com Terce
+- [CC — Art. 1026](verbetes/legislacao/cc/art-1026.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção IV Das Relações com Terce
+- [CC — Art. 1027](verbetes/legislacao/cc/art-1027.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção IV Das Relações com Terce
+- [CC — Art. 1028](verbetes/legislacao/cc/art-1028.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção V Da Resolução da Socieda
+- [CC — Art. 1029](verbetes/legislacao/cc/art-1029.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção V Da Resolução da Socieda
+- [CC — Art. 1030](verbetes/legislacao/cc/art-1030.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção V Da Resolução da Socieda
+- [CC — Art. 1031](verbetes/legislacao/cc/art-1031.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção V Da Resolução da Socieda
+- [CC — Art. 1032](verbetes/legislacao/cc/art-1032.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção V Da Resolução da Socieda
+- [CC — Art. 1033](verbetes/legislacao/cc/art-1033.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção VI Da Dissolução
+- [CC — Art. 1034](verbetes/legislacao/cc/art-1034.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção VI Da Dissolução
+- [CC — Art. 1035](verbetes/legislacao/cc/art-1035.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção VI Da Dissolução
+- [CC — Art. 1036](verbetes/legislacao/cc/art-1036.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção VI Da Dissolução
+- [CC — Art. 1037](verbetes/legislacao/cc/art-1037.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção VI Da Dissolução
+- [CC — Art. 1038](verbetes/legislacao/cc/art-1038.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO I Da Sociedade Simples > Seção VI Da Dissolução
+- [CC — Art. 1039](verbetes/legislacao/cc/art-1039.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO II Da Sociedade em Nome Coletivo
+- [CC — Art. 1040](verbetes/legislacao/cc/art-1040.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO II Da Sociedade em Nome Coletivo
+- [CC — Art. 1041](verbetes/legislacao/cc/art-1041.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO II Da Sociedade em Nome Coletivo
+- [CC — Art. 1042](verbetes/legislacao/cc/art-1042.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO II Da Sociedade em Nome Coletivo
+- [CC — Art. 1043](verbetes/legislacao/cc/art-1043.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO II Da Sociedade em Nome Coletivo
+- [CC — Art. 1044](verbetes/legislacao/cc/art-1044.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO II Da Sociedade em Nome Coletivo
+- [CC — Art. 1045](verbetes/legislacao/cc/art-1045.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO III Da Sociedade em Comandita Simples
+- [CC — Art. 1046](verbetes/legislacao/cc/art-1046.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO III Da Sociedade em Comandita Simples
+- [CC — Art. 1047](verbetes/legislacao/cc/art-1047.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO III Da Sociedade em Comandita Simples
+- [CC — Art. 1048](verbetes/legislacao/cc/art-1048.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO III Da Sociedade em Comandita Simples
+- [CC — Art. 1049](verbetes/legislacao/cc/art-1049.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO III Da Sociedade em Comandita Simples
+- [CC — Art. 1050](verbetes/legislacao/cc/art-1050.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO III Da Sociedade em Comandita Simples
+- [CC — Art. 1051](verbetes/legislacao/cc/art-1051.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO III Da Sociedade em Comandita Simples
+- [CC — Art. 1052](verbetes/legislacao/cc/art-1052.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção I Disposições Prelimina
+- [CC — Art. 1053](verbetes/legislacao/cc/art-1053.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção I Disposições Prelimina
+- [CC — Art. 1054](verbetes/legislacao/cc/art-1054.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção I Disposições Prelimina
+- [CC — Art. 1055](verbetes/legislacao/cc/art-1055.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção II Das Quotas
+- [CC — Art. 1056](verbetes/legislacao/cc/art-1056.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção II Das Quotas
+- [CC — Art. 1057](verbetes/legislacao/cc/art-1057.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção II Das Quotas
+- [CC — Art. 1058](verbetes/legislacao/cc/art-1058.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção II Das Quotas
+- [CC — Art. 1059](verbetes/legislacao/cc/art-1059.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção II Das Quotas
+- [CC — Art. 1060](verbetes/legislacao/cc/art-1060.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção III Da Administração
+- [CC — Art. 1061](verbetes/legislacao/cc/art-1061.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção III Da Administração
+- [CC — Art. 1062](verbetes/legislacao/cc/art-1062.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção III Da Administração
+- [CC — Art. 1063](verbetes/legislacao/cc/art-1063.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção III Da Administração
+- [CC — Art. 1064](verbetes/legislacao/cc/art-1064.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção III Da Administração
+- [CC — Art. 1065](verbetes/legislacao/cc/art-1065.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção III Da Administração
+- [CC — Art. 1066](verbetes/legislacao/cc/art-1066.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção IV Do Conselho Fiscal
+- [CC — Art. 1067](verbetes/legislacao/cc/art-1067.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção IV Do Conselho Fiscal
+- [CC — Art. 1068](verbetes/legislacao/cc/art-1068.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção IV Do Conselho Fiscal
+- [CC — Art. 1069](verbetes/legislacao/cc/art-1069.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção IV Do Conselho Fiscal
+- [CC — Art. 1070](verbetes/legislacao/cc/art-1070.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção IV Do Conselho Fiscal
+- [CC — Art. 1071](verbetes/legislacao/cc/art-1071.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção V Das Deliberações dos 
+- [CC — Art. 1072](verbetes/legislacao/cc/art-1072.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção V Das Deliberações dos 
+- [CC — Art. 1073](verbetes/legislacao/cc/art-1073.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção V Das Deliberações dos 
+- [CC — Art. 1074](verbetes/legislacao/cc/art-1074.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção V Das Deliberações dos 
+- [CC — Art. 1075](verbetes/legislacao/cc/art-1075.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção V Das Deliberações dos 
+- [CC — Art. 1076](verbetes/legislacao/cc/art-1076.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção V Das Deliberações dos 
+- [CC — Art. 1077](verbetes/legislacao/cc/art-1077.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção V Das Deliberações dos 
+- [CC — Art. 1078](verbetes/legislacao/cc/art-1078.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção V Das Deliberações dos 
+- [CC — Art. 1079](verbetes/legislacao/cc/art-1079.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção V Das Deliberações dos 
+- [CC — Art. 1080](verbetes/legislacao/cc/art-1080.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção V Das Deliberações dos 
+- [CC — Art. 1080-A](verbetes/legislacao/cc/art-1080-A.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção V Das Deliberações dos 
+- [CC — Art. 1081](verbetes/legislacao/cc/art-1081.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção VI Do Aumento e da Redu
+- [CC — Art. 1082](verbetes/legislacao/cc/art-1082.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção VI Do Aumento e da Redu
+- [CC — Art. 1083](verbetes/legislacao/cc/art-1083.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção VI Do Aumento e da Redu
+- [CC — Art. 1084](verbetes/legislacao/cc/art-1084.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção VI Do Aumento e da Redu
+- [CC — Art. 1085](verbetes/legislacao/cc/art-1085.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção VII Da Resolução da Soc
+- [CC — Art. 1086](verbetes/legislacao/cc/art-1086.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção VII Da Resolução da Soc
+- [CC — Art. 1087](verbetes/legislacao/cc/art-1087.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IV Da Sociedade Limitada > Seção VIII Da Dissolução
+- [CC — Art. 1088](verbetes/legislacao/cc/art-1088.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO V Da Sociedade Anônima > Seção Única Da Caracterização
+- [CC — Art. 1089](verbetes/legislacao/cc/art-1089.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO V Da Sociedade Anônima > Seção Única Da Caracterização
+- [CC — Art. 1090](verbetes/legislacao/cc/art-1090.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO VI Da Sociedade em Comandita por Ações
+- [CC — Art. 1091](verbetes/legislacao/cc/art-1091.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO VI Da Sociedade em Comandita por Ações
+- [CC — Art. 1092](verbetes/legislacao/cc/art-1092.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO VI Da Sociedade em Comandita por Ações
+- [CC — Art. 1093](verbetes/legislacao/cc/art-1093.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO VII Da Sociedade Cooperativa
+- [CC — Art. 1094](verbetes/legislacao/cc/art-1094.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO VII Da Sociedade Cooperativa
+- [CC — Art. 1095](verbetes/legislacao/cc/art-1095.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO VII Da Sociedade Cooperativa
+- [CC — Art. 1096](verbetes/legislacao/cc/art-1096.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO VII Da Sociedade Cooperativa
+- [CC — Art. 1097](verbetes/legislacao/cc/art-1097.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO VIII Das Sociedades CoLigadas
+- [CC — Art. 1098](verbetes/legislacao/cc/art-1098.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO VIII Das Sociedades CoLigadas
+- [CC — Art. 1099](verbetes/legislacao/cc/art-1099.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO VIII Das Sociedades CoLigadas
+- [CC — Art. 1100](verbetes/legislacao/cc/art-1100.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO VIII Das Sociedades CoLigadas
+- [CC — Art. 1101](verbetes/legislacao/cc/art-1101.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO VIII Das Sociedades CoLigadas
+- [CC — Art. 1102](verbetes/legislacao/cc/art-1102.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IX Da Liquidação da Sociedade
+- [CC — Art. 1103](verbetes/legislacao/cc/art-1103.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IX Da Liquidação da Sociedade
+- [CC — Art. 1104](verbetes/legislacao/cc/art-1104.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IX Da Liquidação da Sociedade
+- [CC — Art. 1105](verbetes/legislacao/cc/art-1105.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IX Da Liquidação da Sociedade
+- [CC — Art. 1106](verbetes/legislacao/cc/art-1106.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IX Da Liquidação da Sociedade
+- [CC — Art. 1107](verbetes/legislacao/cc/art-1107.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IX Da Liquidação da Sociedade
+- [CC — Art. 1108](verbetes/legislacao/cc/art-1108.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IX Da Liquidação da Sociedade
+- [CC — Art. 1109](verbetes/legislacao/cc/art-1109.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IX Da Liquidação da Sociedade
+- [CC — Art. 1110](verbetes/legislacao/cc/art-1110.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IX Da Liquidação da Sociedade
+- [CC — Art. 1111](verbetes/legislacao/cc/art-1111.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IX Da Liquidação da Sociedade
+- [CC — Art. 1112](verbetes/legislacao/cc/art-1112.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO IX Da Liquidação da Sociedade
+- [CC — Art. 1113](verbetes/legislacao/cc/art-1113.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO X Da Transformação, da Incorporação, da Fusão e da Cisão
+- [CC — Art. 1114](verbetes/legislacao/cc/art-1114.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO X Da Transformação, da Incorporação, da Fusão e da Cisão
+- [CC — Art. 1115](verbetes/legislacao/cc/art-1115.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO X Da Transformação, da Incorporação, da Fusão e da Cisão
+- [CC — Art. 1116](verbetes/legislacao/cc/art-1116.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO X Da Transformação, da Incorporação, da Fusão e da Cisão
+- [CC — Art. 1117](verbetes/legislacao/cc/art-1117.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO X Da Transformação, da Incorporação, da Fusão e da Cisão
+- [CC — Art. 1118](verbetes/legislacao/cc/art-1118.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO X Da Transformação, da Incorporação, da Fusão e da Cisão
+- [CC — Art. 1119](verbetes/legislacao/cc/art-1119.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO X Da Transformação, da Incorporação, da Fusão e da Cisão
+- [CC — Art. 1120](verbetes/legislacao/cc/art-1120.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO X Da Transformação, da Incorporação, da Fusão e da Cisão
+- [CC — Art. 1121](verbetes/legislacao/cc/art-1121.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO X Da Transformação, da Incorporação, da Fusão e da Cisão
+- [CC — Art. 1122](verbetes/legislacao/cc/art-1122.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO X Da Transformação, da Incorporação, da Fusão e da Cisão
+- [CC — Art. 1123](verbetes/legislacao/cc/art-1123.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO XI Da Sociedade Dependente de Autorização > Seção I Disp
+- [CC — Art. 1124](verbetes/legislacao/cc/art-1124.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO XI Da Sociedade Dependente de Autorização > Seção I Disp
+- [CC — Art. 1125](verbetes/legislacao/cc/art-1125.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO XI Da Sociedade Dependente de Autorização > Seção I Disp
+- [CC — Art. 1126](verbetes/legislacao/cc/art-1126.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO XI Da Sociedade Dependente de Autorização > Seção II Da 
+- [CC — Art. 1127](verbetes/legislacao/cc/art-1127.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO XI Da Sociedade Dependente de Autorização > Seção II Da 
+- [CC — Art. 1128](verbetes/legislacao/cc/art-1128.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO XI Da Sociedade Dependente de Autorização > Seção II Da 
+- [CC — Art. 1129](verbetes/legislacao/cc/art-1129.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO XI Da Sociedade Dependente de Autorização > Seção II Da 
+- [CC — Art. 1130](verbetes/legislacao/cc/art-1130.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO XI Da Sociedade Dependente de Autorização > Seção II Da 
+- [CC — Art. 1131](verbetes/legislacao/cc/art-1131.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO XI Da Sociedade Dependente de Autorização > Seção II Da 
+- [CC — Art. 1132](verbetes/legislacao/cc/art-1132.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO XI Da Sociedade Dependente de Autorização > Seção II Da 
+- [CC — Art. 1133](verbetes/legislacao/cc/art-1133.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO XI Da Sociedade Dependente de Autorização > Seção II Da 
+- [CC — Art. 1134](verbetes/legislacao/cc/art-1134.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO XI Da Sociedade Dependente de Autorização > Seção III Da
+- [CC — Art. 1135](verbetes/legislacao/cc/art-1135.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO XI Da Sociedade Dependente de Autorização > Seção III Da
+- [CC — Art. 1136](verbetes/legislacao/cc/art-1136.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO XI Da Sociedade Dependente de Autorização > Seção III Da
+- [CC — Art. 1137](verbetes/legislacao/cc/art-1137.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO XI Da Sociedade Dependente de Autorização > Seção III Da
+- [CC — Art. 1138](verbetes/legislacao/cc/art-1138.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO XI Da Sociedade Dependente de Autorização > Seção III Da
+- [CC — Art. 1139](verbetes/legislacao/cc/art-1139.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO XI Da Sociedade Dependente de Autorização > Seção III Da
+- [CC — Art. 1140](verbetes/legislacao/cc/art-1140.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO XI Da Sociedade Dependente de Autorização > Seção III Da
+- [CC — Art. 1141](verbetes/legislacao/cc/art-1141.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO II Da Sociedade > CAPÍTULO XI Da Sociedade Dependente de Autorização > Seção III Da
+- [CC — Art. 1142](verbetes/legislacao/cc/art-1142.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO III Do Estabelecimento > CAPÍTULO ÚNICO DISPOSIÇÕES GERAIS
+- [CC — Art. 1143](verbetes/legislacao/cc/art-1143.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO III Do Estabelecimento > CAPÍTULO ÚNICO DISPOSIÇÕES GERAIS
+- [CC — Art. 1144](verbetes/legislacao/cc/art-1144.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO III Do Estabelecimento > CAPÍTULO ÚNICO DISPOSIÇÕES GERAIS
+- [CC — Art. 1145](verbetes/legislacao/cc/art-1145.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO III Do Estabelecimento > CAPÍTULO ÚNICO DISPOSIÇÕES GERAIS
+- [CC — Art. 1146](verbetes/legislacao/cc/art-1146.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO III Do Estabelecimento > CAPÍTULO ÚNICO DISPOSIÇÕES GERAIS
+- [CC — Art. 1147](verbetes/legislacao/cc/art-1147.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO III Do Estabelecimento > CAPÍTULO ÚNICO DISPOSIÇÕES GERAIS
+- [CC — Art. 1148](verbetes/legislacao/cc/art-1148.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO III Do Estabelecimento > CAPÍTULO ÚNICO DISPOSIÇÕES GERAIS
+- [CC — Art. 1149](verbetes/legislacao/cc/art-1149.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO III Do Estabelecimento > CAPÍTULO ÚNICO DISPOSIÇÕES GERAIS
+- [CC — Art. 1150](verbetes/legislacao/cc/art-1150.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO I Do Registro
+- [CC — Art. 1151](verbetes/legislacao/cc/art-1151.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO I Do Registro
+- [CC — Art. 1152](verbetes/legislacao/cc/art-1152.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO I Do Registro
+- [CC — Art. 1153](verbetes/legislacao/cc/art-1153.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO I Do Registro
+- [CC — Art. 1154](verbetes/legislacao/cc/art-1154.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO I Do Registro
+- [CC — Art. 1155](verbetes/legislacao/cc/art-1155.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO II DO NOME EMPRESARIAL
+- [CC — Art. 1156](verbetes/legislacao/cc/art-1156.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO II DO NOME EMPRESARIAL
+- [CC — Art. 1157](verbetes/legislacao/cc/art-1157.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO II DO NOME EMPRESARIAL
+- [CC — Art. 1158](verbetes/legislacao/cc/art-1158.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO II DO NOME EMPRESARIAL
+- [CC — Art. 1159](verbetes/legislacao/cc/art-1159.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO II DO NOME EMPRESARIAL
+- [CC — Art. 1160](verbetes/legislacao/cc/art-1160.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO II DO NOME EMPRESARIAL
+- [CC — Art. 1161](verbetes/legislacao/cc/art-1161.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO II DO NOME EMPRESARIAL
+- [CC — Art. 1162](verbetes/legislacao/cc/art-1162.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO II DO NOME EMPRESARIAL
+- [CC — Art. 1163](verbetes/legislacao/cc/art-1163.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO II DO NOME EMPRESARIAL
+- [CC — Art. 1164](verbetes/legislacao/cc/art-1164.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO II DO NOME EMPRESARIAL
+- [CC — Art. 1165](verbetes/legislacao/cc/art-1165.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO II DO NOME EMPRESARIAL
+- [CC — Art. 1166](verbetes/legislacao/cc/art-1166.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO II DO NOME EMPRESARIAL
+- [CC — Art. 1167](verbetes/legislacao/cc/art-1167.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO II DO NOME EMPRESARIAL
+- [CC — Art. 1168](verbetes/legislacao/cc/art-1168.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO II DO NOME EMPRESARIAL
+- [CC — Art. 1169](verbetes/legislacao/cc/art-1169.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO III Dos Prepostos > Seção I Disposições
+- [CC — Art. 1170](verbetes/legislacao/cc/art-1170.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO III Dos Prepostos > Seção I Disposições
+- [CC — Art. 1171](verbetes/legislacao/cc/art-1171.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO III Dos Prepostos > Seção I Disposições
+- [CC — Art. 1172](verbetes/legislacao/cc/art-1172.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO III Dos Prepostos > Seção II Do Gerente
+- [CC — Art. 1173](verbetes/legislacao/cc/art-1173.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO III Dos Prepostos > Seção II Do Gerente
+- [CC — Art. 1174](verbetes/legislacao/cc/art-1174.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO III Dos Prepostos > Seção II Do Gerente
+- [CC — Art. 1175](verbetes/legislacao/cc/art-1175.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO III Dos Prepostos > Seção II Do Gerente
+- [CC — Art. 1176](verbetes/legislacao/cc/art-1176.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO III Dos Prepostos > Seção II Do Gerente
+- [CC — Art. 1177](verbetes/legislacao/cc/art-1177.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO III Dos Prepostos > Seção III Do Contab
+- [CC — Art. 1178](verbetes/legislacao/cc/art-1178.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO III Dos Prepostos > Seção III Do Contab
+- [CC — Art. 1179](verbetes/legislacao/cc/art-1179.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO IV Da Escrituração
+- [CC — Art. 1180](verbetes/legislacao/cc/art-1180.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO IV Da Escrituração
+- [CC — Art. 1181](verbetes/legislacao/cc/art-1181.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO IV Da Escrituração
+- [CC — Art. 1182](verbetes/legislacao/cc/art-1182.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO IV Da Escrituração
+- [CC — Art. 1183](verbetes/legislacao/cc/art-1183.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO IV Da Escrituração
+- [CC — Art. 1184](verbetes/legislacao/cc/art-1184.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO IV Da Escrituração
+- [CC — Art. 1185](verbetes/legislacao/cc/art-1185.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO IV Da Escrituração
+- [CC — Art. 1186](verbetes/legislacao/cc/art-1186.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO IV Da Escrituração
+- [CC — Art. 1187](verbetes/legislacao/cc/art-1187.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO IV Da Escrituração
+- [CC — Art. 1188](verbetes/legislacao/cc/art-1188.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO IV Da Escrituração
+- [CC — Art. 1189](verbetes/legislacao/cc/art-1189.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO IV Da Escrituração
+- [CC — Art. 1190](verbetes/legislacao/cc/art-1190.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO IV Da Escrituração
+- [CC — Art. 1191](verbetes/legislacao/cc/art-1191.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO IV Da Escrituração
+- [CC — Art. 1192](verbetes/legislacao/cc/art-1192.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO IV Da Escrituração
+- [CC — Art. 1193](verbetes/legislacao/cc/art-1193.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO IV Da Escrituração
+- [CC — Art. 1194](verbetes/legislacao/cc/art-1194.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO IV Da Escrituração
+- [CC — Art. 1195](verbetes/legislacao/cc/art-1195.md) — PARTE ESPECIAL > LIVRO II Do Direito de Empresa > TÍTULO IV Dos Institutos Complementares > CAPÍTULO IV Da Escrituração
+- [CC — Art. 1196](verbetes/legislacao/cc/art-1196.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO I Da Posse e sua Classificação
+- [CC — Art. 1197](verbetes/legislacao/cc/art-1197.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO I Da Posse e sua Classificação
+- [CC — Art. 1198](verbetes/legislacao/cc/art-1198.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO I Da Posse e sua Classificação
+- [CC — Art. 1199](verbetes/legislacao/cc/art-1199.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO I Da Posse e sua Classificação
+- [CC — Art. 1200](verbetes/legislacao/cc/art-1200.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO I Da Posse e sua Classificação
+- [CC — Art. 1201](verbetes/legislacao/cc/art-1201.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO I Da Posse e sua Classificação
+- [CC — Art. 1202](verbetes/legislacao/cc/art-1202.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO I Da Posse e sua Classificação
+- [CC — Art. 1203](verbetes/legislacao/cc/art-1203.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO I Da Posse e sua Classificação
+- [CC — Art. 1204](verbetes/legislacao/cc/art-1204.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO II Da Aquisição da Posse
+- [CC — Art. 1205](verbetes/legislacao/cc/art-1205.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO II Da Aquisição da Posse
+- [CC — Art. 1206](verbetes/legislacao/cc/art-1206.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO II Da Aquisição da Posse
+- [CC — Art. 1207](verbetes/legislacao/cc/art-1207.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO II Da Aquisição da Posse
+- [CC — Art. 1208](verbetes/legislacao/cc/art-1208.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO II Da Aquisição da Posse
+- [CC — Art. 1209](verbetes/legislacao/cc/art-1209.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO II Da Aquisição da Posse
+- [CC — Art. 1210](verbetes/legislacao/cc/art-1210.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO III Dos Efeitos da Posse
+- [CC — Art. 1211](verbetes/legislacao/cc/art-1211.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO III Dos Efeitos da Posse
+- [CC — Art. 1212](verbetes/legislacao/cc/art-1212.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO III Dos Efeitos da Posse
+- [CC — Art. 1213](verbetes/legislacao/cc/art-1213.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO III Dos Efeitos da Posse
+- [CC — Art. 1214](verbetes/legislacao/cc/art-1214.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO III Dos Efeitos da Posse
+- [CC — Art. 1215](verbetes/legislacao/cc/art-1215.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO III Dos Efeitos da Posse
+- [CC — Art. 1216](verbetes/legislacao/cc/art-1216.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO III Dos Efeitos da Posse
+- [CC — Art. 1217](verbetes/legislacao/cc/art-1217.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO III Dos Efeitos da Posse
+- [CC — Art. 1218](verbetes/legislacao/cc/art-1218.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO III Dos Efeitos da Posse
+- [CC — Art. 1219](verbetes/legislacao/cc/art-1219.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO III Dos Efeitos da Posse
+- [CC — Art. 1220](verbetes/legislacao/cc/art-1220.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO III Dos Efeitos da Posse
+- [CC — Art. 1221](verbetes/legislacao/cc/art-1221.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO III Dos Efeitos da Posse
+- [CC — Art. 1222](verbetes/legislacao/cc/art-1222.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO III Dos Efeitos da Posse
+- [CC — Art. 1223](verbetes/legislacao/cc/art-1223.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO IV Da Perda da Posse
+- [CC — Art. 1224](verbetes/legislacao/cc/art-1224.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO I Da posse > CAPÍTULO IV Da Perda da Posse
+- [CC — Art. 1225](verbetes/legislacao/cc/art-1225.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO II Dos Direitos Reais > CAPÍTULO ÚNICO Disposições Gerais
+- [CC — Art. 1226](verbetes/legislacao/cc/art-1226.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO II Dos Direitos Reais > CAPÍTULO ÚNICO Disposições Gerais
+- [CC — Art. 1227](verbetes/legislacao/cc/art-1227.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO II Dos Direitos Reais > CAPÍTULO ÚNICO Disposições Gerais
+- [CC — Art. 1228](verbetes/legislacao/cc/art-1228.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO I Da Propriedade em Geral > Seção I Disposições Prel
+- [CC — Art. 1229](verbetes/legislacao/cc/art-1229.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO I Da Propriedade em Geral > Seção I Disposições Prel
+- [CC — Art. 1230](verbetes/legislacao/cc/art-1230.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO I Da Propriedade em Geral > Seção I Disposições Prel
+- [CC — Art. 1231](verbetes/legislacao/cc/art-1231.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO I Da Propriedade em Geral > Seção I Disposições Prel
+- [CC — Art. 1232](verbetes/legislacao/cc/art-1232.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO I Da Propriedade em Geral > Seção I Disposições Prel
+- [CC — Art. 1233](verbetes/legislacao/cc/art-1233.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO I Da Propriedade em Geral > Seção II Da Descoberta
+- [CC — Art. 1234](verbetes/legislacao/cc/art-1234.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO I Da Propriedade em Geral > Seção II Da Descoberta
+- [CC — Art. 1235](verbetes/legislacao/cc/art-1235.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO I Da Propriedade em Geral > Seção II Da Descoberta
+- [CC — Art. 1236](verbetes/legislacao/cc/art-1236.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO I Da Propriedade em Geral > Seção II Da Descoberta
+- [CC — Art. 1237](verbetes/legislacao/cc/art-1237.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO I Da Propriedade em Geral > Seção II Da Descoberta
+- [CC — Art. 1238](verbetes/legislacao/cc/art-1238.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção I Da U
+- [CC — Art. 1239](verbetes/legislacao/cc/art-1239.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção I Da U
+- [CC — Art. 1240](verbetes/legislacao/cc/art-1240.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção I Da U
+- [CC — Art. 1240-A](verbetes/legislacao/cc/art-1240-A.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção I Da U
+- [CC — Art. 1241](verbetes/legislacao/cc/art-1241.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção I Da U
+- [CC — Art. 1242](verbetes/legislacao/cc/art-1242.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção I Da U
+- [CC — Art. 1243](verbetes/legislacao/cc/art-1243.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção I Da U
+- [CC — Art. 1244](verbetes/legislacao/cc/art-1244.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção I Da U
+- [CC — Art. 1245](verbetes/legislacao/cc/art-1245.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção II Da 
+- [CC — Art. 1246](verbetes/legislacao/cc/art-1246.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção II Da 
+- [CC — Art. 1247](verbetes/legislacao/cc/art-1247.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção II Da 
+- [CC — Art. 1248](verbetes/legislacao/cc/art-1248.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção III Da
+- [CC — Art. 1249](verbetes/legislacao/cc/art-1249.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção III Da
+- [CC — Art. 1250](verbetes/legislacao/cc/art-1250.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção III Da
+- [CC — Art. 1251](verbetes/legislacao/cc/art-1251.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção III Da
+- [CC — Art. 1252](verbetes/legislacao/cc/art-1252.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção III Da
+- [CC — Art. 1253](verbetes/legislacao/cc/art-1253.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção III Da
+- [CC — Art. 1254](verbetes/legislacao/cc/art-1254.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção III Da
+- [CC — Art. 1255](verbetes/legislacao/cc/art-1255.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção III Da
+- [CC — Art. 1256](verbetes/legislacao/cc/art-1256.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção III Da
+- [CC — Art. 1257](verbetes/legislacao/cc/art-1257.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção III Da
+- [CC — Art. 1258](verbetes/legislacao/cc/art-1258.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção III Da
+- [CC — Art. 1259](verbetes/legislacao/cc/art-1259.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO II Da Aquisição da Propriedade Imóvel > Seção III Da
+- [CC — Art. 1260](verbetes/legislacao/cc/art-1260.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO III Da Aquisição da Propriedade Móvel > Seção I Da U
+- [CC — Art. 1261](verbetes/legislacao/cc/art-1261.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO III Da Aquisição da Propriedade Móvel > Seção I Da U
+- [CC — Art. 1262](verbetes/legislacao/cc/art-1262.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO III Da Aquisição da Propriedade Móvel > Seção I Da U
+- [CC — Art. 1263](verbetes/legislacao/cc/art-1263.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO III Da Aquisição da Propriedade Móvel > Seção II Da 
+- [CC — Art. 1264](verbetes/legislacao/cc/art-1264.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO III Da Aquisição da Propriedade Móvel > Seção III Do
+- [CC — Art. 1265](verbetes/legislacao/cc/art-1265.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO III Da Aquisição da Propriedade Móvel > Seção III Do
+- [CC — Art. 1266](verbetes/legislacao/cc/art-1266.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO III Da Aquisição da Propriedade Móvel > Seção III Do
+- [CC — Art. 1267](verbetes/legislacao/cc/art-1267.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO III Da Aquisição da Propriedade Móvel > Seção IV Da 
+- [CC — Art. 1268](verbetes/legislacao/cc/art-1268.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO III Da Aquisição da Propriedade Móvel > Seção IV Da 
+- [CC — Art. 1269](verbetes/legislacao/cc/art-1269.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO III Da Aquisição da Propriedade Móvel > Seção V Da E
+- [CC — Art. 1270](verbetes/legislacao/cc/art-1270.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO III Da Aquisição da Propriedade Móvel > Seção V Da E
+- [CC — Art. 1271](verbetes/legislacao/cc/art-1271.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO III Da Aquisição da Propriedade Móvel > Seção V Da E
+- [CC — Art. 1272](verbetes/legislacao/cc/art-1272.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO III Da Aquisição da Propriedade Móvel > Seção VI Da 
+- [CC — Art. 1273](verbetes/legislacao/cc/art-1273.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO III Da Aquisição da Propriedade Móvel > Seção VI Da 
+- [CC — Art. 1274](verbetes/legislacao/cc/art-1274.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO III Da Aquisição da Propriedade Móvel > Seção VI Da 
+- [CC — Art. 1275](verbetes/legislacao/cc/art-1275.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO IV Da Perda da Propriedade
+- [CC — Art. 1276](verbetes/legislacao/cc/art-1276.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO IV Da Perda da Propriedade
+- [CC — Art. 1277](verbetes/legislacao/cc/art-1277.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção I Do Uso Anorma
+- [CC — Art. 1278](verbetes/legislacao/cc/art-1278.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção I Do Uso Anorma
+- [CC — Art. 1279](verbetes/legislacao/cc/art-1279.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção I Do Uso Anorma
+- [CC — Art. 1280](verbetes/legislacao/cc/art-1280.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção I Do Uso Anorma
+- [CC — Art. 1281](verbetes/legislacao/cc/art-1281.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção I Do Uso Anorma
+- [CC — Art. 1282](verbetes/legislacao/cc/art-1282.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção II Das Árvores 
+- [CC — Art. 1283](verbetes/legislacao/cc/art-1283.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção II Das Árvores 
+- [CC — Art. 1284](verbetes/legislacao/cc/art-1284.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção II Das Árvores 
+- [CC — Art. 1285](verbetes/legislacao/cc/art-1285.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção III Da Passagem
+- [CC — Art. 1286](verbetes/legislacao/cc/art-1286.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção IV Da Passagem 
+- [CC — Art. 1287](verbetes/legislacao/cc/art-1287.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção IV Da Passagem 
+- [CC — Art. 1288](verbetes/legislacao/cc/art-1288.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção V Das Águas
+- [CC — Art. 1289](verbetes/legislacao/cc/art-1289.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção V Das Águas
+- [CC — Art. 1290](verbetes/legislacao/cc/art-1290.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção V Das Águas
+- [CC — Art. 1291](verbetes/legislacao/cc/art-1291.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção V Das Águas
+- [CC — Art. 1292](verbetes/legislacao/cc/art-1292.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção V Das Águas
+- [CC — Art. 1293](verbetes/legislacao/cc/art-1293.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção V Das Águas
+- [CC — Art. 1294](verbetes/legislacao/cc/art-1294.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção V Das Águas
+- [CC — Art. 1295](verbetes/legislacao/cc/art-1295.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção V Das Águas
+- [CC — Art. 1296](verbetes/legislacao/cc/art-1296.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção V Das Águas
+- [CC — Art. 1297](verbetes/legislacao/cc/art-1297.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção VI Dos Limites 
+- [CC — Art. 1298](verbetes/legislacao/cc/art-1298.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção VI Dos Limites 
+- [CC — Art. 1299](verbetes/legislacao/cc/art-1299.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção VII Do Direito 
+- [CC — Art. 1300](verbetes/legislacao/cc/art-1300.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção VII Do Direito 
+- [CC — Art. 1301](verbetes/legislacao/cc/art-1301.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção VII Do Direito 
+- [CC — Art. 1302](verbetes/legislacao/cc/art-1302.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção VII Do Direito 
+- [CC — Art. 1303](verbetes/legislacao/cc/art-1303.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção VII Do Direito 
+- [CC — Art. 1304](verbetes/legislacao/cc/art-1304.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção VII Do Direito 
+- [CC — Art. 1305](verbetes/legislacao/cc/art-1305.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção VII Do Direito 
+- [CC — Art. 1306](verbetes/legislacao/cc/art-1306.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção VII Do Direito 
+- [CC — Art. 1307](verbetes/legislacao/cc/art-1307.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção VII Do Direito 
+- [CC — Art. 1308](verbetes/legislacao/cc/art-1308.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção VII Do Direito 
+- [CC — Art. 1309](verbetes/legislacao/cc/art-1309.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção VII Do Direito 
+- [CC — Art. 1310](verbetes/legislacao/cc/art-1310.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção VII Do Direito 
+- [CC — Art. 1311](verbetes/legislacao/cc/art-1311.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção VII Do Direito 
+- [CC — Art. 1312](verbetes/legislacao/cc/art-1312.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção VII Do Direito 
+- [CC — Art. 1313](verbetes/legislacao/cc/art-1313.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO V Dos Direitos de Vizinhança > Seção VII Do Direito 
+- [CC — Art. 1314](verbetes/legislacao/cc/art-1314.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VI Do Condomínio Geral > Seção I Do Condomínio Volun
+- [CC — Art. 1315](verbetes/legislacao/cc/art-1315.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VI Do Condomínio Geral > Seção I Do Condomínio Volun
+- [CC — Art. 1316](verbetes/legislacao/cc/art-1316.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VI Do Condomínio Geral > Seção I Do Condomínio Volun
+- [CC — Art. 1317](verbetes/legislacao/cc/art-1317.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VI Do Condomínio Geral > Seção I Do Condomínio Volun
+- [CC — Art. 1318](verbetes/legislacao/cc/art-1318.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VI Do Condomínio Geral > Seção I Do Condomínio Volun
+- [CC — Art. 1319](verbetes/legislacao/cc/art-1319.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VI Do Condomínio Geral > Seção I Do Condomínio Volun
+- [CC — Art. 1320](verbetes/legislacao/cc/art-1320.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VI Do Condomínio Geral > Seção I Do Condomínio Volun
+- [CC — Art. 1321](verbetes/legislacao/cc/art-1321.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VI Do Condomínio Geral > Seção I Do Condomínio Volun
+- [CC — Art. 1322](verbetes/legislacao/cc/art-1322.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VI Do Condomínio Geral > Seção I Do Condomínio Volun
+- [CC — Art. 1323](verbetes/legislacao/cc/art-1323.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VI Do Condomínio Geral > Seção I Do Condomínio Volun
+- [CC — Art. 1324](verbetes/legislacao/cc/art-1324.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VI Do Condomínio Geral > Seção I Do Condomínio Volun
+- [CC — Art. 1325](verbetes/legislacao/cc/art-1325.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VI Do Condomínio Geral > Seção I Do Condomínio Volun
+- [CC — Art. 1326](verbetes/legislacao/cc/art-1326.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VI Do Condomínio Geral > Seção I Do Condomínio Volun
+- [CC — Art. 1327](verbetes/legislacao/cc/art-1327.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VI Do Condomínio Geral > Seção II Do Condomínio Nece
+- [CC — Art. 1328](verbetes/legislacao/cc/art-1328.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VI Do Condomínio Geral > Seção II Do Condomínio Nece
+- [CC — Art. 1329](verbetes/legislacao/cc/art-1329.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VI Do Condomínio Geral > Seção II Do Condomínio Nece
+- [CC — Art. 1330](verbetes/legislacao/cc/art-1330.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VI Do Condomínio Geral > Seção II Do Condomínio Nece
+- [CC — Art. 1331](verbetes/legislacao/cc/art-1331.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção I Disposições Ger
+- [CC — Art. 1332](verbetes/legislacao/cc/art-1332.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção I Disposições Ger
+- [CC — Art. 1333](verbetes/legislacao/cc/art-1333.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção I Disposições Ger
+- [CC — Art. 1334](verbetes/legislacao/cc/art-1334.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção I Disposições Ger
+- [CC — Art. 1335](verbetes/legislacao/cc/art-1335.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção I Disposições Ger
+- [CC — Art. 1336](verbetes/legislacao/cc/art-1336.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção I Disposições Ger
+- [CC — Art. 1337](verbetes/legislacao/cc/art-1337.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção I Disposições Ger
+- [CC — Art. 1338](verbetes/legislacao/cc/art-1338.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção I Disposições Ger
+- [CC — Art. 1339](verbetes/legislacao/cc/art-1339.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção I Disposições Ger
+- [CC — Art. 1340](verbetes/legislacao/cc/art-1340.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção I Disposições Ger
+- [CC — Art. 1341](verbetes/legislacao/cc/art-1341.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção I Disposições Ger
+- [CC — Art. 1342](verbetes/legislacao/cc/art-1342.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção I Disposições Ger
+- [CC — Art. 1343](verbetes/legislacao/cc/art-1343.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção I Disposições Ger
+- [CC — Art. 1344](verbetes/legislacao/cc/art-1344.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção I Disposições Ger
+- [CC — Art. 1345](verbetes/legislacao/cc/art-1345.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção I Disposições Ger
+- [CC — Art. 1346](verbetes/legislacao/cc/art-1346.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção I Disposições Ger
+- [CC — Art. 1347](verbetes/legislacao/cc/art-1347.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção II Da Administraç
+- [CC — Art. 1348](verbetes/legislacao/cc/art-1348.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção II Da Administraç
+- [CC — Art. 1349](verbetes/legislacao/cc/art-1349.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção II Da Administraç
+- [CC — Art. 1350](verbetes/legislacao/cc/art-1350.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção II Da Administraç
+- [CC — Art. 1351](verbetes/legislacao/cc/art-1351.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção II Da Administraç
+- [CC — Art. 1352](verbetes/legislacao/cc/art-1352.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção II Da Administraç
+- [CC — Art. 1353](verbetes/legislacao/cc/art-1353.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção II Da Administraç
+- [CC — Art. 1354](verbetes/legislacao/cc/art-1354.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção II Da Administraç
+- [CC — Art. 1354-A](verbetes/legislacao/cc/art-1354-A.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção II Da Administraç
+- [CC — Art. 1355](verbetes/legislacao/cc/art-1355.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção II Da Administraç
+- [CC — Art. 1356](verbetes/legislacao/cc/art-1356.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção II Da Administraç
+- [CC — Art. 1357](verbetes/legislacao/cc/art-1357.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção III Da Extinção d
+- [CC — Art. 1358](verbetes/legislacao/cc/art-1358.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção III Da Extinção d
+- [CC — Art. 1358-A](verbetes/legislacao/cc/art-1358-A.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII Do Condomínio Edilício > Seção IV Do Condomínio 
+- [CC — Art. 1358-B](verbetes/legislacao/cc/art-1358-B.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII-A (Incluído pela Lei nº 13.777, de 2018) (Vigênc
+- [CC — Art. 1358-C](verbetes/legislacao/cc/art-1358-C.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII-A (Incluído pela Lei nº 13.777, de 2018) (Vigênc
+- [CC — Art. 1358-D](verbetes/legislacao/cc/art-1358-D.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII-A (Incluído pela Lei nº 13.777, de 2018) (Vigênc
+- [CC — Art. 1358-E](verbetes/legislacao/cc/art-1358-E.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII-A (Incluído pela Lei nº 13.777, de 2018) (Vigênc
+- [CC — Art. 1358-F](verbetes/legislacao/cc/art-1358-F.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII-A (Incluído pela Lei nº 13.777, de 2018) (Vigênc
+- [CC — Art. 1358-G](verbetes/legislacao/cc/art-1358-G.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII-A (Incluído pela Lei nº 13.777, de 2018) (Vigênc
+- [CC — Art. 1358-H](verbetes/legislacao/cc/art-1358-H.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII-A (Incluído pela Lei nº 13.777, de 2018) (Vigênc
+- [CC — Art. 1358-I](verbetes/legislacao/cc/art-1358-I.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII-A (Incluído pela Lei nº 13.777, de 2018) (Vigênc
+- [CC — Art. 1358-J](verbetes/legislacao/cc/art-1358-J.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII-A (Incluído pela Lei nº 13.777, de 2018) (Vigênc
+- [CC — Art. 1358-K](verbetes/legislacao/cc/art-1358-K.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII-A (Incluído pela Lei nº 13.777, de 2018) (Vigênc
+- [CC — Art. 1358-L](verbetes/legislacao/cc/art-1358-L.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII-A (Incluído pela Lei nº 13.777, de 2018) (Vigênc
+- [CC — Art. 1358-M](verbetes/legislacao/cc/art-1358-M.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII-A (Incluído pela Lei nº 13.777, de 2018) (Vigênc
+- [CC — Art. 1358-N](verbetes/legislacao/cc/art-1358-N.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII-A (Incluído pela Lei nº 13.777, de 2018) (Vigênc
+- [CC — Art. 1358-O](verbetes/legislacao/cc/art-1358-O.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII-A (Incluído pela Lei nº 13.777, de 2018) (Vigênc
+- [CC — Art. 1358-P](verbetes/legislacao/cc/art-1358-P.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII-A (Incluído pela Lei nº 13.777, de 2018) (Vigênc
+- [CC — Art. 1358-Q](verbetes/legislacao/cc/art-1358-Q.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII-A (Incluído pela Lei nº 13.777, de 2018) (Vigênc
+- [CC — Art. 1358-R](verbetes/legislacao/cc/art-1358-R.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII-A (Incluído pela Lei nº 13.777, de 2018) (Vigênc
+- [CC — Art. 1358-S](verbetes/legislacao/cc/art-1358-S.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII-A (Incluído pela Lei nº 13.777, de 2018) (Vigênc
+- [CC — Art. 1358-T](verbetes/legislacao/cc/art-1358-T.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII-A (Incluído pela Lei nº 13.777, de 2018) (Vigênc
+- [CC — Art. 1358-U](verbetes/legislacao/cc/art-1358-U.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VII-A (Incluído pela Lei nº 13.777, de 2018) (Vigênc
+- [CC — Art. 1359](verbetes/legislacao/cc/art-1359.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VIII Da Propriedade Resolúvel
+- [CC — Art. 1360](verbetes/legislacao/cc/art-1360.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO VIII Da Propriedade Resolúvel
+- [CC — Art. 1361](verbetes/legislacao/cc/art-1361.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO IX Da Propriedade Fiduciária
+- [CC — Art. 1362](verbetes/legislacao/cc/art-1362.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO IX Da Propriedade Fiduciária
+- [CC — Art. 1363](verbetes/legislacao/cc/art-1363.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO IX Da Propriedade Fiduciária
+- [CC — Art. 1364](verbetes/legislacao/cc/art-1364.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO IX Da Propriedade Fiduciária
+- [CC — Art. 1365](verbetes/legislacao/cc/art-1365.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO IX Da Propriedade Fiduciária
+- [CC — Art. 1366](verbetes/legislacao/cc/art-1366.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO IX Da Propriedade Fiduciária
+- [CC — Art. 1367](verbetes/legislacao/cc/art-1367.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO IX Da Propriedade Fiduciária
+- [CC — Art. 1368](verbetes/legislacao/cc/art-1368.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO IX Da Propriedade Fiduciária
+- [CC — Art. 1368-A](verbetes/legislacao/cc/art-1368-A.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO IX Da Propriedade Fiduciária
+- [CC — Art. 1368-B](verbetes/legislacao/cc/art-1368-B.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO IX Da Propriedade Fiduciária
+- [CC — Art. 1368-C](verbetes/legislacao/cc/art-1368-C.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO X
+- [CC — Art. 1368-D](verbetes/legislacao/cc/art-1368-D.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO X
+- [CC — Art. 1368-E](verbetes/legislacao/cc/art-1368-E.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO X
+- [CC — Art. 1368-F](verbetes/legislacao/cc/art-1368-F.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO III Da Propriedade > CAPÍTULO X
+- [CC — Art. 1369](verbetes/legislacao/cc/art-1369.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO IV Da Superfície
+- [CC — Art. 1370](verbetes/legislacao/cc/art-1370.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO IV Da Superfície
+- [CC — Art. 1371](verbetes/legislacao/cc/art-1371.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO IV Da Superfície
+- [CC — Art. 1372](verbetes/legislacao/cc/art-1372.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO IV Da Superfície
+- [CC — Art. 1373](verbetes/legislacao/cc/art-1373.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO IV Da Superfície
+- [CC — Art. 1374](verbetes/legislacao/cc/art-1374.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO IV Da Superfície
+- [CC — Art. 1375](verbetes/legislacao/cc/art-1375.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO IV Da Superfície
+- [CC — Art. 1376](verbetes/legislacao/cc/art-1376.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO IV Da Superfície
+- [CC — Art. 1377](verbetes/legislacao/cc/art-1377.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO IV Da Superfície
+- [CC — Art. 1378](verbetes/legislacao/cc/art-1378.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO V Das Servidões > CAPÍTULO I Da Constituição das Servidões
+- [CC — Art. 1379](verbetes/legislacao/cc/art-1379.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO V Das Servidões > CAPÍTULO I Da Constituição das Servidões
+- [CC — Art. 1380](verbetes/legislacao/cc/art-1380.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO V Das Servidões > CAPÍTULO II Do Exercício das Servidões
+- [CC — Art. 1381](verbetes/legislacao/cc/art-1381.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO V Das Servidões > CAPÍTULO II Do Exercício das Servidões
+- [CC — Art. 1382](verbetes/legislacao/cc/art-1382.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO V Das Servidões > CAPÍTULO II Do Exercício das Servidões
+- [CC — Art. 1383](verbetes/legislacao/cc/art-1383.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO V Das Servidões > CAPÍTULO II Do Exercício das Servidões
+- [CC — Art. 1384](verbetes/legislacao/cc/art-1384.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO V Das Servidões > CAPÍTULO II Do Exercício das Servidões
+- [CC — Art. 1385](verbetes/legislacao/cc/art-1385.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO V Das Servidões > CAPÍTULO II Do Exercício das Servidões
+- [CC — Art. 1386](verbetes/legislacao/cc/art-1386.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO V Das Servidões > CAPÍTULO II Do Exercício das Servidões
+- [CC — Art. 1387](verbetes/legislacao/cc/art-1387.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO V Das Servidões > CAPÍTULO III Da Extinção das Servidões
+- [CC — Art. 1388](verbetes/legislacao/cc/art-1388.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO V Das Servidões > CAPÍTULO III Da Extinção das Servidões
+- [CC — Art. 1389](verbetes/legislacao/cc/art-1389.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO V Das Servidões > CAPÍTULO III Da Extinção das Servidões
+- [CC — Art. 1390](verbetes/legislacao/cc/art-1390.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1391](verbetes/legislacao/cc/art-1391.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1392](verbetes/legislacao/cc/art-1392.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1393](verbetes/legislacao/cc/art-1393.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1394](verbetes/legislacao/cc/art-1394.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO II Dos Direitos do Usufrutuário
+- [CC — Art. 1395](verbetes/legislacao/cc/art-1395.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO II Dos Direitos do Usufrutuário
+- [CC — Art. 1396](verbetes/legislacao/cc/art-1396.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO II Dos Direitos do Usufrutuário
+- [CC — Art. 1397](verbetes/legislacao/cc/art-1397.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO II Dos Direitos do Usufrutuário
+- [CC — Art. 1398](verbetes/legislacao/cc/art-1398.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO II Dos Direitos do Usufrutuário
+- [CC — Art. 1399](verbetes/legislacao/cc/art-1399.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO II Dos Direitos do Usufrutuário
+- [CC — Art. 1400](verbetes/legislacao/cc/art-1400.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO III Dos Deveres do Usufrutuário
+- [CC — Art. 1401](verbetes/legislacao/cc/art-1401.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO III Dos Deveres do Usufrutuário
+- [CC — Art. 1402](verbetes/legislacao/cc/art-1402.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO III Dos Deveres do Usufrutuário
+- [CC — Art. 1403](verbetes/legislacao/cc/art-1403.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO III Dos Deveres do Usufrutuário
+- [CC — Art. 1404](verbetes/legislacao/cc/art-1404.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO III Dos Deveres do Usufrutuário
+- [CC — Art. 1405](verbetes/legislacao/cc/art-1405.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO III Dos Deveres do Usufrutuário
+- [CC — Art. 1406](verbetes/legislacao/cc/art-1406.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO III Dos Deveres do Usufrutuário
+- [CC — Art. 1407](verbetes/legislacao/cc/art-1407.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO III Dos Deveres do Usufrutuário
+- [CC — Art. 1408](verbetes/legislacao/cc/art-1408.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO III Dos Deveres do Usufrutuário
+- [CC — Art. 1409](verbetes/legislacao/cc/art-1409.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO III Dos Deveres do Usufrutuário
+- [CC — Art. 1410](verbetes/legislacao/cc/art-1410.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO IV Da Extinção do Usufruto
+- [CC — Art. 1411](verbetes/legislacao/cc/art-1411.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VI Do Usufruto > CAPÍTULO IV Da Extinção do Usufruto
+- [CC — Art. 1412](verbetes/legislacao/cc/art-1412.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VII Do Uso
+- [CC — Art. 1413](verbetes/legislacao/cc/art-1413.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VII Do Uso
+- [CC — Art. 1414](verbetes/legislacao/cc/art-1414.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VIII Da Habitação
+- [CC — Art. 1415](verbetes/legislacao/cc/art-1415.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VIII Da Habitação
+- [CC — Art. 1416](verbetes/legislacao/cc/art-1416.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO VIII Da Habitação
+- [CC — Art. 1417](verbetes/legislacao/cc/art-1417.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO IX Do Direito do Promitente Comprador
+- [CC — Art. 1418](verbetes/legislacao/cc/art-1418.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO IX Do Direito do Promitente Comprador
+- [CC — Art. 1419](verbetes/legislacao/cc/art-1419.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1420](verbetes/legislacao/cc/art-1420.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1421](verbetes/legislacao/cc/art-1421.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1422](verbetes/legislacao/cc/art-1422.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1423](verbetes/legislacao/cc/art-1423.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1424](verbetes/legislacao/cc/art-1424.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1425](verbetes/legislacao/cc/art-1425.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1426](verbetes/legislacao/cc/art-1426.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1427](verbetes/legislacao/cc/art-1427.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1428](verbetes/legislacao/cc/art-1428.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1429](verbetes/legislacao/cc/art-1429.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1430](verbetes/legislacao/cc/art-1430.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1431](verbetes/legislacao/cc/art-1431.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção I Da Const
+- [CC — Art. 1432](verbetes/legislacao/cc/art-1432.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção I Da Const
+- [CC — Art. 1433](verbetes/legislacao/cc/art-1433.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção II Dos Dir
+- [CC — Art. 1434](verbetes/legislacao/cc/art-1434.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção II Dos Dir
+- [CC — Art. 1435](verbetes/legislacao/cc/art-1435.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção III Das Ob
+- [CC — Art. 1436](verbetes/legislacao/cc/art-1436.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção IV Da Exti
+- [CC — Art. 1437](verbetes/legislacao/cc/art-1437.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção IV Da Exti
+- [CC — Art. 1438](verbetes/legislacao/cc/art-1438.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção V Do Penho
+- [CC — Art. 1439](verbetes/legislacao/cc/art-1439.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção V Do Penho
+- [CC — Art. 1440](verbetes/legislacao/cc/art-1440.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção V Do Penho
+- [CC — Art. 1441](verbetes/legislacao/cc/art-1441.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção V Do Penho
+- [CC — Art. 1442](verbetes/legislacao/cc/art-1442.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção V Do Penho
+- [CC — Art. 1443](verbetes/legislacao/cc/art-1443.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção V Do Penho
+- [CC — Art. 1444](verbetes/legislacao/cc/art-1444.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção V Do Penho
+- [CC — Art. 1445](verbetes/legislacao/cc/art-1445.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção V Do Penho
+- [CC — Art. 1446](verbetes/legislacao/cc/art-1446.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção V Do Penho
+- [CC — Art. 1447](verbetes/legislacao/cc/art-1447.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção VI Do Penh
+- [CC — Art. 1448](verbetes/legislacao/cc/art-1448.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção VI Do Penh
+- [CC — Art. 1449](verbetes/legislacao/cc/art-1449.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção VI Do Penh
+- [CC — Art. 1450](verbetes/legislacao/cc/art-1450.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção VI Do Penh
+- [CC — Art. 1451](verbetes/legislacao/cc/art-1451.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção VII Do Pen
+- [CC — Art. 1452](verbetes/legislacao/cc/art-1452.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção VII Do Pen
+- [CC — Art. 1453](verbetes/legislacao/cc/art-1453.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção VII Do Pen
+- [CC — Art. 1454](verbetes/legislacao/cc/art-1454.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção VII Do Pen
+- [CC — Art. 1455](verbetes/legislacao/cc/art-1455.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção VII Do Pen
+- [CC — Art. 1456](verbetes/legislacao/cc/art-1456.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção VII Do Pen
+- [CC — Art. 1457](verbetes/legislacao/cc/art-1457.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção VII Do Pen
+- [CC — Art. 1458](verbetes/legislacao/cc/art-1458.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção VII Do Pen
+- [CC — Art. 1459](verbetes/legislacao/cc/art-1459.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção VII Do Pen
+- [CC — Art. 1460](verbetes/legislacao/cc/art-1460.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção VII Do Pen
+- [CC — Art. 1461](verbetes/legislacao/cc/art-1461.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção VIII Do Pe
+- [CC — Art. 1462](verbetes/legislacao/cc/art-1462.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção VIII Do Pe
+- [CC — Art. 1463](verbetes/legislacao/cc/art-1463.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção VIII Do Pe — *revogado/vetado*
+- [CC — Art. 1464](verbetes/legislacao/cc/art-1464.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção VIII Do Pe
+- [CC — Art. 1465](verbetes/legislacao/cc/art-1465.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção VIII Do Pe
+- [CC — Art. 1466](verbetes/legislacao/cc/art-1466.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção VIII Do Pe
+- [CC — Art. 1467](verbetes/legislacao/cc/art-1467.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção IX Do Penh
+- [CC — Art. 1468](verbetes/legislacao/cc/art-1468.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção IX Do Penh
+- [CC — Art. 1469](verbetes/legislacao/cc/art-1469.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção IX Do Penh
+- [CC — Art. 1470](verbetes/legislacao/cc/art-1470.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção IX Do Penh
+- [CC — Art. 1471](verbetes/legislacao/cc/art-1471.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção IX Do Penh
+- [CC — Art. 1472](verbetes/legislacao/cc/art-1472.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO II Do Penhor > Seção IX Do Penh
+- [CC — Art. 1473](verbetes/legislacao/cc/art-1473.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção I Dispo
+- [CC — Art. 1474](verbetes/legislacao/cc/art-1474.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção I Dispo
+- [CC — Art. 1475](verbetes/legislacao/cc/art-1475.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção I Dispo
+- [CC — Art. 1476](verbetes/legislacao/cc/art-1476.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção I Dispo
+- [CC — Art. 1477](verbetes/legislacao/cc/art-1477.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção I Dispo
+- [CC — Art. 1478](verbetes/legislacao/cc/art-1478.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção I Dispo
+- [CC — Art. 1479](verbetes/legislacao/cc/art-1479.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção I Dispo
+- [CC — Art. 1480](verbetes/legislacao/cc/art-1480.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção I Dispo
+- [CC — Art. 1481](verbetes/legislacao/cc/art-1481.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção I Dispo
+- [CC — Art. 1482](verbetes/legislacao/cc/art-1482.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção I Dispo — *revogado/vetado*
+- [CC — Art. 1483](verbetes/legislacao/cc/art-1483.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção I Dispo — *revogado/vetado*
+- [CC — Art. 1484](verbetes/legislacao/cc/art-1484.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção I Dispo
+- [CC — Art. 1485](verbetes/legislacao/cc/art-1485.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção I Dispo
+- [CC — Art. 1486](verbetes/legislacao/cc/art-1486.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção I Dispo
+- [CC — Art. 1487](verbetes/legislacao/cc/art-1487.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção I Dispo
+- [CC — Art. 1487-A](verbetes/legislacao/cc/art-1487-A.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção I Dispo
+- [CC — Art. 1488](verbetes/legislacao/cc/art-1488.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção I Dispo
+- [CC — Art. 1489](verbetes/legislacao/cc/art-1489.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção II Da H
+- [CC — Art. 1490](verbetes/legislacao/cc/art-1490.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção II Da H
+- [CC — Art. 1491](verbetes/legislacao/cc/art-1491.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção II Da H
+- [CC — Art. 1492](verbetes/legislacao/cc/art-1492.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção III Do 
+- [CC — Art. 1493](verbetes/legislacao/cc/art-1493.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção III Do 
+- [CC — Art. 1494](verbetes/legislacao/cc/art-1494.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção III Do  — *revogado/vetado*
+- [CC — Art. 1495](verbetes/legislacao/cc/art-1495.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção III Do 
+- [CC — Art. 1496](verbetes/legislacao/cc/art-1496.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção III Do 
+- [CC — Art. 1497](verbetes/legislacao/cc/art-1497.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção III Do 
+- [CC — Art. 1498](verbetes/legislacao/cc/art-1498.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção III Do 
+- [CC — Art. 1499](verbetes/legislacao/cc/art-1499.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção IV Da E
+- [CC — Art. 1500](verbetes/legislacao/cc/art-1500.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção IV Da E
+- [CC — Art. 1501](verbetes/legislacao/cc/art-1501.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção IV Da E
+- [CC — Art. 1502](verbetes/legislacao/cc/art-1502.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção V Da Hi
+- [CC — Art. 1503](verbetes/legislacao/cc/art-1503.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção V Da Hi
+- [CC — Art. 1504](verbetes/legislacao/cc/art-1504.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção V Da Hi
+- [CC — Art. 1505](verbetes/legislacao/cc/art-1505.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO III Da Hipoteca > Seção V Da Hi
+- [CC — Art. 1506](verbetes/legislacao/cc/art-1506.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO IV Da Anticrese
+- [CC — Art. 1507](verbetes/legislacao/cc/art-1507.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO IV Da Anticrese
+- [CC — Art. 1508](verbetes/legislacao/cc/art-1508.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO IV Da Anticrese
+- [CC — Art. 1509](verbetes/legislacao/cc/art-1509.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO IV Da Anticrese
+- [CC — Art. 1510](verbetes/legislacao/cc/art-1510.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO X Do Penhor, da Hipoteca e da Anticrese > CAPÍTULO IV Da Anticrese
+- [CC — Art. 1510-A](verbetes/legislacao/cc/art-1510-A.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO XI
+- [CC — Art. 1510-B](verbetes/legislacao/cc/art-1510-B.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO XI
+- [CC — Art. 1510-C](verbetes/legislacao/cc/art-1510-C.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO XI
+- [CC — Art. 1510-D](verbetes/legislacao/cc/art-1510-D.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO XI
+- [CC — Art. 1510-E](verbetes/legislacao/cc/art-1510-E.md) — PARTE ESPECIAL > LIVRO III Do Direito das Coisas > TÍTULO XI
+- [CC — Art. 1511](verbetes/legislacao/cc/art-1511.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1512](verbetes/legislacao/cc/art-1512.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1513](verbetes/legislacao/cc/art-1513.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1514](verbetes/legislacao/cc/art-1514.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1515](verbetes/legislacao/cc/art-1515.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1516](verbetes/legislacao/cc/art-1516.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1517](verbetes/legislacao/cc/art-1517.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO II Da Capacidade PARA O CASAMENTO
+- [CC — Art. 1518](verbetes/legislacao/cc/art-1518.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO II Da Capacidade PARA O CASAMENTO
+- [CC — Art. 1519](verbetes/legislacao/cc/art-1519.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO II Da Capacidade PARA O CASAMENTO
+- [CC — Art. 1520](verbetes/legislacao/cc/art-1520.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO II Da Capacidade PARA O CASAMENTO
+- [CC — Art. 1521](verbetes/legislacao/cc/art-1521.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO III Dos Impedimentos
+- [CC — Art. 1522](verbetes/legislacao/cc/art-1522.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO III Dos Impedimentos
+- [CC — Art. 1523](verbetes/legislacao/cc/art-1523.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO IV Das causas suspensivas
+- [CC — Art. 1524](verbetes/legislacao/cc/art-1524.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO IV Das causas suspensivas
+- [CC — Art. 1525](verbetes/legislacao/cc/art-1525.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO
+- [CC — Art. 1526](verbetes/legislacao/cc/art-1526.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO
+- [CC — Art. 1527](verbetes/legislacao/cc/art-1527.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO
+- [CC — Art. 1528](verbetes/legislacao/cc/art-1528.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO
+- [CC — Art. 1529](verbetes/legislacao/cc/art-1529.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO
+- [CC — Art. 1530](verbetes/legislacao/cc/art-1530.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO
+- [CC — Art. 1531](verbetes/legislacao/cc/art-1531.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO
+- [CC — Art. 1532](verbetes/legislacao/cc/art-1532.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO
+- [CC — Art. 1533](verbetes/legislacao/cc/art-1533.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VI Da Celebração do Casamento
+- [CC — Art. 1534](verbetes/legislacao/cc/art-1534.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VI Da Celebração do Casamento
+- [CC — Art. 1535](verbetes/legislacao/cc/art-1535.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VI Da Celebração do Casamento
+- [CC — Art. 1536](verbetes/legislacao/cc/art-1536.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VI Da Celebração do Casamento
+- [CC — Art. 1537](verbetes/legislacao/cc/art-1537.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VI Da Celebração do Casamento
+- [CC — Art. 1538](verbetes/legislacao/cc/art-1538.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VI Da Celebração do Casamento
+- [CC — Art. 1539](verbetes/legislacao/cc/art-1539.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VI Da Celebração do Casamento
+- [CC — Art. 1540](verbetes/legislacao/cc/art-1540.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VI Da Celebração do Casamento
+- [CC — Art. 1541](verbetes/legislacao/cc/art-1541.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VI Da Celebração do Casamento
+- [CC — Art. 1542](verbetes/legislacao/cc/art-1542.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VI Da Celebração do Casamento
+- [CC — Art. 1543](verbetes/legislacao/cc/art-1543.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VII Das Provas do Casamento
+- [CC — Art. 1544](verbetes/legislacao/cc/art-1544.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VII Das Provas do Casamento
+- [CC — Art. 1545](verbetes/legislacao/cc/art-1545.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VII Das Provas do Casamento
+- [CC — Art. 1546](verbetes/legislacao/cc/art-1546.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VII Das Provas do Casamento
+- [CC — Art. 1547](verbetes/legislacao/cc/art-1547.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VII Das Provas do Casamento
+- [CC — Art. 1548](verbetes/legislacao/cc/art-1548.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VIII Da Invalidade do Casamento
+- [CC — Art. 1549](verbetes/legislacao/cc/art-1549.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VIII Da Invalidade do Casamento
+- [CC — Art. 1550](verbetes/legislacao/cc/art-1550.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VIII Da Invalidade do Casamento
+- [CC — Art. 1551](verbetes/legislacao/cc/art-1551.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VIII Da Invalidade do Casamento
+- [CC — Art. 1552](verbetes/legislacao/cc/art-1552.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VIII Da Invalidade do Casamento
+- [CC — Art. 1553](verbetes/legislacao/cc/art-1553.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VIII Da Invalidade do Casamento
+- [CC — Art. 1554](verbetes/legislacao/cc/art-1554.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VIII Da Invalidade do Casamento
+- [CC — Art. 1555](verbetes/legislacao/cc/art-1555.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VIII Da Invalidade do Casamento
+- [CC — Art. 1556](verbetes/legislacao/cc/art-1556.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VIII Da Invalidade do Casamento
+- [CC — Art. 1557](verbetes/legislacao/cc/art-1557.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VIII Da Invalidade do Casamento
+- [CC — Art. 1558](verbetes/legislacao/cc/art-1558.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VIII Da Invalidade do Casamento
+- [CC — Art. 1559](verbetes/legislacao/cc/art-1559.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VIII Da Invalidade do Casamento
+- [CC — Art. 1560](verbetes/legislacao/cc/art-1560.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VIII Da Invalidade do Casamento
+- [CC — Art. 1561](verbetes/legislacao/cc/art-1561.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VIII Da Invalidade do Casamento
+- [CC — Art. 1562](verbetes/legislacao/cc/art-1562.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VIII Da Invalidade do Casamento
+- [CC — Art. 1563](verbetes/legislacao/cc/art-1563.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VIII Da Invalidade do Casamento
+- [CC — Art. 1564](verbetes/legislacao/cc/art-1564.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO VIII Da Invalidade do Casamento
+- [CC — Art. 1565](verbetes/legislacao/cc/art-1565.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO IX Da Eficácia do Casamento
+- [CC — Art. 1566](verbetes/legislacao/cc/art-1566.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO IX Da Eficácia do Casamento
+- [CC — Art. 1567](verbetes/legislacao/cc/art-1567.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO IX Da Eficácia do Casamento
+- [CC — Art. 1568](verbetes/legislacao/cc/art-1568.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO IX Da Eficácia do Casamento
+- [CC — Art. 1569](verbetes/legislacao/cc/art-1569.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO IX Da Eficácia do Casamento
+- [CC — Art. 1570](verbetes/legislacao/cc/art-1570.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO IX Da Eficácia do Casamento
+- [CC — Art. 1571](verbetes/legislacao/cc/art-1571.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO X Da Dissolução da Sociedade e do vínculo Conjugal
+- [CC — Art. 1572](verbetes/legislacao/cc/art-1572.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO X Da Dissolução da Sociedade e do vínculo Conjugal
+- [CC — Art. 1573](verbetes/legislacao/cc/art-1573.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO X Da Dissolução da Sociedade e do vínculo Conjugal
+- [CC — Art. 1574](verbetes/legislacao/cc/art-1574.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO X Da Dissolução da Sociedade e do vínculo Conjugal
+- [CC — Art. 1575](verbetes/legislacao/cc/art-1575.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO X Da Dissolução da Sociedade e do vínculo Conjugal
+- [CC — Art. 1576](verbetes/legislacao/cc/art-1576.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO X Da Dissolução da Sociedade e do vínculo Conjugal
+- [CC — Art. 1577](verbetes/legislacao/cc/art-1577.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO X Da Dissolução da Sociedade e do vínculo Conjugal
+- [CC — Art. 1578](verbetes/legislacao/cc/art-1578.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO X Da Dissolução da Sociedade e do vínculo Conjugal
+- [CC — Art. 1579](verbetes/legislacao/cc/art-1579.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO X Da Dissolução da Sociedade e do vínculo Conjugal
+- [CC — Art. 1580](verbetes/legislacao/cc/art-1580.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO X Da Dissolução da Sociedade e do vínculo Conjugal
+- [CC — Art. 1581](verbetes/legislacao/cc/art-1581.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO X Da Dissolução da Sociedade e do vínculo Conjugal
+- [CC — Art. 1582](verbetes/legislacao/cc/art-1582.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO X Da Dissolução da Sociedade e do vínculo Conjugal
+- [CC — Art. 1583](verbetes/legislacao/cc/art-1583.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO XI Da Proteção da Pessoa dos Filhos
+- [CC — Art. 1584](verbetes/legislacao/cc/art-1584.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO XI Da Proteção da Pessoa dos Filhos
+- [CC — Art. 1585](verbetes/legislacao/cc/art-1585.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO XI Da Proteção da Pessoa dos Filhos
+- [CC — Art. 1586](verbetes/legislacao/cc/art-1586.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO XI Da Proteção da Pessoa dos Filhos
+- [CC — Art. 1587](verbetes/legislacao/cc/art-1587.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO XI Da Proteção da Pessoa dos Filhos
+- [CC — Art. 1588](verbetes/legislacao/cc/art-1588.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO XI Da Proteção da Pessoa dos Filhos
+- [CC — Art. 1589](verbetes/legislacao/cc/art-1589.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO XI Da Proteção da Pessoa dos Filhos
+- [CC — Art. 1590](verbetes/legislacao/cc/art-1590.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO XI Da Proteção da Pessoa dos Filhos
+- [CC — Art. 1591](verbetes/legislacao/cc/art-1591.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1592](verbetes/legislacao/cc/art-1592.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1593](verbetes/legislacao/cc/art-1593.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1594](verbetes/legislacao/cc/art-1594.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1595](verbetes/legislacao/cc/art-1595.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1596](verbetes/legislacao/cc/art-1596.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO II Da Filiação
+- [CC — Art. 1597](verbetes/legislacao/cc/art-1597.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO II Da Filiação
+- [CC — Art. 1598](verbetes/legislacao/cc/art-1598.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO II Da Filiação
+- [CC — Art. 1599](verbetes/legislacao/cc/art-1599.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO II Da Filiação
+- [CC — Art. 1600](verbetes/legislacao/cc/art-1600.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO II Da Filiação
+- [CC — Art. 1601](verbetes/legislacao/cc/art-1601.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO II Da Filiação
+- [CC — Art. 1602](verbetes/legislacao/cc/art-1602.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO II Da Filiação
+- [CC — Art. 1603](verbetes/legislacao/cc/art-1603.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO II Da Filiação
+- [CC — Art. 1604](verbetes/legislacao/cc/art-1604.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO II Da Filiação
+- [CC — Art. 1605](verbetes/legislacao/cc/art-1605.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO II Da Filiação
+- [CC — Art. 1606](verbetes/legislacao/cc/art-1606.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO II Da Filiação
+- [CC — Art. 1607](verbetes/legislacao/cc/art-1607.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO III Do Reconhecimento dos Filhos
+- [CC — Art. 1608](verbetes/legislacao/cc/art-1608.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO III Do Reconhecimento dos Filhos
+- [CC — Art. 1609](verbetes/legislacao/cc/art-1609.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO III Do Reconhecimento dos Filhos
+- [CC — Art. 1610](verbetes/legislacao/cc/art-1610.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO III Do Reconhecimento dos Filhos
+- [CC — Art. 1611](verbetes/legislacao/cc/art-1611.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO III Do Reconhecimento dos Filhos
+- [CC — Art. 1612](verbetes/legislacao/cc/art-1612.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO III Do Reconhecimento dos Filhos
+- [CC — Art. 1613](verbetes/legislacao/cc/art-1613.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO III Do Reconhecimento dos Filhos
+- [CC — Art. 1614](verbetes/legislacao/cc/art-1614.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO III Do Reconhecimento dos Filhos
+- [CC — Art. 1615](verbetes/legislacao/cc/art-1615.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO III Do Reconhecimento dos Filhos
+- [CC — Art. 1616](verbetes/legislacao/cc/art-1616.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO III Do Reconhecimento dos Filhos
+- [CC — Art. 1617](verbetes/legislacao/cc/art-1617.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO III Do Reconhecimento dos Filhos
+- [CC — Art. 1618](verbetes/legislacao/cc/art-1618.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO IV Da Adoção
+- [CC — Art. 1619](verbetes/legislacao/cc/art-1619.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO IV Da Adoção
+- [CC — Art. 1620](verbetes/legislacao/cc/art-1620.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO IV Da Adoção — *revogado/vetado*
+- [CC — Art. 1630](verbetes/legislacao/cc/art-1630.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO V Do Poder FAMILIAR > Seção I Disposições Gerais
+- [CC — Art. 1631](verbetes/legislacao/cc/art-1631.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO V Do Poder FAMILIAR > Seção I Disposições Gerais
+- [CC — Art. 1632](verbetes/legislacao/cc/art-1632.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO V Do Poder FAMILIAR > Seção I Disposições Gerais
+- [CC — Art. 1633](verbetes/legislacao/cc/art-1633.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO V Do Poder FAMILIAR > Seção I Disposições Gerais
+- [CC — Art. 1634](verbetes/legislacao/cc/art-1634.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO V Do Poder FAMILIAR > Seção II Do Exercício do Pode
+- [CC — Art. 1635](verbetes/legislacao/cc/art-1635.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO V Do Poder FAMILIAR > Seção III Da Suspensão e Exti
+- [CC — Art. 1636](verbetes/legislacao/cc/art-1636.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO V Do Poder FAMILIAR > Seção III Da Suspensão e Exti
+- [CC — Art. 1637](verbetes/legislacao/cc/art-1637.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO V Do Poder FAMILIAR > Seção III Da Suspensão e Exti
+- [CC — Art. 1638](verbetes/legislacao/cc/art-1638.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO I Do Direito Pessoal > CAPÍTULO V Do Poder FAMILIAR > Seção III Da Suspensão e Exti
+- [CC — Art. 1639](verbetes/legislacao/cc/art-1639.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1640](verbetes/legislacao/cc/art-1640.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1641](verbetes/legislacao/cc/art-1641.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1642](verbetes/legislacao/cc/art-1642.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1643](verbetes/legislacao/cc/art-1643.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1644](verbetes/legislacao/cc/art-1644.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1645](verbetes/legislacao/cc/art-1645.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1646](verbetes/legislacao/cc/art-1646.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1647](verbetes/legislacao/cc/art-1647.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1648](verbetes/legislacao/cc/art-1648.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1649](verbetes/legislacao/cc/art-1649.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1650](verbetes/legislacao/cc/art-1650.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1651](verbetes/legislacao/cc/art-1651.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1652](verbetes/legislacao/cc/art-1652.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1653](verbetes/legislacao/cc/art-1653.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO II Do Pacto Antenupcial
+- [CC — Art. 1654](verbetes/legislacao/cc/art-1654.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO II Do Pacto Antenupcial
+- [CC — Art. 1655](verbetes/legislacao/cc/art-1655.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO II Do Pacto Antenupcial
+- [CC — Art. 1656](verbetes/legislacao/cc/art-1656.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO II Do Pacto Antenupcial
+- [CC — Art. 1657](verbetes/legislacao/cc/art-1657.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO II Do Pacto Antenupcial
+- [CC — Art. 1658](verbetes/legislacao/cc/art-1658.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO III Do Regime de Comunhão Parcial
+- [CC — Art. 1659](verbetes/legislacao/cc/art-1659.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO III Do Regime de Comunhão Parcial
+- [CC — Art. 1660](verbetes/legislacao/cc/art-1660.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO III Do Regime de Comunhão Parcial
+- [CC — Art. 1661](verbetes/legislacao/cc/art-1661.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO III Do Regime de Comunhão Parcial
+- [CC — Art. 1662](verbetes/legislacao/cc/art-1662.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO III Do Regime de Comunhão Parcial
+- [CC — Art. 1663](verbetes/legislacao/cc/art-1663.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO III Do Regime de Comunhão Parcial
+- [CC — Art. 1664](verbetes/legislacao/cc/art-1664.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO III Do Regime de Comunhão Parcial
+- [CC — Art. 1665](verbetes/legislacao/cc/art-1665.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO III Do Regime de Comunhão Parcial
+- [CC — Art. 1666](verbetes/legislacao/cc/art-1666.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO III Do Regime de Comunhão Parcial
+- [CC — Art. 1667](verbetes/legislacao/cc/art-1667.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO IV Do Regime de Comunhão Universal
+- [CC — Art. 1668](verbetes/legislacao/cc/art-1668.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO IV Do Regime de Comunhão Universal
+- [CC — Art. 1669](verbetes/legislacao/cc/art-1669.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO IV Do Regime de Comunhão Universal
+- [CC — Art. 1670](verbetes/legislacao/cc/art-1670.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO IV Do Regime de Comunhão Universal
+- [CC — Art. 1671](verbetes/legislacao/cc/art-1671.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO IV Do Regime de Comunhão Universal
+- [CC — Art. 1672](verbetes/legislacao/cc/art-1672.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+- [CC — Art. 1673](verbetes/legislacao/cc/art-1673.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+- [CC — Art. 1674](verbetes/legislacao/cc/art-1674.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+- [CC — Art. 1675](verbetes/legislacao/cc/art-1675.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+- [CC — Art. 1676](verbetes/legislacao/cc/art-1676.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+- [CC — Art. 1677](verbetes/legislacao/cc/art-1677.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+- [CC — Art. 1678](verbetes/legislacao/cc/art-1678.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+- [CC — Art. 1679](verbetes/legislacao/cc/art-1679.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+- [CC — Art. 1680](verbetes/legislacao/cc/art-1680.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+- [CC — Art. 1681](verbetes/legislacao/cc/art-1681.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+- [CC — Art. 1682](verbetes/legislacao/cc/art-1682.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+- [CC — Art. 1683](verbetes/legislacao/cc/art-1683.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+- [CC — Art. 1684](verbetes/legislacao/cc/art-1684.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+- [CC — Art. 1685](verbetes/legislacao/cc/art-1685.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+- [CC — Art. 1686](verbetes/legislacao/cc/art-1686.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+- [CC — Art. 1687](verbetes/legislacao/cc/art-1687.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1688](verbetes/legislacao/cc/art-1688.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1689](verbetes/legislacao/cc/art-1689.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1690](verbetes/legislacao/cc/art-1690.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1691](verbetes/legislacao/cc/art-1691.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1692](verbetes/legislacao/cc/art-1692.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1693](verbetes/legislacao/cc/art-1693.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1694](verbetes/legislacao/cc/art-1694.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1695](verbetes/legislacao/cc/art-1695.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1696](verbetes/legislacao/cc/art-1696.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1697](verbetes/legislacao/cc/art-1697.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1698](verbetes/legislacao/cc/art-1698.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1699](verbetes/legislacao/cc/art-1699.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1700](verbetes/legislacao/cc/art-1700.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1701](verbetes/legislacao/cc/art-1701.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1702](verbetes/legislacao/cc/art-1702.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1703](verbetes/legislacao/cc/art-1703.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1704](verbetes/legislacao/cc/art-1704.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1705](verbetes/legislacao/cc/art-1705.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1706](verbetes/legislacao/cc/art-1706.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1707](verbetes/legislacao/cc/art-1707.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1708](verbetes/legislacao/cc/art-1708.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1709](verbetes/legislacao/cc/art-1709.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1710](verbetes/legislacao/cc/art-1710.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1711](verbetes/legislacao/cc/art-1711.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1712](verbetes/legislacao/cc/art-1712.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1713](verbetes/legislacao/cc/art-1713.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1714](verbetes/legislacao/cc/art-1714.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1715](verbetes/legislacao/cc/art-1715.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1716](verbetes/legislacao/cc/art-1716.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1717](verbetes/legislacao/cc/art-1717.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1718](verbetes/legislacao/cc/art-1718.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1719](verbetes/legislacao/cc/art-1719.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1720](verbetes/legislacao/cc/art-1720.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1721](verbetes/legislacao/cc/art-1721.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1722](verbetes/legislacao/cc/art-1722.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO II Do Direito Patrimonial > CAPÍTULO VI Do Regime de Separação de Bens
+- [CC — Art. 1723](verbetes/legislacao/cc/art-1723.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO III DA UNIÃO ESTÁVEL
+- [CC — Art. 1724](verbetes/legislacao/cc/art-1724.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO III DA UNIÃO ESTÁVEL
+- [CC — Art. 1725](verbetes/legislacao/cc/art-1725.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO III DA UNIÃO ESTÁVEL
+- [CC — Art. 1726](verbetes/legislacao/cc/art-1726.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO III DA UNIÃO ESTÁVEL
+- [CC — Art. 1727](verbetes/legislacao/cc/art-1727.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO III DA UNIÃO ESTÁVEL
+- [CC — Art. 1728](verbetes/legislacao/cc/art-1728.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção I Dos Tutores
+- [CC — Art. 1729](verbetes/legislacao/cc/art-1729.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção I Dos Tutores
+- [CC — Art. 1730](verbetes/legislacao/cc/art-1730.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção I Dos Tutores
+- [CC — Art. 1731](verbetes/legislacao/cc/art-1731.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção I Dos Tutores
+- [CC — Art. 1732](verbetes/legislacao/cc/art-1732.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção I Dos Tutores
+- [CC — Art. 1733](verbetes/legislacao/cc/art-1733.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção I Dos Tutores
+- [CC — Art. 1734](verbetes/legislacao/cc/art-1734.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção I Dos Tutores
+- [CC — Art. 1735](verbetes/legislacao/cc/art-1735.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção II Dos Incapazes de Exercer a Tutela
+- [CC — Art. 1736](verbetes/legislacao/cc/art-1736.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção III Da Escusa dos Tutores
+- [CC — Art. 1737](verbetes/legislacao/cc/art-1737.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção III Da Escusa dos Tutores
+- [CC — Art. 1738](verbetes/legislacao/cc/art-1738.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção III Da Escusa dos Tutores
+- [CC — Art. 1739](verbetes/legislacao/cc/art-1739.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção III Da Escusa dos Tutores
+- [CC — Art. 1740](verbetes/legislacao/cc/art-1740.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção IV Do Exercício da Tutela
+- [CC — Art. 1741](verbetes/legislacao/cc/art-1741.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção IV Do Exercício da Tutela
+- [CC — Art. 1742](verbetes/legislacao/cc/art-1742.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção IV Do Exercício da Tutela
+- [CC — Art. 1743](verbetes/legislacao/cc/art-1743.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção IV Do Exercício da Tutela
+- [CC — Art. 1744](verbetes/legislacao/cc/art-1744.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção IV Do Exercício da Tutela
+- [CC — Art. 1745](verbetes/legislacao/cc/art-1745.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção IV Do Exercício da Tutela
+- [CC — Art. 1746](verbetes/legislacao/cc/art-1746.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção IV Do Exercício da Tutela
+- [CC — Art. 1747](verbetes/legislacao/cc/art-1747.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção IV Do Exercício da Tutela
+- [CC — Art. 1748](verbetes/legislacao/cc/art-1748.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção IV Do Exercício da Tutela
+- [CC — Art. 1749](verbetes/legislacao/cc/art-1749.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção IV Do Exercício da Tutela
+- [CC — Art. 1750](verbetes/legislacao/cc/art-1750.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção IV Do Exercício da Tutela
+- [CC — Art. 1751](verbetes/legislacao/cc/art-1751.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção IV Do Exercício da Tutela
+- [CC — Art. 1752](verbetes/legislacao/cc/art-1752.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção IV Do Exercício da Tutela
+- [CC — Art. 1753](verbetes/legislacao/cc/art-1753.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção V Dos Bens do Tutelado
+- [CC — Art. 1754](verbetes/legislacao/cc/art-1754.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção V Dos Bens do Tutelado
+- [CC — Art. 1755](verbetes/legislacao/cc/art-1755.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção VI Da Prestação de Contas
+- [CC — Art. 1756](verbetes/legislacao/cc/art-1756.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção VI Da Prestação de Contas
+- [CC — Art. 1757](verbetes/legislacao/cc/art-1757.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção VI Da Prestação de Contas
+- [CC — Art. 1758](verbetes/legislacao/cc/art-1758.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção VI Da Prestação de Contas
+- [CC — Art. 1759](verbetes/legislacao/cc/art-1759.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção VI Da Prestação de Contas
+- [CC — Art. 1760](verbetes/legislacao/cc/art-1760.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção VI Da Prestação de Contas
+- [CC — Art. 1761](verbetes/legislacao/cc/art-1761.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção VI Da Prestação de Contas
+- [CC — Art. 1762](verbetes/legislacao/cc/art-1762.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção VI Da Prestação de Contas
+- [CC — Art. 1763](verbetes/legislacao/cc/art-1763.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção VII Da Cessação da Tutela
+- [CC — Art. 1764](verbetes/legislacao/cc/art-1764.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção VII Da Cessação da Tutela
+- [CC — Art. 1765](verbetes/legislacao/cc/art-1765.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção VII Da Cessação da Tutela
+- [CC — Art. 1766](verbetes/legislacao/cc/art-1766.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO I Da Tutela > Seção VII Da Cessação da Tutela
+- [CC — Art. 1767](verbetes/legislacao/cc/art-1767.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO II Da Curatela > Seção I dos Interditos
+- [CC — Art. 1768](verbetes/legislacao/cc/art-1768.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO II Da Curatela > Seção I dos Interditos — *revogado/vetado*
+- [CC — Art. 1769](verbetes/legislacao/cc/art-1769.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO II Da Curatela > Seção I dos Interditos — *revogado/vetado*
+- [CC — Art. 1770](verbetes/legislacao/cc/art-1770.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO II Da Curatela > Seção I dos Interditos — *revogado/vetado*
+- [CC — Art. 1771](verbetes/legislacao/cc/art-1771.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO II Da Curatela > Seção I dos Interditos — *revogado/vetado*
+- [CC — Art. 1772](verbetes/legislacao/cc/art-1772.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO II Da Curatela > Seção I dos Interditos — *revogado/vetado*
+- [CC — Art. 1773](verbetes/legislacao/cc/art-1773.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO II Da Curatela > Seção I dos Interditos — *revogado/vetado*
+- [CC — Art. 1774](verbetes/legislacao/cc/art-1774.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO II Da Curatela > Seção I dos Interditos
+- [CC — Art. 1775](verbetes/legislacao/cc/art-1775.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO II Da Curatela > Seção I dos Interditos
+- [CC — Art. 1775-A](verbetes/legislacao/cc/art-1775-A.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO II Da Curatela > Seção I dos Interditos
+- [CC — Art. 1776](verbetes/legislacao/cc/art-1776.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO II Da Curatela > Seção I dos Interditos — *revogado/vetado*
+- [CC — Art. 1777](verbetes/legislacao/cc/art-1777.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO II Da Curatela > Seção I dos Interditos
+- [CC — Art. 1778](verbetes/legislacao/cc/art-1778.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO II Da Curatela > Seção I dos Interditos
+- [CC — Art. 1779](verbetes/legislacao/cc/art-1779.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO II Da Curatela > Seção II Da Curatela do Nascituro e do Enfermo ou Po
+- [CC — Art. 1780](verbetes/legislacao/cc/art-1780.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO II Da Curatela > Seção II Da Curatela do Nascituro e do Enfermo ou Po — *revogado/vetado*
+- [CC — Art. 1781](verbetes/legislacao/cc/art-1781.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO II Da Curatela > Seção III Do Exercício da Curatela
+- [CC — Art. 1782](verbetes/legislacao/cc/art-1782.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO II Da Curatela > Seção III Do Exercício da Curatela
+- [CC — Art. 1783](verbetes/legislacao/cc/art-1783.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO II Da Curatela > Seção III Do Exercício da Curatela
+- [CC — Art. 1783-A](verbetes/legislacao/cc/art-1783-A.md) — PARTE ESPECIAL > LIVRO IV Do Direito de Família > TÍTULO IV > CAPÍTULO III
+- [CC — Art. 1784](verbetes/legislacao/cc/art-1784.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1785](verbetes/legislacao/cc/art-1785.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1786](verbetes/legislacao/cc/art-1786.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1787](verbetes/legislacao/cc/art-1787.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1788](verbetes/legislacao/cc/art-1788.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1789](verbetes/legislacao/cc/art-1789.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1790](verbetes/legislacao/cc/art-1790.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO I Disposições Gerais
+- [CC — Art. 1791](verbetes/legislacao/cc/art-1791.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO II Da Herança e de sua Administração
+- [CC — Art. 1792](verbetes/legislacao/cc/art-1792.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO II Da Herança e de sua Administração
+- [CC — Art. 1793](verbetes/legislacao/cc/art-1793.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO II Da Herança e de sua Administração
+- [CC — Art. 1794](verbetes/legislacao/cc/art-1794.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO II Da Herança e de sua Administração
+- [CC — Art. 1795](verbetes/legislacao/cc/art-1795.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO II Da Herança e de sua Administração
+- [CC — Art. 1796](verbetes/legislacao/cc/art-1796.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO II Da Herança e de sua Administração
+- [CC — Art. 1797](verbetes/legislacao/cc/art-1797.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO II Da Herança e de sua Administração
+- [CC — Art. 1798](verbetes/legislacao/cc/art-1798.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO III Da Vocação Hereditária
+- [CC — Art. 1799](verbetes/legislacao/cc/art-1799.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO III Da Vocação Hereditária
+- [CC — Art. 1800](verbetes/legislacao/cc/art-1800.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO III Da Vocação Hereditária
+- [CC — Art. 1801](verbetes/legislacao/cc/art-1801.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO III Da Vocação Hereditária
+- [CC — Art. 1802](verbetes/legislacao/cc/art-1802.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO III Da Vocação Hereditária
+- [CC — Art. 1803](verbetes/legislacao/cc/art-1803.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO III Da Vocação Hereditária
+- [CC — Art. 1804](verbetes/legislacao/cc/art-1804.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO IV Da Aceitação e Renúncia da Herança
+- [CC — Art. 1805](verbetes/legislacao/cc/art-1805.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO IV Da Aceitação e Renúncia da Herança
+- [CC — Art. 1806](verbetes/legislacao/cc/art-1806.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO IV Da Aceitação e Renúncia da Herança
+- [CC — Art. 1807](verbetes/legislacao/cc/art-1807.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO IV Da Aceitação e Renúncia da Herança
+- [CC — Art. 1808](verbetes/legislacao/cc/art-1808.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO IV Da Aceitação e Renúncia da Herança
+- [CC — Art. 1809](verbetes/legislacao/cc/art-1809.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO IV Da Aceitação e Renúncia da Herança
+- [CC — Art. 1810](verbetes/legislacao/cc/art-1810.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO IV Da Aceitação e Renúncia da Herança
+- [CC — Art. 1811](verbetes/legislacao/cc/art-1811.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO IV Da Aceitação e Renúncia da Herança
+- [CC — Art. 1812](verbetes/legislacao/cc/art-1812.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO IV Da Aceitação e Renúncia da Herança
+- [CC — Art. 1813](verbetes/legislacao/cc/art-1813.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO IV Da Aceitação e Renúncia da Herança
+- [CC — Art. 1814](verbetes/legislacao/cc/art-1814.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO V Dos Excluídos da Sucessão
+- [CC — Art. 1815](verbetes/legislacao/cc/art-1815.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO V Dos Excluídos da Sucessão
+- [CC — Art. 1815-A](verbetes/legislacao/cc/art-1815-A.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO V Dos Excluídos da Sucessão
+- [CC — Art. 1816](verbetes/legislacao/cc/art-1816.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO V Dos Excluídos da Sucessão
+- [CC — Art. 1817](verbetes/legislacao/cc/art-1817.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO V Dos Excluídos da Sucessão
+- [CC — Art. 1818](verbetes/legislacao/cc/art-1818.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO V Dos Excluídos da Sucessão
+- [CC — Art. 1819](verbetes/legislacao/cc/art-1819.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO VI Da Herança Jacente
+- [CC — Art. 1820](verbetes/legislacao/cc/art-1820.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO VI Da Herança Jacente
+- [CC — Art. 1821](verbetes/legislacao/cc/art-1821.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO VI Da Herança Jacente
+- [CC — Art. 1822](verbetes/legislacao/cc/art-1822.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO VI Da Herança Jacente
+- [CC — Art. 1823](verbetes/legislacao/cc/art-1823.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO VI Da Herança Jacente
+- [CC — Art. 1824](verbetes/legislacao/cc/art-1824.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO VII Da petição de herança
+- [CC — Art. 1825](verbetes/legislacao/cc/art-1825.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO VII Da petição de herança
+- [CC — Art. 1826](verbetes/legislacao/cc/art-1826.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO VII Da petição de herança
+- [CC — Art. 1827](verbetes/legislacao/cc/art-1827.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO VII Da petição de herança
+- [CC — Art. 1828](verbetes/legislacao/cc/art-1828.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO I Da Sucessão em Geral > CAPÍTULO VII Da petição de herança
+- [CC — Art. 1829](verbetes/legislacao/cc/art-1829.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO I Da Ordem da Vocação Hereditária
+- [CC — Art. 1830](verbetes/legislacao/cc/art-1830.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO I Da Ordem da Vocação Hereditária
+- [CC — Art. 1831](verbetes/legislacao/cc/art-1831.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO I Da Ordem da Vocação Hereditária
+- [CC — Art. 1832](verbetes/legislacao/cc/art-1832.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO I Da Ordem da Vocação Hereditária
+- [CC — Art. 1833](verbetes/legislacao/cc/art-1833.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO I Da Ordem da Vocação Hereditária
+- [CC — Art. 1834](verbetes/legislacao/cc/art-1834.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO I Da Ordem da Vocação Hereditária
+- [CC — Art. 1835](verbetes/legislacao/cc/art-1835.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO I Da Ordem da Vocação Hereditária
+- [CC — Art. 1836](verbetes/legislacao/cc/art-1836.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO I Da Ordem da Vocação Hereditária
+- [CC — Art. 1837](verbetes/legislacao/cc/art-1837.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO I Da Ordem da Vocação Hereditária
+- [CC — Art. 1838](verbetes/legislacao/cc/art-1838.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO I Da Ordem da Vocação Hereditária
+- [CC — Art. 1839](verbetes/legislacao/cc/art-1839.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO I Da Ordem da Vocação Hereditária
+- [CC — Art. 1840](verbetes/legislacao/cc/art-1840.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO I Da Ordem da Vocação Hereditária
+- [CC — Art. 1841](verbetes/legislacao/cc/art-1841.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO I Da Ordem da Vocação Hereditária
+- [CC — Art. 1842](verbetes/legislacao/cc/art-1842.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO I Da Ordem da Vocação Hereditária
+- [CC — Art. 1843](verbetes/legislacao/cc/art-1843.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO I Da Ordem da Vocação Hereditária
+- [CC — Art. 1844](verbetes/legislacao/cc/art-1844.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO I Da Ordem da Vocação Hereditária
+- [CC — Art. 1845](verbetes/legislacao/cc/art-1845.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO II Dos Herdeiros Necessários
+- [CC — Art. 1846](verbetes/legislacao/cc/art-1846.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO II Dos Herdeiros Necessários
+- [CC — Art. 1847](verbetes/legislacao/cc/art-1847.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO II Dos Herdeiros Necessários
+- [CC — Art. 1848](verbetes/legislacao/cc/art-1848.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO II Dos Herdeiros Necessários
+- [CC — Art. 1849](verbetes/legislacao/cc/art-1849.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO II Dos Herdeiros Necessários
+- [CC — Art. 1850](verbetes/legislacao/cc/art-1850.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO II Dos Herdeiros Necessários
+- [CC — Art. 1851](verbetes/legislacao/cc/art-1851.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Do Direito de Representação
+- [CC — Art. 1852](verbetes/legislacao/cc/art-1852.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Do Direito de Representação
+- [CC — Art. 1853](verbetes/legislacao/cc/art-1853.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Do Direito de Representação
+- [CC — Art. 1854](verbetes/legislacao/cc/art-1854.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Do Direito de Representação
+- [CC — Art. 1855](verbetes/legislacao/cc/art-1855.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Do Direito de Representação
+- [CC — Art. 1856](verbetes/legislacao/cc/art-1856.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Do Direito de Representação
+- [CC — Art. 1857](verbetes/legislacao/cc/art-1857.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Do Direito de Representação
+- [CC — Art. 1858](verbetes/legislacao/cc/art-1858.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Do Direito de Representação
+- [CC — Art. 1859](verbetes/legislacao/cc/art-1859.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Do Direito de Representação
+- [CC — Art. 1860](verbetes/legislacao/cc/art-1860.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO II Da Capacidade de Testar
+- [CC — Art. 1861](verbetes/legislacao/cc/art-1861.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO II Da Capacidade de Testar
+- [CC — Art. 1862](verbetes/legislacao/cc/art-1862.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Das formas ordinárias do testamento > Seçã
+- [CC — Art. 1863](verbetes/legislacao/cc/art-1863.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Das formas ordinárias do testamento > Seçã
+- [CC — Art. 1864](verbetes/legislacao/cc/art-1864.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Das formas ordinárias do testamento > Seçã
+- [CC — Art. 1865](verbetes/legislacao/cc/art-1865.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Das formas ordinárias do testamento > Seçã
+- [CC — Art. 1866](verbetes/legislacao/cc/art-1866.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Das formas ordinárias do testamento > Seçã
+- [CC — Art. 1867](verbetes/legislacao/cc/art-1867.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Das formas ordinárias do testamento > Seçã
+- [CC — Art. 1868](verbetes/legislacao/cc/art-1868.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Das formas ordinárias do testamento > Seçã
+- [CC — Art. 1869](verbetes/legislacao/cc/art-1869.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Das formas ordinárias do testamento > Seçã
+- [CC — Art. 1870](verbetes/legislacao/cc/art-1870.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Das formas ordinárias do testamento > Seçã
+- [CC — Art. 1871](verbetes/legislacao/cc/art-1871.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Das formas ordinárias do testamento > Seçã
+- [CC — Art. 1872](verbetes/legislacao/cc/art-1872.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Das formas ordinárias do testamento > Seçã
+- [CC — Art. 1873](verbetes/legislacao/cc/art-1873.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Das formas ordinárias do testamento > Seçã
+- [CC — Art. 1874](verbetes/legislacao/cc/art-1874.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Das formas ordinárias do testamento > Seçã
+- [CC — Art. 1875](verbetes/legislacao/cc/art-1875.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Das formas ordinárias do testamento > Seçã
+- [CC — Art. 1876](verbetes/legislacao/cc/art-1876.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Das formas ordinárias do testamento > Seçã
+- [CC — Art. 1877](verbetes/legislacao/cc/art-1877.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Das formas ordinárias do testamento > Seçã
+- [CC — Art. 1878](verbetes/legislacao/cc/art-1878.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Das formas ordinárias do testamento > Seçã
+- [CC — Art. 1879](verbetes/legislacao/cc/art-1879.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Das formas ordinárias do testamento > Seçã
+- [CC — Art. 1880](verbetes/legislacao/cc/art-1880.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO III Das formas ordinárias do testamento > Seçã
+- [CC — Art. 1881](verbetes/legislacao/cc/art-1881.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO IV Dos Codicilos
+- [CC — Art. 1882](verbetes/legislacao/cc/art-1882.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO IV Dos Codicilos
+- [CC — Art. 1883](verbetes/legislacao/cc/art-1883.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO IV Dos Codicilos
+- [CC — Art. 1884](verbetes/legislacao/cc/art-1884.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO IV Dos Codicilos
+- [CC — Art. 1885](verbetes/legislacao/cc/art-1885.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO IV Dos Codicilos
+- [CC — Art. 1886](verbetes/legislacao/cc/art-1886.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO V Dos Testamentos Especiais > Seção I Disposiç
+- [CC — Art. 1887](verbetes/legislacao/cc/art-1887.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO V Dos Testamentos Especiais > Seção I Disposiç
+- [CC — Art. 1888](verbetes/legislacao/cc/art-1888.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO V Dos Testamentos Especiais > Seção II Do Test
+- [CC — Art. 1889](verbetes/legislacao/cc/art-1889.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO V Dos Testamentos Especiais > Seção II Do Test
+- [CC — Art. 1890](verbetes/legislacao/cc/art-1890.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO V Dos Testamentos Especiais > Seção II Do Test
+- [CC — Art. 1891](verbetes/legislacao/cc/art-1891.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO V Dos Testamentos Especiais > Seção II Do Test
+- [CC — Art. 1892](verbetes/legislacao/cc/art-1892.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO V Dos Testamentos Especiais > Seção II Do Test
+- [CC — Art. 1893](verbetes/legislacao/cc/art-1893.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO V Dos Testamentos Especiais > Seção III Do Tes
+- [CC — Art. 1894](verbetes/legislacao/cc/art-1894.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO V Dos Testamentos Especiais > Seção III Do Tes
+- [CC — Art. 1895](verbetes/legislacao/cc/art-1895.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO V Dos Testamentos Especiais > Seção III Do Tes
+- [CC — Art. 1896](verbetes/legislacao/cc/art-1896.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO V Dos Testamentos Especiais > Seção III Do Tes
+- [CC — Art. 1897](verbetes/legislacao/cc/art-1897.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VI Das Disposições Testamentárias
+- [CC — Art. 1898](verbetes/legislacao/cc/art-1898.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VI Das Disposições Testamentárias
+- [CC — Art. 1899](verbetes/legislacao/cc/art-1899.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VI Das Disposições Testamentárias
+- [CC — Art. 1900](verbetes/legislacao/cc/art-1900.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VI Das Disposições Testamentárias
+- [CC — Art. 1901](verbetes/legislacao/cc/art-1901.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VI Das Disposições Testamentárias
+- [CC — Art. 1902](verbetes/legislacao/cc/art-1902.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VI Das Disposições Testamentárias
+- [CC — Art. 1903](verbetes/legislacao/cc/art-1903.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VI Das Disposições Testamentárias
+- [CC — Art. 1904](verbetes/legislacao/cc/art-1904.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VI Das Disposições Testamentárias
+- [CC — Art. 1905](verbetes/legislacao/cc/art-1905.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VI Das Disposições Testamentárias
+- [CC — Art. 1906](verbetes/legislacao/cc/art-1906.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VI Das Disposições Testamentárias
+- [CC — Art. 1907](verbetes/legislacao/cc/art-1907.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VI Das Disposições Testamentárias
+- [CC — Art. 1908](verbetes/legislacao/cc/art-1908.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VI Das Disposições Testamentárias
+- [CC — Art. 1909](verbetes/legislacao/cc/art-1909.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VI Das Disposições Testamentárias
+- [CC — Art. 1910](verbetes/legislacao/cc/art-1910.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VI Das Disposições Testamentárias
+- [CC — Art. 1911](verbetes/legislacao/cc/art-1911.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VI Das Disposições Testamentárias
+- [CC — Art. 1912](verbetes/legislacao/cc/art-1912.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção I Disposições Gerais
+- [CC — Art. 1913](verbetes/legislacao/cc/art-1913.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção I Disposições Gerais
+- [CC — Art. 1914](verbetes/legislacao/cc/art-1914.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção I Disposições Gerais
+- [CC — Art. 1915](verbetes/legislacao/cc/art-1915.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção I Disposições Gerais
+- [CC — Art. 1916](verbetes/legislacao/cc/art-1916.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção I Disposições Gerais
+- [CC — Art. 1917](verbetes/legislacao/cc/art-1917.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção I Disposições Gerais
+- [CC — Art. 1918](verbetes/legislacao/cc/art-1918.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção I Disposições Gerais
+- [CC — Art. 1919](verbetes/legislacao/cc/art-1919.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção I Disposições Gerais
+- [CC — Art. 1920](verbetes/legislacao/cc/art-1920.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção I Disposições Gerais
+- [CC — Art. 1921](verbetes/legislacao/cc/art-1921.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção I Disposições Gerais
+- [CC — Art. 1922](verbetes/legislacao/cc/art-1922.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção I Disposições Gerais
+- [CC — Art. 1923](verbetes/legislacao/cc/art-1923.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção II Dos Efeitos do Lega
+- [CC — Art. 1924](verbetes/legislacao/cc/art-1924.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção II Dos Efeitos do Lega
+- [CC — Art. 1925](verbetes/legislacao/cc/art-1925.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção II Dos Efeitos do Lega
+- [CC — Art. 1926](verbetes/legislacao/cc/art-1926.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção II Dos Efeitos do Lega
+- [CC — Art. 1927](verbetes/legislacao/cc/art-1927.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção II Dos Efeitos do Lega
+- [CC — Art. 1928](verbetes/legislacao/cc/art-1928.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção II Dos Efeitos do Lega
+- [CC — Art. 1929](verbetes/legislacao/cc/art-1929.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção II Dos Efeitos do Lega
+- [CC — Art. 1930](verbetes/legislacao/cc/art-1930.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção II Dos Efeitos do Lega
+- [CC — Art. 1931](verbetes/legislacao/cc/art-1931.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção II Dos Efeitos do Lega
+- [CC — Art. 1932](verbetes/legislacao/cc/art-1932.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção II Dos Efeitos do Lega
+- [CC — Art. 1933](verbetes/legislacao/cc/art-1933.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção II Dos Efeitos do Lega
+- [CC — Art. 1934](verbetes/legislacao/cc/art-1934.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção II Dos Efeitos do Lega
+- [CC — Art. 1935](verbetes/legislacao/cc/art-1935.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção II Dos Efeitos do Lega
+- [CC — Art. 1936](verbetes/legislacao/cc/art-1936.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção II Dos Efeitos do Lega
+- [CC — Art. 1937](verbetes/legislacao/cc/art-1937.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção II Dos Efeitos do Lega
+- [CC — Art. 1938](verbetes/legislacao/cc/art-1938.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção II Dos Efeitos do Lega
+- [CC — Art. 1939](verbetes/legislacao/cc/art-1939.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção III Da Caducidade dos 
+- [CC — Art. 1940](verbetes/legislacao/cc/art-1940.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VII Dos Legados > Seção III Da Caducidade dos 
+- [CC — Art. 1941](verbetes/legislacao/cc/art-1941.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VIII Do Direito de Acrescer entre Herdeiros e 
+- [CC — Art. 1942](verbetes/legislacao/cc/art-1942.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VIII Do Direito de Acrescer entre Herdeiros e 
+- [CC — Art. 1943](verbetes/legislacao/cc/art-1943.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VIII Do Direito de Acrescer entre Herdeiros e 
+- [CC — Art. 1944](verbetes/legislacao/cc/art-1944.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VIII Do Direito de Acrescer entre Herdeiros e 
+- [CC — Art. 1945](verbetes/legislacao/cc/art-1945.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VIII Do Direito de Acrescer entre Herdeiros e 
+- [CC — Art. 1946](verbetes/legislacao/cc/art-1946.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO VIII Do Direito de Acrescer entre Herdeiros e 
+- [CC — Art. 1947](verbetes/legislacao/cc/art-1947.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO IX Das Substituições > Seção I Da Substituição
+- [CC — Art. 1948](verbetes/legislacao/cc/art-1948.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO IX Das Substituições > Seção I Da Substituição
+- [CC — Art. 1949](verbetes/legislacao/cc/art-1949.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO IX Das Substituições > Seção I Da Substituição
+- [CC — Art. 1950](verbetes/legislacao/cc/art-1950.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO IX Das Substituições > Seção I Da Substituição
+- [CC — Art. 1951](verbetes/legislacao/cc/art-1951.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO IX Das Substituições > Seção II Da Substituiçã
+- [CC — Art. 1952](verbetes/legislacao/cc/art-1952.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO IX Das Substituições > Seção II Da Substituiçã
+- [CC — Art. 1953](verbetes/legislacao/cc/art-1953.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO IX Das Substituições > Seção II Da Substituiçã
+- [CC — Art. 1954](verbetes/legislacao/cc/art-1954.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO IX Das Substituições > Seção II Da Substituiçã
+- [CC — Art. 1955](verbetes/legislacao/cc/art-1955.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO IX Das Substituições > Seção II Da Substituiçã
+- [CC — Art. 1956](verbetes/legislacao/cc/art-1956.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO IX Das Substituições > Seção II Da Substituiçã
+- [CC — Art. 1957](verbetes/legislacao/cc/art-1957.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO IX Das Substituições > Seção II Da Substituiçã
+- [CC — Art. 1958](verbetes/legislacao/cc/art-1958.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO IX Das Substituições > Seção II Da Substituiçã
+- [CC — Art. 1959](verbetes/legislacao/cc/art-1959.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO IX Das Substituições > Seção II Da Substituiçã
+- [CC — Art. 1960](verbetes/legislacao/cc/art-1960.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO IX Das Substituições > Seção II Da Substituiçã
+- [CC — Art. 1961](verbetes/legislacao/cc/art-1961.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO X Da Deserdação
+- [CC — Art. 1962](verbetes/legislacao/cc/art-1962.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO X Da Deserdação
+- [CC — Art. 1963](verbetes/legislacao/cc/art-1963.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO X Da Deserdação
+- [CC — Art. 1964](verbetes/legislacao/cc/art-1964.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO X Da Deserdação
+- [CC — Art. 1965](verbetes/legislacao/cc/art-1965.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO X Da Deserdação
+- [CC — Art. 1966](verbetes/legislacao/cc/art-1966.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XI Da Redução das Disposições Testamentárias
+- [CC — Art. 1967](verbetes/legislacao/cc/art-1967.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XI Da Redução das Disposições Testamentárias
+- [CC — Art. 1968](verbetes/legislacao/cc/art-1968.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XI Da Redução das Disposições Testamentárias
+- [CC — Art. 1969](verbetes/legislacao/cc/art-1969.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XII Da Revogação do Testamento
+- [CC — Art. 1970](verbetes/legislacao/cc/art-1970.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XII Da Revogação do Testamento
+- [CC — Art. 1971](verbetes/legislacao/cc/art-1971.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XII Da Revogação do Testamento
+- [CC — Art. 1972](verbetes/legislacao/cc/art-1972.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XII Da Revogação do Testamento
+- [CC — Art. 1973](verbetes/legislacao/cc/art-1973.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XIII Do Rompimento do Testamento
+- [CC — Art. 1974](verbetes/legislacao/cc/art-1974.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XIII Do Rompimento do Testamento
+- [CC — Art. 1975](verbetes/legislacao/cc/art-1975.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XIII Do Rompimento do Testamento
+- [CC — Art. 1976](verbetes/legislacao/cc/art-1976.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XIV Do Testamenteiro
+- [CC — Art. 1977](verbetes/legislacao/cc/art-1977.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XIV Do Testamenteiro
+- [CC — Art. 1978](verbetes/legislacao/cc/art-1978.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XIV Do Testamenteiro
+- [CC — Art. 1979](verbetes/legislacao/cc/art-1979.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XIV Do Testamenteiro
+- [CC — Art. 1980](verbetes/legislacao/cc/art-1980.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XIV Do Testamenteiro
+- [CC — Art. 1981](verbetes/legislacao/cc/art-1981.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XIV Do Testamenteiro
+- [CC — Art. 1982](verbetes/legislacao/cc/art-1982.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XIV Do Testamenteiro
+- [CC — Art. 1983](verbetes/legislacao/cc/art-1983.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XIV Do Testamenteiro
+- [CC — Art. 1984](verbetes/legislacao/cc/art-1984.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XIV Do Testamenteiro
+- [CC — Art. 1985](verbetes/legislacao/cc/art-1985.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XIV Do Testamenteiro
+- [CC — Art. 1986](verbetes/legislacao/cc/art-1986.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XIV Do Testamenteiro
+- [CC — Art. 1987](verbetes/legislacao/cc/art-1987.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XIV Do Testamenteiro
+- [CC — Art. 1988](verbetes/legislacao/cc/art-1988.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XIV Do Testamenteiro
+- [CC — Art. 1989](verbetes/legislacao/cc/art-1989.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XIV Do Testamenteiro
+- [CC — Art. 1990](verbetes/legislacao/cc/art-1990.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO II Da Sucessão Legítima > CAPÍTULO XIV Do Testamenteiro
+- [CC — Art. 1991](verbetes/legislacao/cc/art-1991.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO I Do Inventário
+- [CC — Art. 1992](verbetes/legislacao/cc/art-1992.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO II Dos Sonegados
+- [CC — Art. 1993](verbetes/legislacao/cc/art-1993.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO II Dos Sonegados
+- [CC — Art. 1994](verbetes/legislacao/cc/art-1994.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO II Dos Sonegados
+- [CC — Art. 1995](verbetes/legislacao/cc/art-1995.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO II Dos Sonegados
+- [CC — Art. 1996](verbetes/legislacao/cc/art-1996.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO II Dos Sonegados
+- [CC — Art. 1997](verbetes/legislacao/cc/art-1997.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO III Do Pagamento das Dívidas
+- [CC — Art. 1998](verbetes/legislacao/cc/art-1998.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO III Do Pagamento das Dívidas
+- [CC — Art. 1999](verbetes/legislacao/cc/art-1999.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO III Do Pagamento das Dívidas
+- [CC — Art. 2000](verbetes/legislacao/cc/art-2000.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO III Do Pagamento das Dívidas
+- [CC — Art. 2001](verbetes/legislacao/cc/art-2001.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO III Do Pagamento das Dívidas
+- [CC — Art. 2002](verbetes/legislacao/cc/art-2002.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO IV Da Colação
+- [CC — Art. 2003](verbetes/legislacao/cc/art-2003.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO IV Da Colação
+- [CC — Art. 2004](verbetes/legislacao/cc/art-2004.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO IV Da Colação
+- [CC — Art. 2005](verbetes/legislacao/cc/art-2005.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO IV Da Colação
+- [CC — Art. 2006](verbetes/legislacao/cc/art-2006.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO IV Da Colação
+- [CC — Art. 2007](verbetes/legislacao/cc/art-2007.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO IV Da Colação
+- [CC — Art. 2008](verbetes/legislacao/cc/art-2008.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO IV Da Colação
+- [CC — Art. 2009](verbetes/legislacao/cc/art-2009.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO IV Da Colação
+- [CC — Art. 2010](verbetes/legislacao/cc/art-2010.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO IV Da Colação
+- [CC — Art. 2011](verbetes/legislacao/cc/art-2011.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO IV Da Colação
+- [CC — Art. 2012](verbetes/legislacao/cc/art-2012.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO IV Da Colação
+- [CC — Art. 2013](verbetes/legislacao/cc/art-2013.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO V Da Partilha
+- [CC — Art. 2014](verbetes/legislacao/cc/art-2014.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO V Da Partilha
+- [CC — Art. 2015](verbetes/legislacao/cc/art-2015.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO V Da Partilha
+- [CC — Art. 2016](verbetes/legislacao/cc/art-2016.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO V Da Partilha
+- [CC — Art. 2017](verbetes/legislacao/cc/art-2017.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO V Da Partilha
+- [CC — Art. 2018](verbetes/legislacao/cc/art-2018.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO V Da Partilha
+- [CC — Art. 2019](verbetes/legislacao/cc/art-2019.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO V Da Partilha
+- [CC — Art. 2020](verbetes/legislacao/cc/art-2020.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO V Da Partilha
+- [CC — Art. 2021](verbetes/legislacao/cc/art-2021.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO V Da Partilha
+- [CC — Art. 2022](verbetes/legislacao/cc/art-2022.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO V Da Partilha
+- [CC — Art. 2023](verbetes/legislacao/cc/art-2023.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO VI Da Garantia dos Quinhões Hereditário
+- [CC — Art. 2024](verbetes/legislacao/cc/art-2024.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO VI Da Garantia dos Quinhões Hereditário
+- [CC — Art. 2025](verbetes/legislacao/cc/art-2025.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO VI Da Garantia dos Quinhões Hereditário
+- [CC — Art. 2026](verbetes/legislacao/cc/art-2026.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO VI Da Garantia dos Quinhões Hereditário
+- [CC — Art. 2027](verbetes/legislacao/cc/art-2027.md) — PARTE ESPECIAL > LIVRO V Do Direito das Sucessões > TÍTULO IV Do Inventário e da Partilha > CAPÍTULO VII Da Anulação da Partilha
+- [CC — Art. 2028](verbetes/legislacao/cc/art-2028.md) — PARTE ESPECIAL > LIVRO COMPLEMENTAR DAS Disposições Finais e Transitórias
+- [CC — Art. 2029](verbetes/legislacao/cc/art-2029.md) — PARTE ESPECIAL > LIVRO COMPLEMENTAR DAS Disposições Finais e Transitórias
+- [CC — Art. 2030](verbetes/legislacao/cc/art-2030.md) — PARTE ESPECIAL > LIVRO COMPLEMENTAR DAS Disposições Finais e Transitórias
+- [CC — Art. 2031](verbetes/legislacao/cc/art-2031.md) — PARTE ESPECIAL > LIVRO COMPLEMENTAR DAS Disposições Finais e Transitórias
+- [CC — Art. 2032](verbetes/legislacao/cc/art-2032.md) — PARTE ESPECIAL > LIVRO COMPLEMENTAR DAS Disposições Finais e Transitórias
+- [CC — Art. 2033](verbetes/legislacao/cc/art-2033.md) — PARTE ESPECIAL > LIVRO COMPLEMENTAR DAS Disposições Finais e Transitórias
+- [CC — Art. 2034](verbetes/legislacao/cc/art-2034.md) — PARTE ESPECIAL > LIVRO COMPLEMENTAR DAS Disposições Finais e Transitórias
+- [CC — Art. 2035](verbetes/legislacao/cc/art-2035.md) — PARTE ESPECIAL > LIVRO COMPLEMENTAR DAS Disposições Finais e Transitórias
+- [CC — Art. 2036](verbetes/legislacao/cc/art-2036.md) — PARTE ESPECIAL > LIVRO COMPLEMENTAR DAS Disposições Finais e Transitórias
+- [CC — Art. 2037](verbetes/legislacao/cc/art-2037.md) — PARTE ESPECIAL > LIVRO COMPLEMENTAR DAS Disposições Finais e Transitórias
+- [CC — Art. 2038](verbetes/legislacao/cc/art-2038.md) — PARTE ESPECIAL > LIVRO COMPLEMENTAR DAS Disposições Finais e Transitórias
+- [CC — Art. 2039](verbetes/legislacao/cc/art-2039.md) — PARTE ESPECIAL > LIVRO COMPLEMENTAR DAS Disposições Finais e Transitórias
+- [CC — Art. 2040](verbetes/legislacao/cc/art-2040.md) — PARTE ESPECIAL > LIVRO COMPLEMENTAR DAS Disposições Finais e Transitórias
+- [CC — Art. 2041](verbetes/legislacao/cc/art-2041.md) — PARTE ESPECIAL > LIVRO COMPLEMENTAR DAS Disposições Finais e Transitórias
+- [CC — Art. 2042](verbetes/legislacao/cc/art-2042.md) — PARTE ESPECIAL > LIVRO COMPLEMENTAR DAS Disposições Finais e Transitórias
+- [CC — Art. 2043](verbetes/legislacao/cc/art-2043.md) — PARTE ESPECIAL > LIVRO COMPLEMENTAR DAS Disposições Finais e Transitórias
+- [CC — Art. 2044](verbetes/legislacao/cc/art-2044.md) — PARTE ESPECIAL > LIVRO COMPLEMENTAR DAS Disposições Finais e Transitórias
+- [CC — Art. 2045](verbetes/legislacao/cc/art-2045.md) — PARTE ESPECIAL > LIVRO COMPLEMENTAR DAS Disposições Finais e Transitórias
+- [CC — Art. 2046](verbetes/legislacao/cc/art-2046.md) — PARTE ESPECIAL > LIVRO COMPLEMENTAR DAS Disposições Finais e Transitórias
+
+## nrs
+
+- [NR-1 — DISPOSIÇÕES GERAIS E GERENCIAMENTO DE RISCOS OCUPACIONAIS](verbetes/nrs/nr-01.md) — DISPOSIÇÕES GERAIS E GERENCIAMENTO DE RISCOS OCUPACIONAIS
+- [NR-2 — INSPEÇÃO PRÉVIA (REVOGADA)](verbetes/nrs/nr-02.md) — INSPEÇÃO PRÉVIA (REVOGADA) — *revogada*
+- [NR-3 — EMBARGO E INTERDIÇÃO](verbetes/nrs/nr-03.md) — EMBARGO E INTERDIÇÃO
+- [NR-4 — SERVIÇOS ESPECIALIZADOS EM SEGURANÇA E EM MEDICINA DO TRABALHO](verbetes/nrs/nr-04.md) — SERVIÇOS ESPECIALIZADOS EM SEGURANÇA E EM MEDICINA DO TRABALHO
+- [NR-5 — COMISSÃO INTERNA DE PREVENÇÃO DE ACIDENTES](verbetes/nrs/nr-05.md) — COMISSÃO INTERNA DE PREVENÇÃO DE ACIDENTES
+- [NR-6 — EQUIPAMENTO DE PROTEÇÃO INDIVIDUAL - EPI](verbetes/nrs/nr-06.md) — EQUIPAMENTO DE PROTEÇÃO INDIVIDUAL - EPI
+- [NR-7 — PROGRAMA DE CONTROLE MÉDICO DE SAÚDE OCUPACIONAL](verbetes/nrs/nr-07.md) — PROGRAMA DE CONTROLE MÉDICO DE SAÚDE OCUPACIONAL
+- [NR-8 — EDIFICAÇÕES](verbetes/nrs/nr-08.md) — EDIFICAÇÕES
+- [NR-9 — AVALIAÇÃO E CONTROLE DAS EXPOSIÇÕES OCUPACIONAIS A AGENTES FÍSICOS, QUÍMICOS E BIOLÓGICOS](verbetes/nrs/nr-09.md) — AVALIAÇÃO E CONTROLE DAS EXPOSIÇÕES OCUPACIONAIS A AGENTES FÍSICOS, QUÍMICOS E BIOLÓGICOS
+- [NR-10 — SEGURANÇA EM INSTALAÇÕES E SERVIÇOS EM ELETRICIDADE](verbetes/nrs/nr-10.md) — SEGURANÇA EM INSTALAÇÕES E SERVIÇOS EM ELETRICIDADE
+- [NR-11 — TRANSPORTE, MOVIMENTAÇÃO, ARMAZENAGEM E MANUSEIO DE MATERIAIS](verbetes/nrs/nr-11.md) — TRANSPORTE, MOVIMENTAÇÃO, ARMAZENAGEM E MANUSEIO DE MATERIAIS
+- [NR-11, Anexo I — REGULAMENTO TÉCNICO DE PROCEDIMENTO PARA MOVIMENTAÇÃO , ARMAZENAMENTO E MANUSEIO DE CHAPAS DE ROCHAS ORNAMENTAIS](verbetes/nrs/nr-11-anexo-i.md) — REGULAMENTO TÉCNICO DE PROCEDIMENTO PARA MOVIMENTAÇÃO , ARMAZENAMENTO E MANUSEIO DE CHAPAS DE ROCHAS ORNAMENTAIS
+- [NR-12 — SEGURANÇA NO TRABALHO EM MÁQUINAS E EQUIPAMENTOS](verbetes/nrs/nr-12.md) — SEGURANÇA NO TRABALHO EM MÁQUINAS E EQUIPAMENTOS
+- [NR-13 — CALDEIRAS, VASOS DE PRESSÃO E TUBULAÇÕES E TANQUES METÁLICOS DE ARMAZENAMENTO](verbetes/nrs/nr-13.md) — CALDEIRAS, VASOS DE PRESSÃO E TUBULAÇÕES E TANQUES METÁLICOS DE ARMAZENAMENTO
+- [NR-14 — FORNOS](verbetes/nrs/nr-14.md) — FORNOS
+- [NR-15 — ATIVIDADES E OPERAÇÕES INSALUBRES](verbetes/nrs/nr-15.md) — ATIVIDADES E OPERAÇÕES INSALUBRES
+- [NR-15, Anexo 1 — LIMITES DE TOLERÂNCIA PARA RUÍDO CONTÍNUO OU INTERMITENTE](verbetes/nrs/nr-15-anexo-01.md) — LIMITES DE TOLERÂNCIA PARA RUÍDO CONTÍNUO OU INTERMITENTE
+- [NR-15, Anexo 2 — LIMITES DE TOLERÂNCIA PARA RUÍDOS DE IMPACTO](verbetes/nrs/nr-15-anexo-02.md) — LIMITES DE TOLERÂNCIA PARA RUÍDOS DE IMPACTO
+- [NR-15, Anexo 3 — TEXTO DA NR-15](verbetes/nrs/nr-15-anexo-03.md) — TEXTO DA NR-15
+- [NR-15, Anexo 4 — (REVOGADO)](verbetes/nrs/nr-15-anexo-04.md) — (REVOGADO) — *revogada*
+- [NR-15, Anexo 5 — RADIAÇÕES IONIZANTES](verbetes/nrs/nr-15-anexo-05.md) — RADIAÇÕES IONIZANTES
+- [NR-15, Anexo 6 — TRABALHO SOB CONDIÇÕES HIPERBÁRICAS](verbetes/nrs/nr-15-anexo-06.md) — TRABALHO SOB CONDIÇÕES HIPERBÁRICAS
+- [NR-15, Anexo 7 — RADIAÇÕES NÃO-IONIZANTES](verbetes/nrs/nr-15-anexo-07.md) — RADIAÇÕES NÃO-IONIZANTES
+- [NR-15, Anexo 8 — TEXTO DA NR-15](verbetes/nrs/nr-15-anexo-08.md) — TEXTO DA NR-15
+- [NR-15, Anexo 9 — FRIO](verbetes/nrs/nr-15-anexo-09.md) — FRIO
+- [NR-15, Anexo 10 — UMIDADE](verbetes/nrs/nr-15-anexo-10.md) — UMIDADE
+- [NR-15, Anexo 11 — AGENTES QUÍMICOS CUJA INSALUBRIDADE É CARACTERIZADA POR LIMITE DE TOLERÂNCIA E INSPEÇÃO NO LOCAL DE TRABALHO](verbetes/nrs/nr-15-anexo-11.md) — AGENTES QUÍMICOS CUJA INSALUBRIDADE É CARACTERIZADA POR LIMITE DE TOLERÂNCIA E INSPEÇÃO NO LOCAL DE TRABALHO
+- [NR-15, Anexo 12 — LIMITES DE TOLERÂNCIA PARA POEIRAS MINERAIS](verbetes/nrs/nr-15-anexo-12.md) — LIMITES DE TOLERÂNCIA PARA POEIRAS MINERAIS
+- [NR-15, Anexo 13 — AGENTES QUÍMICOS](verbetes/nrs/nr-15-anexo-13.md) — AGENTES QUÍMICOS
+- [NR-15, Anexo 13A — BENZENO (Última modificação: Portaria MTP nº 806, de 13 de abril de 2022 )](verbetes/nrs/nr-15-anexo-13a.md) — BENZENO (Última modificação: Portaria MTP nº 806, de 13 de abril de 2022 )
+- [NR-15, Anexo 14 — AGENTES BIOLÓGICOS](verbetes/nrs/nr-15-anexo-14.md) — AGENTES BIOLÓGICOS
+- [NR-16 — ATIVIDADES E OPERAÇÕES PERIGOSAS](verbetes/nrs/nr-16.md) — ATIVIDADES E OPERAÇÕES PERIGOSAS
+- [NR-17 — ERGONOMIA](verbetes/nrs/nr-17.md) — ERGONOMIA
+- [NR-17, Anexo I — TRABALHO DOS OPERADORES DE CHECKOUT](verbetes/nrs/nr-17-anexo-i.md) — TRABALHO DOS OPERADORES DE CHECKOUT
+- [NR-17, Anexo II — TRABALHO EM TELEATENDIMENTO/TELEMARKETING](verbetes/nrs/nr-17-anexo-ii.md) — TRABALHO EM TELEATENDIMENTO/TELEMARKETING
+- [NR-18 — SEGURANÇA E SAÚDE NO TRABALHO NA INDÚSTRIA DA CONSTRUÇÃO](verbetes/nrs/nr-18.md) — SEGURANÇA E SAÚDE NO TRABALHO NA INDÚSTRIA DA CONSTRUÇÃO
+- [NR-19 — EXPLOSIVOS](verbetes/nrs/nr-19.md) — EXPLOSIVOS
+- [NR-20 — SEGURANÇA E SAÚDE NO TRABALHO COM INFLAMÁVEIS E COMBUSTÍVEIS](verbetes/nrs/nr-20.md) — SEGURANÇA E SAÚDE NO TRABALHO COM INFLAMÁVEIS E COMBUSTÍVEIS
+- [NR-21 — TRABALHOS A CÉU ABERTO](verbetes/nrs/nr-21.md) — TRABALHOS A CÉU ABERTO
+- [NR-22 — SEGURANÇA E SAÚDE OCUPACIONAL NA MINERAÇÃO](verbetes/nrs/nr-22.md) — SEGURANÇA E SAÚDE OCUPACIONAL NA MINERAÇÃO
+- [NR-23 — PROTEÇÃO CONTRA INCÊNDIOS](verbetes/nrs/nr-23.md) — PROTEÇÃO CONTRA INCÊNDIOS
+- [NR-24 — CONDIÇÕES SANITÁRIAS E DE CONFORTO NOS LOCAIS DE TRABALHO](verbetes/nrs/nr-24.md) — CONDIÇÕES SANITÁRIAS E DE CONFORTO NOS LOCAIS DE TRABALHO
+- [NR-25 — RESÍDUOS INDUSTRIAIS](verbetes/nrs/nr-25.md) — RESÍDUOS INDUSTRIAIS
+- [NR-26 — SINALIZAÇÃO DE SEGURANÇA](verbetes/nrs/nr-26.md) — SINALIZAÇÃO DE SEGURANÇA
+- [NR-27 — REGISTRO PROFISSIONAL DO TÉCNICO DE SEGURANÇA DO TRABALHO (REVOGADA)](verbetes/nrs/nr-27.md) — REGISTRO PROFISSIONAL DO TÉCNICO DE SEGURANÇA DO TRABALHO (REVOGADA) — *revogada*
+- [NR-28 — FISCALIZAÇÃO E PENALIDADES](verbetes/nrs/nr-28.md) — FISCALIZAÇÃO E PENALIDADES
+- [NR-29 — NORMA REGULAMENTADORA DE SEGURANÇA E SAÚDE NO TRABALHO PORTUÁRIO](verbetes/nrs/nr-29.md) — NORMA REGULAMENTADORA DE SEGURANÇA E SAÚDE NO TRABALHO PORTUÁRIO
+- [NR-30 — SEGURANÇA E SAÚDE NO TRABALHO AQUAVIÁRIO](verbetes/nrs/nr-30.md) — SEGURANÇA E SAÚDE NO TRABALHO AQUAVIÁRIO
+- [NR-31 — SEGURANÇA E SAÚDE NO TRABALHO NA AGRICULTURA, PECUÁRIA SILVICULTURA, EXPLORAÇÃO FLORESTAL E AQUICULTURA](verbetes/nrs/nr-31.md) — SEGURANÇA E SAÚDE NO TRABALHO NA AGRICULTURA, PECUÁRIA SILVICULTURA, EXPLORAÇÃO FLORESTAL E AQUICULTURA
+- [NR-32 — SEGURANÇA E SAÚDE NO TRABALHO EM SERVIÇOS DE SAÚDE](verbetes/nrs/nr-32.md) — SEGURANÇA E SAÚDE NO TRABALHO EM SERVIÇOS DE SAÚDE
+- [NR-33 — SEGURANÇA E SAÚDE NOS TRABALHOS EM ESPAÇOS CONFINADOS](verbetes/nrs/nr-33.md) — SEGURANÇA E SAÚDE NOS TRABALHOS EM ESPAÇOS CONFINADOS
+- [NR-34 — CONDIÇÕES E MEIO AMBIENTE DE TRABALHO NA INDÚSTRIA DA CONSTRUÇÃO, REPARAÇÃO E DESMONTE NAVAL](verbetes/nrs/nr-34.md) — CONDIÇÕES E MEIO AMBIENTE DE TRABALHO NA INDÚSTRIA DA CONSTRUÇÃO, REPARAÇÃO E DESMONTE NAVAL
+- [NR-35 — TRABALHO EM ALTURA](verbetes/nrs/nr-35.md) — TRABALHO EM ALTURA
+- [NR-36 — SEGURANÇA E SAÚDE NO TRABALHO EM EMPRESAS DE ABATE E PROCESSAMENTO DE CARNES E DERIVADOS](verbetes/nrs/nr-36.md) — SEGURANÇA E SAÚDE NO TRABALHO EM EMPRESAS DE ABATE E PROCESSAMENTO DE CARNES E DERIVADOS
+- [NR-37 — SEGURANÇA E SAÚDE EM PLATAFORMAS DE PETRÓLEO](verbetes/nrs/nr-37.md) — SEGURANÇA E SAÚDE EM PLATAFORMAS DE PETRÓLEO
+- [NR-38 — SEGURANÇA E SAÚDE NO TRABALHO NAS ATIVIDADES DE LIMPEZA URBANA E MANEJO DE RESÍDUOS SÓLIDOS](verbetes/nrs/nr-38.md) — SEGURANÇA E SAÚDE NO TRABALHO NAS ATIVIDADES DE LIMPEZA URBANA E MANEJO DE RESÍDUOS SÓLIDOS
 
 ## tst/sumulas
 
