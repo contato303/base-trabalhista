@@ -6,8 +6,8 @@ numero: "ADPF 662"
 titulo: "Ampliação do acesso ao Benefício de Prestação Continuada (BPC) - Alteração na Lei Orgânica da Assistência Social (Lei 8.742/1993)."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["19. PREVIDENCIÁRIO"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=230"
-pagina_pdf: 230
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=231"
+pagina_pdf: 231
 ---
 
 # ADPF 662

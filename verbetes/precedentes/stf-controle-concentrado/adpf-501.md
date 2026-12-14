@@ -6,8 +6,8 @@ numero: "ADPF 501"
 titulo: "Aplicação da Súmula no 450 do Tribunal Superior do Trabalho."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["20. REMUNERAÇÃO"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=244"
-pagina_pdf: 244
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=245"
+pagina_pdf: 245
 ---
 
 # ADPF 501

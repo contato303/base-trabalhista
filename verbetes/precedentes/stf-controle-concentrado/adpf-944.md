@@ -6,8 +6,8 @@ numero: "ADPF 944"
 titulo: "Destinação dos valores das condenações em ações civis públicas."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["24. OUTROS TEMAS RELEVANTES"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=311"
-pagina_pdf: 311
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=312"
+pagina_pdf: 312
 ---
 
 # ADPF 944

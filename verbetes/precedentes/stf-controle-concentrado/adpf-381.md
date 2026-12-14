@@ -6,8 +6,8 @@ numero: "ADPF 381"
 titulo: "Previsão em instrumento coletivo - Ausência de controle de jornada externa de trabalho do motorista - decisões anteriores à Lei 12.619/2012."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["22. SINDICATOS / NEGOCIAÇÃO COLETIVA / ACORDO COLETIVO"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=277"
-pagina_pdf: 277
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=278"
+pagina_pdf: 278
 ---
 
 # ADPF 381

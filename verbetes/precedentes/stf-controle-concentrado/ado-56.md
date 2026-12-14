@@ -6,8 +6,8 @@ numero: "ADO 56"
 titulo: "Instituição de renda mínima temporária durante a crise - Covid- 19."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["24. OUTROS TEMAS RELEVANTES"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=313"
-pagina_pdf: 313
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=314"
+pagina_pdf: 314
 ---
 
 # ADO 56

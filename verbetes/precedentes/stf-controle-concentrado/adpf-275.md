@@ -6,8 +6,8 @@ numero: "ADPF 275"
 titulo: "Bloqueio de Valores de Contas Públicas (Ações conexas: ADPF 387; ADPF 437; ADPF 524; ADPF 530; ADPF 542; ADPF 549; ADPF 588)."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["11. EXECUÇÃO"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=133"
-pagina_pdf: 133
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=132"
+pagina_pdf: 132
 ---
 
 # ADPF 275

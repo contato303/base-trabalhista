@@ -12,16 +12,20 @@ url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
 
 Art. 126. A partir de 2027: (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-I - serão cobrados:
+(Revogado pela Emenda Constitucional nº 143, de 2026)
 
-a) a contribuição prevista no art. 195, V, da Constituição Federal; (Incluído pela Emenda Constitucional nº 132, de 2023)
+(Revogado pela Emenda Constitucional nº 143, de 2026)
 
-b) o imposto previsto no art. 153, VIII, da Constituição Federal; (Incluído pela Emenda Constitucional nº 132, de 2023)
+I – será cobrada a contribuição prevista no inciso V do caput do art. 195 da Constituição Federal; (Redação dada pela Emenda Constitucional nº 143, de 2026)
 
-II - serão extintas as contribuições previstas no art. 195, I, "b", e IV, e a contribuição para o Programa de Integração Social de que trata o art. 239, todos da Constituição Federal, desde que instituída a contribuição referida na alínea "a" do inciso I; (Incluído pela Emenda Constitucional nº 132, de 2023)
+a) (revogada); (Redação dada pela Emenda Constitucional nº 143, de 2026)
 
-III - o imposto previsto no art. 153, IV, da Constituição Federal: (Incluído pela Emenda Constitucional nº 132, de 2023)
+b) (revogada); (Redação dada pela Emenda Constitucional nº 143, de 2026)
 
-a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e (Incluído pela Emenda Constitucional nº 132, de 2023)
+II – serão extintas as contribuições previstas na alínea ‘b’ do inciso I e no inciso IV do caput do art. 195 e a contribuição para o Programa de Integração Social de que trata o art. 239, todos da Constituição Federal, desde que instituída a contribuição referida no inciso I deste caput; (Redação dada pela Emenda Constitucional nº 143, de 2026)
 
-b) não incidirá de forma cumulativa com o imposto previsto no art. 153, VIII, da Constituição Federal. (Incluído pela Emenda Constitucional nº 132, de 2023)
+III – o imposto previsto no inciso IV do caput do art. 153 da Constituição Federal terá suas alíquotas reduzidas a 0 (zero), exceto em relação aos produtos: (Redação dada pela Emenda Constitucional nº 143, de 2026)
+
+a) que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e (Redação dada pela Emenda Constitucional nº 143, de 2026)
+
+b) enquadrados nas hipóteses de bens considerados prejudiciais à saúde ou ao meio ambiente para fins de incidência do imposto previsto no inciso VIII do caput do art. 153 da Constituição Federal, nos termos da lei complementar que o instituiu, observado o disposto no inciso II do caput do art. 126-A deste Ato das Disposições Constitucionais Transitórias. (Redação dada pela Emenda Constitucional nº 143, de 2026)

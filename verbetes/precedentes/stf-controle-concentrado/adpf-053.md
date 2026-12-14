@@ -6,8 +6,8 @@ numero: "ADPF 053"
 titulo: "Aplicação da Lei nº 4.950/66 aos servidores celetistas (Ação conexa: ADPF149)."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["20. REMUNERAÇÃO"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=245"
-pagina_pdf: 245
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=246"
+pagina_pdf: 246
 ---
 
 # ADPF 053

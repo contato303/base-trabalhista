@@ -6,8 +6,8 @@ numero: "ADPF 616"
 titulo: "Reconhecimento da aplicação do regime de precatórios à Empresa Baiana de Águas e Saneamento (Embasa)."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["11. EXECUÇÃO"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=131"
-pagina_pdf: 131
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=130"
+pagina_pdf: 130
 ---
 
 # ADPF 616

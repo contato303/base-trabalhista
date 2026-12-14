@@ -6,8 +6,8 @@ numero: "ADPF 488"
 titulo: "Execução Trabalhista – Cumprimento de sentença - inclusão de pessoas físicas ou jurídicas integrantes de grupo econômico, que não participaram da fase de conhecimento nem constaram do título executivo judicial."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["11. EXECUÇÃO"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=132"
-pagina_pdf: 132
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=131"
+pagina_pdf: 131
 ---
 
 # ADPF 488

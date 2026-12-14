@@ -1,23 +1,23 @@
 # Índice da Base Trabalhista
 
-Gerado em 2026-12-09. Um arquivo por verbete em `verbetes/`. Busca rápida: `indice.json` (campos id, titulo, situacao, arquivo).
+Gerado em 2026-12-14. Um arquivo por verbete em `verbetes/`. Busca rápida: `indice.json` (campos id, titulo, situacao, arquivo).
 
 | Fonte | Situação da última coleta | Último sucesso | Verbetes |
 |---|---|---|---|
-| [CLT (Decreto-Lei 5.452/1943)](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm) | ok | 2026-12-09 | 837 |
-| [Constituição Federal de 1988](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm) | ok | 2026-12-09 | 415 |
-| [Código de Processo Civil (Lei 13.105/2015)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm) | ok | 2026-12-09 | 1073 |
-| [Lei 8.213/1991 (Benefícios da Previdência)](https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm) | ok | 2026-12-09 | 156 |
-| [Lei 8.036/1990 (FGTS)](https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm) | ok | 2026-12-09 | 48 |
-| [Lei 5.584/1970 (Processo do Trabalho)](https://www.planalto.gov.br/ccivil_03/leis/l5584.htm) | ok | 2026-12-09 | 19 |
-| [Lei 12.506/2011 (Aviso prévio proporcional)](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12506.htm) | ok | 2026-12-09 | 2 |
-| [Lei 605/1949 (Repouso semanal remunerado)](https://www.planalto.gov.br/ccivil_03/leis/l0605.htm) | ok | 2026-12-09 | 15 |
-| [Código Civil (Lei 10.406/2002)](https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm) | ok | 2026-12-09 | 2083 |
-| [Normas Regulamentadoras (MTE)](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/ctpp-nrs/normas-regulamentadoras-nrs) | ok | 2026-12-09 | 56 |
-| [TST — Livro de Súmulas, OJs e PNs](https://www.tst.jus.br/documents/d/guest/livrointernet-12-pdf) | ok | 2026-12-09 | 1292 |
-| [TST — Precedentes Trabalhistas (STF/TST)](https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025) | ok | 2026-12-09 | 720 |
-| [TRT-12 — Súmulas](https://portal.trt12.jus.br/uniformiza%C3%A7%C3%A3odejurisprud%C3%AAncias%C3%BAmulastrtsc) | ok | 2026-12-09 | 136 |
-| [TRT-12 — Teses Jurídicas](https://portal.trt12.jus.br/teses-juridicas) | ok | 2026-12-09 | 30 |
+| [CLT (Decreto-Lei 5.452/1943)](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm) | ok | 2026-12-14 | 837 |
+| [Constituição Federal de 1988](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm) | ok | 2026-12-14 | 421 |
+| [Código de Processo Civil (Lei 13.105/2015)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm) | ok | 2026-12-14 | 1073 |
+| [Lei 8.213/1991 (Benefícios da Previdência)](https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm) | ok | 2026-12-14 | 156 |
+| [Lei 8.036/1990 (FGTS)](https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm) | ok | 2026-12-14 | 48 |
+| [Lei 5.584/1970 (Processo do Trabalho)](https://www.planalto.gov.br/ccivil_03/leis/l5584.htm) | ok | 2026-12-14 | 19 |
+| [Lei 12.506/2011 (Aviso prévio proporcional)](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12506.htm) | ok | 2026-12-14 | 2 |
+| [Lei 605/1949 (Repouso semanal remunerado)](https://www.planalto.gov.br/ccivil_03/leis/l0605.htm) | ok | 2026-12-14 | 15 |
+| [Código Civil (Lei 10.406/2002)](https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm) | ok | 2026-12-14 | 2083 |
+| [Normas Regulamentadoras (MTE)](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/ctpp-nrs/normas-regulamentadoras-nrs) | ok | 2026-12-14 | 56 |
+| [TST — Livro de Súmulas, OJs e PNs](https://www.tst.jus.br/documents/d/guest/livrointernet-12-pdf) | ok | 2026-12-14 | 1292 |
+| [TST — Precedentes Trabalhistas (STF/TST)](https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025) | ok | 2026-12-14 | 720 |
+| [TRT-12 — Súmulas](https://portal.trt12.jus.br/uniformiza%C3%A7%C3%A3odejurisprud%C3%AAncias%C3%BAmulastrtsc) | ok | 2026-12-14 | 136 |
+| [TRT-12 — Teses Jurídicas](https://portal.trt12.jus.br/teses-juridicas) | ok | 2026-12-14 | 30 |
 
 ## legislacao/clt
 
@@ -1040,7 +1040,11 @@ Gerado em 2026-12-09. Um arquivo por verbete em `verbetes/`. Busca rápida: `ind
 - [CF — Art. 163-A](verbetes/legislacao/cf/art-0163-A.md) — TÍTULO VI > CAPÍTULO II - DAS FINANÇAS PÚBLICAS > Seção I - NORMAS GERAIS
 - [CF — Art. 164](verbetes/legislacao/cf/art-0164.md) — TÍTULO VI > CAPÍTULO II - DAS FINANÇAS PÚBLICAS > Seção I - NORMAS GERAIS
 - [CF — Art. 164-A](verbetes/legislacao/cf/art-0164-A.md) — TÍTULO VI > CAPÍTULO II - DAS FINANÇAS PÚBLICAS > Seção I - NORMAS GERAIS
+- [CF — Art. 164-B](verbetes/legislacao/cf/art-0164-B.md) — TÍTULO VI > CAPÍTULO II - DAS FINANÇAS PÚBLICAS > Seção I - NORMAS GERAIS
+- [CF — Art. 164-C](verbetes/legislacao/cf/art-0164-C.md) — TÍTULO VI > CAPÍTULO II - DAS FINANÇAS PÚBLICAS > Seção I - NORMAS GERAIS
 - [CF — Art. 165](verbetes/legislacao/cf/art-0165.md) — TÍTULO VI > CAPÍTULO II - DAS FINANÇAS PÚBLICAS > Seção II - DOS ORÇAMENTOS
+- [CF — Art. 165-A](verbetes/legislacao/cf/art-0165-A.md) — TÍTULO VI > CAPÍTULO II - DAS FINANÇAS PÚBLICAS > Seção II - DOS ORÇAMENTOS
+- [CF — Art. 165-B](verbetes/legislacao/cf/art-0165-B.md) — TÍTULO VI > CAPÍTULO II - DAS FINANÇAS PÚBLICAS > Seção II - DOS ORÇAMENTOS
 - [CF — Art. 166](verbetes/legislacao/cf/art-0166.md) — TÍTULO VI > CAPÍTULO II - DAS FINANÇAS PÚBLICAS > Seção II - DOS ORÇAMENTOS
 - [CF — Art. 166-A](verbetes/legislacao/cf/art-0166-A.md) — TÍTULO VI > CAPÍTULO II - DAS FINANÇAS PÚBLICAS > Seção II - DOS ORÇAMENTOS
 - [CF — Art. 167](verbetes/legislacao/cf/art-0167.md) — TÍTULO VI > CAPÍTULO II - DAS FINANÇAS PÚBLICAS > Seção II - DOS ORÇAMENTOS
@@ -1058,6 +1062,7 @@ Gerado em 2026-12-09. Um arquivo por verbete em `verbetes/`. Busca rápida: `ind
 - [CF — Art. 173](verbetes/legislacao/cf/art-0173.md) — TÍTULO VII > CAPÍTULO I - DOS PRINCÍPIOS GERAIS DA ATIVIDADE ECONÔMICA
 - [CF — Art. 174](verbetes/legislacao/cf/art-0174.md) — TÍTULO VII > CAPÍTULO I - DOS PRINCÍPIOS GERAIS DA ATIVIDADE ECONÔMICA
 - [CF — Art. 175](verbetes/legislacao/cf/art-0175.md) — TÍTULO VII > CAPÍTULO I - DOS PRINCÍPIOS GERAIS DA ATIVIDADE ECONÔMICA
+- [CF — Art. 175-A](verbetes/legislacao/cf/art-0175-A.md) — TÍTULO VII > CAPÍTULO I - DOS PRINCÍPIOS GERAIS DA ATIVIDADE ECONÔMICA
 - [CF — Art. 176](verbetes/legislacao/cf/art-0176.md) — TÍTULO VII > CAPÍTULO I - DOS PRINCÍPIOS GERAIS DA ATIVIDADE ECONÔMICA
 - [CF — Art. 177](verbetes/legislacao/cf/art-0177.md) — TÍTULO VII > CAPÍTULO I - DOS PRINCÍPIOS GERAIS DA ATIVIDADE ECONÔMICA
 - [CF — Art. 178](verbetes/legislacao/cf/art-0178.md) — TÍTULO VII > CAPÍTULO I - DOS PRINCÍPIOS GERAIS DA ATIVIDADE ECONÔMICA
@@ -1262,6 +1267,7 @@ Gerado em 2026-12-09. Um arquivo por verbete em `verbetes/`. Busca rápida: `ind
 - [CF — ADCT, Art. 124](verbetes/legislacao/cf/adct-art-0124.md) — ADCT
 - [CF — ADCT, Art. 125](verbetes/legislacao/cf/adct-art-0125.md) — ADCT
 - [CF — ADCT, Art. 126](verbetes/legislacao/cf/adct-art-0126.md) — ADCT
+- [CF — ADCT, Art. 126-A](verbetes/legislacao/cf/adct-art-0126-A.md) — ADCT
 - [CF — ADCT, Art. 127](verbetes/legislacao/cf/adct-art-0127.md) — ADCT
 - [CF — ADCT, Art. 128](verbetes/legislacao/cf/adct-art-0128.md) — ADCT
 - [CF — ADCT, Art. 129](verbetes/legislacao/cf/adct-art-0129.md) — ADCT

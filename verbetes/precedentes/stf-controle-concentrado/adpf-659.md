@@ -6,8 +6,8 @@ numero: "ADPF 659"
 titulo: "Vinculação do piso salarial dos profissionais de Engenharia, Química, Arquitetura, Agronomia e Veterinária ao salário mínimo nacional Lei 4.950-A/1966."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["20. REMUNERAÇÃO"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=244"
-pagina_pdf: 244
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=245"
+pagina_pdf: 245
 ---
 
 # ADPF 659

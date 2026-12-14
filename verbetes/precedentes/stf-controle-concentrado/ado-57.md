@@ -6,8 +6,8 @@ numero: "ADO 57"
 titulo: "Fornecimento de Equipamento de Proteção Individual (EPI) aos Trabalhadores de Segurança Privada – Lei 13.979/2020 – Decreto de 10.282/2020 - Covid-19."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["24. OUTROS TEMAS RELEVANTES"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=313"
-pagina_pdf: 313
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=314"
+pagina_pdf: 314
 ---
 
 # ADO 57

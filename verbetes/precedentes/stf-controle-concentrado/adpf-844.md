@@ -6,8 +6,8 @@ numero: "ADPF 844"
 titulo: "O governo do Estado da Paraíba ajuizou, no Supremo Tribunal Federal (STF), a Arguição de Descumprimento de Preceito Fundamental (ADPF 844), a fim de que seja reconhecida a impossibilidade do bloqueio de bens e valores da Empresa Paraibana de Abastecimento e Serviços Agrícolas (Empasa) em processos t"
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["11. EXECUÇÃO"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=130"
-pagina_pdf: 130
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=129"
+pagina_pdf: 129
 ---
 
 # ADPF 844

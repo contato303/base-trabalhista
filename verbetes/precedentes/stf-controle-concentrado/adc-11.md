@@ -6,8 +6,8 @@ numero: "ADC 11"
 titulo: "Fazenda Pública - prazo para interposição de embargos à Execução."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["18. PRESCRIÇÃO / PRAZOS"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=216"
-pagina_pdf: 216
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=217"
+pagina_pdf: 217
 ---
 
 # ADC 11

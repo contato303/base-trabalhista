@@ -6,8 +6,8 @@ numero: "ADC 16"
 titulo: "Responsabilidade contratual subsidiária da Administração Pública pelos encargos trabalhistas, fiscais e comerciais, por inadimplência negocial do outro contraente. Previsão do art. 71, § 1º, da Lei nº 8.666/93."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["23. TERCEIRIZAÇÃO / RESPONSABILIDADE SUBSIDIÁRIA / GRUPO ECONÔMICO / SUCESSÃO / LITISCONSÓRCIO"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=297"
-pagina_pdf: 297
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=298"
+pagina_pdf: 298
 ---
 
 # ADC 16

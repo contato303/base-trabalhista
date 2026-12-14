@@ -2,139 +2,139 @@
  {
   "fonte": "CLT (Decreto-Lei 5.452/1943)",
   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm",
-  "coletado_em": "2026-12-09",
-  "sha256": "836db703c7897c0d320892c6a624b097c2b57525d30679fd21ab670e7abfef2e",
-  "bytes": 3531637,
+  "coletado_em": "2026-12-14",
+  "sha256": "2c95b512840806192faf44bb3b6ded405e8c20fb01aba4ed7d39434db6bdd9ea",
+  "bytes": 3531889,
   "status": "ok",
   "verbetes": 837,
-  "ultimo_sucesso": "2026-12-09"
+  "ultimo_sucesso": "2026-12-14"
  },
  {
   "fonte": "Constituição Federal de 1988",
   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
-  "coletado_em": "2026-12-09",
-  "sha256": "578ab66dd298156e25b925b753ff20f4b2f149c09e0d0b7379d3ddf3a399dcf5",
-  "bytes": 1891186,
+  "coletado_em": "2026-12-14",
+  "sha256": "e0c894628fc31c24937a41c640e5f4796b9079b9f25f52b7d0afe5c69e615846",
+  "bytes": 1963197,
   "status": "ok",
-  "verbetes": 415,
-  "ultimo_sucesso": "2026-12-09"
+  "verbetes": 421,
+  "ultimo_sucesso": "2026-12-14"
  },
  {
   "fonte": "Código de Processo Civil (Lei 13.105/2015)",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
-  "coletado_em": "2026-12-09",
-  "sha256": "1393e710bdfecd76eee9f3589cadc679b4bc7d6988ee8cd95773ddce9b1c3af1",
+  "coletado_em": "2026-12-14",
+  "sha256": "36c6e681e6630c8bbbe90dae085bbb979794e77b56368875a7717d5ba81c68aa",
   "bytes": 1691185,
   "status": "ok",
   "verbetes": 1073,
-  "ultimo_sucesso": "2026-12-09"
+  "ultimo_sucesso": "2026-12-14"
  },
  {
   "fonte": "Lei 8.213/1991 (Benefícios da Previdência)",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
-  "coletado_em": "2026-12-09",
-  "sha256": "9e0bd042fc9bcf29ef43530321a28ce12bdc4841df335f03e58be0e34107223b",
+  "coletado_em": "2026-12-14",
+  "sha256": "62823328c185de862682f2f6dd8fe5d32f720a18e56e052394bb92fe056eb61f",
   "bytes": 755476,
   "status": "ok",
   "verbetes": 156,
-  "ultimo_sucesso": "2026-12-09"
+  "ultimo_sucesso": "2026-12-14"
  },
  {
   "fonte": "Lei 8.036/1990 (FGTS)",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm",
-  "coletado_em": "2026-12-09",
-  "sha256": "13eb871899d3e306f3c6167d89dda43d411aab188a72a592c4b07e344e51edcf",
+  "coletado_em": "2026-12-14",
+  "sha256": "4113c6a9785fe69dfc792183e0b0473a55a0dc842ca1e73b416760c2eedbcc36",
   "bytes": 424914,
   "status": "ok",
   "verbetes": 48,
-  "ultimo_sucesso": "2026-12-09"
+  "ultimo_sucesso": "2026-12-14"
  },
  {
   "fonte": "Lei 5.584/1970 (Processo do Trabalho)",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l5584.htm",
-  "coletado_em": "2026-12-09",
-  "sha256": "0699e6e74a5490ddfd25a3b4d82f83569f6889ae37c0765c554f74f3859d4ef3",
+  "coletado_em": "2026-12-14",
+  "sha256": "55afd463f96db3383c590ed81b8ec1f0a29b639ccb3c21ccbcdb582de44e60c8",
   "bytes": 18578,
   "status": "ok",
   "verbetes": 19,
-  "ultimo_sucesso": "2026-12-09"
+  "ultimo_sucesso": "2026-12-14"
  },
  {
   "fonte": "Lei 12.506/2011 (Aviso prévio proporcional)",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12506.htm",
-  "coletado_em": "2026-12-09",
-  "sha256": "acf57043b3eec75a710f936c9be889efbcd4d698aeceb63d8b61d3257900b962",
+  "coletado_em": "2026-12-14",
+  "sha256": "6e1cd850850568dcfc747dcfe35ffa5784fba184715f09bcce730582a61d6e30",
   "bytes": 5569,
   "status": "ok",
   "verbetes": 2,
-  "ultimo_sucesso": "2026-12-09"
+  "ultimo_sucesso": "2026-12-14"
  },
  {
   "fonte": "Lei 605/1949 (Repouso semanal remunerado)",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l0605.htm",
-  "coletado_em": "2026-12-09",
-  "sha256": "8d5505e6189fbf04526cbfcc07c7d21d8c2a339c3398f231e449a7ff698dd29e",
+  "coletado_em": "2026-12-14",
+  "sha256": "a7e8922973b44bebd2801c34592188e46ab7542dfdafac2cddc7ec50705ae6bb",
   "bytes": 34750,
   "status": "ok",
   "verbetes": 15,
-  "ultimo_sucesso": "2026-12-09"
+  "ultimo_sucesso": "2026-12-14"
  },
  {
   "fonte": "Código Civil (Lei 10.406/2002)",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
-  "coletado_em": "2026-12-09",
-  "sha256": "fcad0b837015a174c94609c0771e8826e35874245a87ad3a39938c14a9347649",
-  "bytes": 923805,
+  "coletado_em": "2026-12-14",
+  "sha256": "fb473027a86e0174ffe92924fd233a8e31bda5f03f7b7470af2f6a0327f12021",
+  "bytes": 924512,
   "status": "ok",
   "verbetes": 2083,
-  "ultimo_sucesso": "2026-12-09"
+  "ultimo_sucesso": "2026-12-14"
  },
  {
   "fonte": "Normas Regulamentadoras (MTE)",
   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/ctpp-nrs/normas-regulamentadoras-nrs",
-  "coletado_em": "2026-12-09",
+  "coletado_em": "2026-12-14",
   "status": "ok",
   "verbetes": 56,
-  "ultimo_sucesso": "2026-12-09"
+  "ultimo_sucesso": "2026-12-14"
  },
  {
   "fonte": "TST — Livro de Súmulas, OJs e PNs",
   "url": "https://www.tst.jus.br/documents/d/guest/livrointernet-12-pdf",
-  "coletado_em": "2026-12-09",
+  "coletado_em": "2026-12-14",
   "sha256": "83f5b05c9482024e946ed832a1c7941317ede8c4f49870668624c52e465ce92f",
   "bytes": 3248661,
   "status": "ok",
   "verbetes": 1292,
-  "ultimo_sucesso": "2026-12-09"
+  "ultimo_sucesso": "2026-12-14"
  },
  {
   "fonte": "TST — Precedentes Trabalhistas (STF/TST)",
   "url": "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025",
-  "coletado_em": "2026-12-09",
-  "sha256": "3839c08bb350b420a84c1f7f4a8267e2c70638ef66552945458d9fa6189856a7",
-  "bytes": 41438888,
+  "coletado_em": "2026-12-14",
+  "sha256": "52ed1a3fa82c387bfe49070677691f7991266675031b85f076998d180af4b1d2",
+  "bytes": 4377263,
   "status": "ok",
   "verbetes": 720,
-  "ultimo_sucesso": "2026-12-09"
+  "ultimo_sucesso": "2026-12-14"
  },
  {
   "fonte": "TRT-12 — Súmulas",
   "url": "https://portal.trt12.jus.br/uniformiza%C3%A7%C3%A3odejurisprud%C3%AAncias%C3%BAmulastrtsc",
-  "coletado_em": "2026-12-09",
-  "sha256": "6a23893374697902a80d18ea72b48546830cb4b56e4999342166ac37ab021d41",
-  "bytes": 287113,
+  "coletado_em": "2026-12-14",
+  "sha256": "9eb392f2c45bbd44a6ac1ec1d1e6abc8d793da93b3376a01e93d673ef6ac6b22",
+  "bytes": 287151,
   "status": "ok",
   "verbetes": 136,
-  "ultimo_sucesso": "2026-12-09"
+  "ultimo_sucesso": "2026-12-14"
  },
  {
   "fonte": "TRT-12 — Teses Jurídicas",
   "url": "https://portal.trt12.jus.br/teses-juridicas",
-  "coletado_em": "2026-12-09",
-  "sha256": "0ec6557a7a11fff596adf8652242b58e343057e30799e58d40b9c822423f6d5e",
-  "bytes": 152763,
+  "coletado_em": "2026-12-14",
+  "sha256": "eb772ae3b4ead2338e7b3ddb333e2126d2bfb452b6a5695b4b79b617c5115073",
+  "bytes": 152787,
   "status": "ok",
   "verbetes": 30,
-  "ultimo_sucesso": "2026-12-09"
+  "ultimo_sucesso": "2026-12-14"
  }
 ]

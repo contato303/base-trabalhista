@@ -6,8 +6,8 @@ numero: "ADPF 949"
 titulo: "O governador do Distrito Federal pede que o STF determine aos órgãos judiciais que a execução das suas decisões proferidas contra a Novacap, seja qual for a natureza, se dê exclusivamente sob o regime de precatórios."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["11. EXECUÇÃO"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=131"
-pagina_pdf: 131
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=130"
+pagina_pdf: 130
 ---
 
 # ADPF 949

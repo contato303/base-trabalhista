@@ -6,8 +6,8 @@ numero: "ADC 57"
 titulo: "Regime de concessão e permissão da prestação de serviços públicos previsto no art. 175 da Constituição Federal."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["23. TERCEIRIZAÇÃO / RESPONSABILIDADE SUBSIDIÁRIA / GRUPO ECONÔMICO / SUCESSÃO / LITISCONSÓRCIO"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=299"
-pagina_pdf: 299
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=300"
+pagina_pdf: 300
 ---
 
 # ADC 57

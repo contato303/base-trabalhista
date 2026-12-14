@@ -6,8 +6,8 @@ numero: "ADPF 323"
 titulo: "Ultratividade de normas de acordo e convenção coletiva."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["22. SINDICATOS / NEGOCIAÇÃO COLETIVA / ACORDO COLETIVO"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=278"
-pagina_pdf: 278
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=279"
+pagina_pdf: 279
 ---
 
 # ADPF 323

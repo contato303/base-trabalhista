@@ -6,8 +6,8 @@ numero: "ADPF 858"
 titulo: "O governo do Estado da Bahia ajuizou ADPF em face das decisões judiciais proferidas por órgãos do poder judiciário de 1ª e 2ª instâncias do Tribunal Regional do Trabalho da 5ª Região, que vêm determinando bloqueios de valores oriundos de contas bancárias da COMPANHIA DE DESENVOLVIMENTO URBANO DO EST"
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["11. EXECUÇÃO"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=130"
-pagina_pdf: 130
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=129"
+pagina_pdf: 129
 ---
 
 # ADPF 858

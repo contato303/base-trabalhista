@@ -6,8 +6,8 @@ numero: "ADC 62"
 titulo: "Estabelecimento ou alteração de súmulas e outros enunciados de jurisprudência pelo TST e TRTs - (art. 702, I, f e §3º e §4º da CLT)."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["24. OUTROS TEMAS RELEVANTES"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=318"
-pagina_pdf: 318
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=319"
+pagina_pdf: 319
 ---
 
 # ADC 62

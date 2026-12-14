@@ -6,8 +6,8 @@ numero: "ADPF 647"
 titulo: "Análise da existência de vínculo de emprego - decisões do Carf e das DRFs - competência da Justiça do Trabalho."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["5. COMPETÊNCIA"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=45"
-pagina_pdf: 45
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=44"
+pagina_pdf: 44
 ---
 
 # ADPF 647

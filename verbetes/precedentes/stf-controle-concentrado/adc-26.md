@@ -6,8 +6,8 @@ numero: "ADC 26"
 titulo: "Declaração de constitucionalidade do § 1º do artigo 25 da Lei 8.987/1995 - (Lei Geral de Concessões)."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["23. TERCEIRIZAÇÃO / RESPONSABILIDADE SUBSIDIÁRIA / GRUPO ECONÔMICO / SUCESSÃO / LITISCONSÓRCIO"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=297"
-pagina_pdf: 297
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=298"
+pagina_pdf: 298
 ---
 
 # ADC 26

@@ -6,8 +6,8 @@ numero: "ADPF 324"
 titulo: "Decisões judiciais proferidas no âmbito da Justiça do Trabalho, das quais tem resultado restrição, limitação e impedimento à liberdade de contratação de serviços por empresas vinculadas ao seu quadro associativo."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["23. TERCEIRIZAÇÃO / RESPONSABILIDADE SUBSIDIÁRIA / GRUPO ECONÔMICO / SUCESSÃO / LITISCONSÓRCIO"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=298"
-pagina_pdf: 298
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=299"
+pagina_pdf: 299
 ---
 
 # ADPF 324

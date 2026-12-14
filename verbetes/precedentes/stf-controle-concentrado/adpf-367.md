@@ -6,8 +6,8 @@ numero: "ADPF 367"
 titulo: "Aplicação do Regime da Consolidação das Leis do Trabalho - CLT- aos empregados de Conselhos de Fiscalizações de profissões regulamentadas."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["24. OUTROS TEMAS RELEVANTES"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=315"
-pagina_pdf: 315
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=316"
+pagina_pdf: 316
 ---
 
 # ADPF 367

@@ -6,8 +6,8 @@ numero: "ADPF 648"
 titulo: "Súmula 443 do Tribunal Superior do Trabalho."
 tribunal: "Supremo Tribunal Federal – STF"
 assuntos: ["7. DESPEDIDA / DEMISSÃO / DISPENSA"]
-url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=75"
-pagina_pdf: 75
+url: "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025#page=74"
+pagina_pdf: 74
 ---
 
 # ADPF 648
